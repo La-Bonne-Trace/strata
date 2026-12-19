@@ -1,0 +1,85 @@
+# Vérification hebdomadaire du site. À copier dans .github/workflows/verif.yml
+# Chaque lundi matin, et à la demande (onglet Actions, « Vérification hebdo », Run workflow).
+# En cas de problème, ouvre ou met à jour le ticket « Vérification hebdo : X problèmes ».
+# Ne commite rien : le rapport et les captures sont joints au passage (artefact) et au ticket.
+name: Vérification hebdo
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # lundi, 7h17 heure de Paris (hiver)
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Adresse du site à vérifier"
+        required: false
+        default: "https://labonnetrace.fr"
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+concurrency:
+  group: verif
+  cancel-in-progress: true
+
+jobs:
+  verif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer Playwright
+        run: |
+          pip install playwright pyyaml
+          python -m playwright install --with-deps chromium
+
+      - name: Vérifier le site
+        id: verif
+        continue-on-error: true
+        env:
+          VERIF_URL: ${{ github.event.inputs.url || 'https://labonnetrace.fr' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python robot/verif/verifier.py --sortie verif-sortie
+
+      - name: Joindre le rapport et les captures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-hebdo
+          path: verif-sortie/
+          retention-days: 30
+
+      - name: Ouvrir, mettre à jour ou fermer le ticket
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          N=$(python -c "import json;print(json.load(open('verif-sortie/resume.json'))['problemes'])" 2>/dev/null || echo "?")
+          GRAVES=$(python -c "import json;print(json.load(open('verif-sortie/resume.json'))['graves'])" 2>/dev/null || echo "?")
+          { cat verif-sortie/rapport.md 2>/dev/null || echo "Le rapport n'a pas pu être produit."; echo; echo "Captures et détails : $RUN_URL"; } > corps.md
+          NUM=$(gh issue list --state open --search "Vérification hebdo in:title" --json number --jq '.[0].number' || true)
+          if [ "$N" = "0" ]; then
+            if [ -n "$NUM" ]; then
+              gh issue comment "$NUM" --body "Tout est revenu au vert le $(date +%F). $RUN_URL"
+              gh issue close "$NUM"
+            fi
+          else
+            TITRE="Vérification hebdo : $N problèmes ($GRAVES graves)"
+            if [ -n "$NUM" ]; then
+              gh issue edit "$NUM" --title "$TITRE" --body-file corps.md
+              gh issue comment "$NUM" --body "Nouveau passage le $(date +%F) : $N problèmes. $RUN_URL"
+            else
+              gh issue create --title "$TITRE" --body-file corps.md
+            fi
+          fi
+
+      - name: Échouer si un point grave est en échec
+        if: steps.verif.outcome == 'failure'
+        run: exit 1

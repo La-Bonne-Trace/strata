@@ -1,0 +1,136 @@
+# Carte du terrain avalancheux (bêta) : calcul à la demande, un massif par tâche, en parallèle.
+# À copier dans .github/workflows/terrain.yml. Lancement : onglet Actions > « Terrain avalancheux (bêta) » > Run workflow.
+#
+# 1. « liste »  : quels massifs calculer (« all » = les 35 de assets/massifs.json ; ceux déjà calculés
+#                 avec les mêmes paramètres sont sautés : relancer reprend là où ça s'est arrêté).
+# 2. « calcul » : une tâche par massif (6 à la fois), classes écrites en GeoTIFF et passées en artefact.
+#                 Le relief et la forêt téléchargés sont gardés en cache d'un passage à l'autre.
+# 3. « fusion » : toutes les classes réussies -> une seule pyramide de tuiles (classe la plus grave là où
+#                 deux massifs se recouvrent), un seul commit. Tourne même si quelques massifs ont échoué.
+# Ne touche jamais data.json, robot.json, europe.json, europe-zones.json : seul assets/terrain-avalanche est commité.
+name: Terrain avalancheux (bêta)
+
+on:
+  workflow_dispatch:
+    inputs:
+      massifs:
+        description: "Massifs : « all » pour tous, ou identifiants de assets/massifs.json séparés par des virgules"
+        default: "all"
+        required: true
+      res:
+        description: "Maille du relief en mètres (5 conseillé, 10 pour un essai rapide)"
+        default: "5"
+        required: true
+      zmax:
+        description: "Zoom maximal des tuiles (14 suffit : au-delà, la carte agrandit les tuiles)"
+        default: "14"
+        required: true
+      force:
+        description: "Recalculer même les massifs déjà faits avec ces paramètres"
+        type: boolean
+        default: false
+      reset:
+        description: "Repartir d'une pyramide vide (à utiliser avec « all » et « force » après un changement de paramètres)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: terrain
+  cancel-in-progress: false
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      massifs: ${{ steps.l.outputs.massifs }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy scipy
+      - id: l
+        env:
+          SPEC: ${{ inputs.massifs }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          M=$(python3 robot/terrain_avalanche.py --list "$SPEC" $FORCE)
+          echo "Massifs à calculer : $M"
+          echo "massifs=$M" >> "$GITHUB_OUTPUT"
+
+  calcul:
+    needs: liste
+    if: needs.liste.outputs.massifs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        massif: ${{ fromJSON(needs.liste.outputs.massifs) }}
+    env:
+      TA_CACHE: .cache-terrain
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy scipy rasterio numba Pillow
+      - uses: actions/cache@v4
+        with:
+          path: .cache-terrain
+          key: relief-${{ matrix.massif }}-${{ inputs.res }}-${{ github.run_id }}
+          restore-keys: relief-${{ matrix.massif }}-${{ inputs.res }}-
+      - name: Calculer les classes
+        run: python3 robot/terrain_avalanche.py --classes-only classes --massifs "${{ matrix.massif }}" --res "${{ inputs.res }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: classes-${{ matrix.massif }}
+          path: classes/*.tif
+          retention-days: 7
+
+  fusion:
+    needs: [liste, calcul]
+    if: always() && needs.liste.result == 'success' && needs.liste.outputs.massifs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy scipy rasterio Pillow
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: classes-*
+          path: classes
+          merge-multiple: true
+      - name: Fusionner en tuiles
+        env:
+          ZMAX: ${{ inputs.zmax }}
+          RESET: ${{ inputs.reset && '--reset' || '' }}
+        run: |
+          ls classes/*.tif > /dev/null 2>&1 || { echo "Aucun massif calculé : rien à fusionner"; exit 1; }
+          ls classes
+          python3 robot/terrain_avalanche.py --tiles-from classes/*.tif --zmax "$ZMAX" $RESET
+          du -sh assets/terrain-avalanche
+      - name: Enregistrer (uniquement assets/terrain-avalanche)
+        run: |
+          git config user.name "robot-neige"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terrain-avalanche
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Terrain avalancheux (bêta) : $(ls classes | sed 's/\.tif$//' | paste -sd, -)"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1
+      - name: Résumé
+        if: always()
+        run: |
+          echo "### Terrain avalancheux (bêta)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Demandés : ${{ needs.liste.outputs.massifs }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Calculés : $(ls classes 2>/dev/null | sed 's/\.tif$//' | paste -sd, -)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Tâches de calcul : ${{ needs.calcul.result }} (relancer le workflow reprend les massifs manquants)" >> "$GITHUB_STEP_SUMMARY"
