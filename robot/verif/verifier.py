@@ -26,7 +26,7 @@ from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 
 ICI = Path(__file__).resolve().parent
 DEFAUT_URL = "https://labonnetrace.fr"
-REPLIS = ["https://labonnetrace.github.io/strata/", "https://leordt.github.io/strata/"]
+REPLIS = ["https://la-bonne-trace.github.io/strata/", "https://leordt.github.io/strata/"]
 ECRANS = {"ordinateur": {"viewport": {"width": 1280, "height": 900}},
           "mobile": {"viewport": {"width": 390, "height": 844}, "is_mobile": True, "has_touch": True, "device_scale_factor": 2}}
 LOCALES = {"fr": "fr-FR", "en": "en-GB", "de": "de-DE"}
