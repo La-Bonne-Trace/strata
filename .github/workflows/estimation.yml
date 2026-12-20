@@ -1,0 +1,69 @@
+name: Estimation du niveau (expérimental)
+
+on:
+  workflow_dispatch:
+    inputs:
+      saisons:
+        description: "Saisons, première-dernière (2016 = hiver 2016-2017)"
+        default: "2016-2025"
+      pas:
+        description: "Un jour téléchargé sur N (l'historique 7 jours des bulletins comble les autres)"
+        default: "3"
+      massifs:
+        description: "Codes des massifs séparés par des virgules (vide = les 35)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estimation
+  cancel-in-progress: false
+
+jobs:
+  estimer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dépendances
+        run: pip install numpy pandas scikit-learn
+
+      - name: Cache des téléchargements (bulletins et météo)
+        uses: actions/cache@v4
+        with:
+          path: robot/estimation/cache
+          key: estimation-${{ inputs.saisons }}-${{ inputs.pas }}-${{ github.run_id }}
+          restore-keys: |
+            estimation-${{ inputs.saisons }}-${{ inputs.pas }}-
+            estimation-
+
+      - name: Collecte, entraînement, évaluation
+        run: >
+          python3 robot/estimation/estimation.py tout
+          --saisons "${{ inputs.saisons }}"
+          --pas "${{ inputs.pas }}"
+          --massifs "${{ inputs.massifs }}"
+
+      - name: Prédictions de test (artefact, non commité)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: estimation-predictions
+          path: robot/estimation/sorties/
+          if-no-files-found: ignore
+
+      - name: Commit du rapport seulement
+        run: |
+          git config user.name "robot-neige"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add robot/estimation/RAPPORT.md
+          if git diff --cached --quiet; then echo "Rapport inchangé"; exit 0; fi
+          git commit -m "Estimation expérimentale : rapport"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
