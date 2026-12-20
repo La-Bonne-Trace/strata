@@ -36,3 +36,9 @@ Site public d'avalanche, de neige et de préparation de sorties. Bulletins BERA 
 
 - Tester chaque page en fr, en et de, sur ordinateur et mobile, sans erreur JavaScript.
 - Monter les numéros de version (`?v=`) des fichiers modifiés et la version du service worker (`sw.js`).
+
+## Mode simple / avancé (v31)
+- `assets/mode.js` (chargé dans le head après i18n.js) : mode retenu dans localStorage `lbt-mode`, simple par défaut, posé sur `<html data-mode>`.
+- Tout élément avec `class="adv"` n'apparaît qu'en mode avancé. Nouvelle fonction technique, bêta ou expérimentale : la marquer `adv` par défaut.
+- Les pages écoutent l'événement `lbt-mode` pour couper ce qui doit l'être (ex. calques de la carte).
+- Le mode simple répond à « je peux y aller où aujourd'hui ? » : risque, pentes > 30°, bulletin en clair, Vérifier et Trouver.

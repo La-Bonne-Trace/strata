@@ -40,3 +40,5 @@ footer.site b{color:#eef3f7}
 .beta{display:inline-block;vertical-align:middle;margin-inline-start:6px;padding:3px 8px;border-radius:999px;background:#5b3fc4;color:#fff;border:1px solid rgba(255,255,255,.35);font:700 11px/1.1 Barlow,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 .beta-note{margin:8px 0 12px;padding:10px 14px;border-radius:10px;border-inline-start:4px solid #5b3fc4;background:light-dark(#f1edfc,#1d1838);color:var(--ink);font-size:15px;line-height:1.45}
 .beta-note b{color:inherit}
+
+.pill.key{font-weight:700;border-width:2px}

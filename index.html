@@ -17,10 +17,11 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#0c1620">
-<script src="assets/i18n.js?v=2"></script>
+<script src="assets/i18n.js?v=3"></script>
+<script src="assets/mode.js?v=1"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=9">
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="assets/site.css?v=11">
+<link rel="stylesheet" href="assets/site.css?v=12">
 <script src="assets/stats.js?v=9"></script>
 <style>.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#eef3f7}.brand img{border-radius:8px;flex:none}.brand b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}.brand small{display:block;font:500 13px/1.2 Barlow,sans-serif;color:#c9d5de;margin-top:2px}
 nav.site{display:flex;gap:2px}nav.site a{color:#c9d5de;text-decoration:none;padding:10px;border-radius:8px;font-weight:600;min-height:44px;display:flex;align-items:center}nav.site a[aria-current]{background:#eef3f7;color:#0c1620}
@@ -99,6 +100,8 @@ header.site.slim h1{font-size:20px}
 .tile svg{width:22px;height:22px;color:var(--acc);margin-top:2px}.tile b{display:block;font-size:15px;line-height:1.2}.tile small{display:block;font-size:13px;color:var(--soft);line-height:1.3;margin-top:2px}
 .tile:hover,.tile:focus-visible{border-color:var(--acc)}
 .tiles .tile:nth-child(5){grid-column:1/-1}
+.modebar{display:none}
+@media(max-width:760px){.modebar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-2px 0 10px;font-size:14px;font-weight:600;color:var(--soft)}}
 @media(max-width:360px){.tiles{grid-template-columns:1fr}}
 </style>
 </head>
@@ -122,6 +125,7 @@ header.site.slim h1{font-size:20px}
  </div>
  <section id="sheet" aria-live="polite">
   <button class="grab" id="grab" type="button" aria-label="Agrandir ou réduire le panneau"><i></i></button>
+  <div class="modebar" data-modesw><span>Affichage</span></div>
   <div id="sh"><div class="loading" role="status"><svg class="flake" viewBox="-12 -12 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><g transform="rotate(0)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(60)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(120)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(180)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(240)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(300)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g></g></svg><span>Chargement des bulletins…</span></div></div>
  </section>
 </main>
@@ -236,7 +240,7 @@ function overview(){document.body.classList.remove("hassel");
   ${Object.keys(R).some(isEU)?`<details class="regs eur"><summary><h3 style="display:inline">Ailleurs en Europe</h3> <span class="small">(${nbPays()} pays)</span></summary>${Object.entries(R).filter(([k])=>isEU(k)).map(([k,v])=>`<h3>${esc(v)}</h3><p>${esc(regionSummary(k))}</p>`).join("")}</details>`:""}
   <p class="note" id="nt"></p>
   ${D.europe?`<p class="note">${tx(`Pays voisins : bulletins officiels (SLF, avalanche.report et services européens), lus le ${esc(fd(D.europe.maj.slice(0,10),{weekday:"long",day:"numeric",month:"long"}))} à ${esc(D.europe.maj.slice(11).replace(":","h"))}.`,`Other countries: official bulletins (SLF, avalanche.report and other European services), read ${esc(fd(D.europe.maj.slice(0,10),{weekday:"long",day:"numeric",month:"long"}))} at ${esc(D.europe.maj.slice(11))}.`,`Andere Länder: offizielle Bulletins (SLF, avalanche.report und weitere europäische Dienste), abgerufen am ${esc(fd(D.europe.maj.slice(0,10),{weekday:"long",day:"numeric",month:"long"}))} um ${esc(D.europe.maj.slice(11))} Uhr.`)}</p>`:""}
-  <p class="note">${esc(majTxt())} · <a href="apprendre.html#bera">${tx("Comment lire le bulletin ?","How to read the bulletin?")}</a> · <span title="${tx("Version du site","Site version")}">v30</span> · ${langs()}</p>`;pend();
+  <p class="note">${esc(majTxt())} · <a href="apprendre.html#bera">${tx("Comment lire le bulletin ?","How to read the bulletin?")}</a> · <span title="${tx("Version du site","Site version")}">v31</span> · ${langs()}</p>`;pend();
  note();
 }
 function langs(){const N={fr:"Français",en:"English",de:"Deutsch"};return Object.keys(N).filter(l=>l!==LANG).map(l=>`<button type="button" class="lnk" data-l="${l}" translate="no">${N[l]}</button>`).join(" · ")}
@@ -346,7 +350,7 @@ $("geo").addEventListener("click",()=>{Stats.ev("carte/localisation");
 // Jours, régions, pentes
 function pills(){
  const ds=dates();
- setTimeout(pend);$("days").innerHTML=ds.map(d=>`<button type="button" class="pill day${cover(d)?"":" wait"}" data-d="${d}" aria-pressed="${d===day}">${esc(rel(d))}${cover(d)?"":tx(" · 16 h"," · 4 pm"," · 16 Uhr")}</button>`).join("")+`<button type="button" class="pill" id="slp" aria-pressed="${slopesOn}">Pentes &gt; 30°</button><button type="button" class="pill" id="sat" aria-pressed="${base==="ortho"}">Satellite</button>`+(CAT?`<button type="button" class="pill" id="cat" aria-pressed="${catOn}">${tx("Terrain avalancheux","Avalanche terrain","Lawinengelände")}<span class="beta">${tx("Bêta","Beta","Beta")}</span></button>`:"")+(SIG?`<button type="button" class="pill" id="sig" aria-pressed="${sigOn}">${tx("Signalements","Reports","Meldungen")} (${SIG.length})<span class="beta">${tx("Bêta","Beta","Beta")}</span></button>`:"");
+ setTimeout(pend);$("days").innerHTML=ds.map(d=>`<button type="button" class="pill day${cover(d)?"":" wait"}" data-d="${d}" aria-pressed="${d===day}">${esc(rel(d))}${cover(d)?"":tx(" · 16 h"," · 4 pm"," · 16 Uhr")}</button>`).join("")+`<button type="button" class="pill key" id="slp" aria-pressed="${slopesOn}">Pentes &gt; 30°</button><button type="button" class="pill" id="sat" aria-pressed="${base==="ortho"}">Satellite</button>`+(CAT?`<button type="button" class="pill adv" id="cat" aria-pressed="${catOn}">${tx("Terrain avalancheux","Avalanche terrain","Lawinengelände")}<span class="beta">${tx("Bêta","Beta","Beta")}</span></button>`:"")+(SIG?`<button type="button" class="pill adv" id="sig" aria-pressed="${sigOn}">${tx("Signalements","Reports","Meldungen")} (${SIG.length})<span class="beta">${tx("Bêta","Beta","Beta")}</span></button>`:"");
  const R=D.regions||{};
  const fr=Object.entries(R).filter(([k])=>!isEU(k)),eu=Object.entries(R).filter(([k])=>isEU(k)).sort((a,b)=>a[1].localeCompare(b[1],"fr"));
  $("regs").innerHTML=fr.map(([k,v])=>`<button type="button" class="pill" data-r="${esc(k)}">${esc(v)}</button>`).join("")+(eu.length?`<button type="button" class="pill" id="eubtn" aria-expanded="${!$("eulist").hidden}" aria-controls="eulist">Autres pays (${eu.length}) ▾</button>`:"");
@@ -361,7 +365,10 @@ $("days").addEventListener("click",e=>{
  day=b.dataset.d;store.set("jour",day);Stats.ev("carte/jour");pills();draw();sel?select(sel,false):overview();
 });
 function goRegion(e){const b=e.target.closest("button");if(!b)return;if(b.id==="eubtn"){const h=!$("eulist").hidden;$("eulist").hidden=h;b.setAttribute("aria-expanded",String(!h));return}$("eulist").hidden=true;const x=$("eubtn");if(x)x.setAttribute("aria-expanded","false");Stats.ev("carte/region",b.dataset.r);const ms=D.massifs.filter(m=>(m.region||"alpes")===b.dataset.r&&m.centre),ids=ms.map(m=>m.id);let bd=null;if(zones)zones.eachLayer(l=>{if(ids.includes(l.feature.properties.id))bd=bd?bd.extend(l.getBounds()):L.latLngBounds(l.getBounds().getSouthWest(),l.getBounds().getNorthEast())});if(!bd&&ms.length)bd=L.latLngBounds(ms.map(m=>m.centre)).pad(0.3);if(bd)map.flyToBounds(bd.pad(0.05),{duration:.6})}
-$("regs").addEventListener("click",goRegion);$("eulist").addEventListener("click",goRegion);
+$("regs").addEventListener("click",goRegion);
+// Retour au mode simple : on coupe les calques avancés.
+addEventListener("lbt-mode",e=>{if(e.detail!=="simple")return;if(catOn){catOn=false;if(catLy)map.removeLayer(catLy);$("catleg").hidden=true;if(zones)zones.setStyle(zstyle)}if(sigOn){sigOn=false;if(sigLy)map.removeLayer(sigLy);$("sigleg").hidden=true}if(D)pills()});
+$("eulist").addEventListener("click",goRegion);
 
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>Common.withEurope(j)).then(j=>{
  D=j;const ds=dates();

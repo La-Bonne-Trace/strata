@@ -16,10 +16,11 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#0c1620">
-<script src="assets/i18n.js?v=2"></script>
+<script src="assets/i18n.js?v=3"></script>
+<script src="assets/mode.js?v=1"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=9">
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="assets/site.css?v=11">
+<link rel="stylesheet" href="assets/site.css?v=12">
 <style>.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#eef3f7}.brand img{border-radius:8px;flex:none}.brand b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}.brand small{display:block;font:500 13px/1.2 Barlow,sans-serif;color:#c9d5de;margin-top:2px}
 nav.site{display:flex;gap:2px}nav.site a{color:#c9d5de;text-decoration:none;padding:10px;border-radius:8px;font-weight:600;min-height:44px;display:flex;align-items:center}nav.site a[aria-current]{background:#eef3f7;color:#0c1620}
 .tabbar{display:none}
@@ -247,22 +248,28 @@ async function driveMin(to){
 
 $("find").addEventListener("click",async()=>{
  if(!home)return;save();$("find").disabled=true;$("tload").hidden=false;Stats.ev("trouver/recherche");["meteo","envie","freq"].forEach(k=>{const v=$(k).value;if(v!=="indif")Stats.ev("trouver/filtre-"+k,v)});$("status").className="small";
+ let stage="départ";
  try{
   const min=+$("tmax").value,lvl=+$("lvl").value,dmax=+$("dmax").value;
   $("status").textContent="Calcul de la zone accessible en "+$("tmax").selectedOptions[0].text+"…";
-  const iso=await isochrone(min);
+  stage="zone";const iso=await isochrone(min);
   $("status").textContent="Recherche des itinéraires de ski de randonnée…";
   const bb=Reco.bbox(iso.g,6000).join(",");let docs=[],total=Infinity;
-  for(let off=0;off<total&&off<400;off+=100){const r=await fetch(`https://api.camptocamp.org/routes?act=skitouring&bbox=${bb}&limit=100&offset=${off}&pl=fr`);if(!r.ok)throw new Error("Camptocamp ne répond pas pour le moment.");const j=await r.json();total=j.total||0;docs=docs.concat(j.documents||[])}
+  stage="camptocamp";
+  for(let off=0;off<total&&off<400;off+=100){let j=null;
+   for(let k=0;k<2&&!j;k++){try{const r=await fetch(`https://api.camptocamp.org/routes?act=skitouring&bbox=${bb}&limit=100&offset=${off}&pl=fr`);if(r.ok)j=await r.json()}catch(e){}if(!j)await new Promise(z=>setTimeout(z,1200))}
+   if(!j){if(docs.length)break;throw new Error(tx("Camptocamp ne répond pas pour le moment. Réessayez dans une minute.","Camptocamp is not responding right now. Try again in a minute.","Camptocamp antwortet gerade nicht. Versuchen Sie es in einer Minute erneut."))}
+   total=j.total||0;docs=docs.concat(j.documents||[])}
+  stage="tri";
   let R=docs.map(Reco.route).filter(r=>r.pt&&(Reco.inPoly(r.pt,iso.g)||Reco.distToPoly(r.pt,iso.g)<=6000));
   const before=R.length;
   R=R.filter(r=>(Reco.ratingInt(r.rating)??2)<=lvl&&(!r.dplus||r.dplus<=dmax));
   R.forEach(r=>{const x=bulletinFor(r.pt);r.b=x.b;r.m=x.m;r.note=x.note;r.c=x.note==="absent"?{status:"hors",why:["Pas de bulletin disponible pour ce jour"]}:Reco.classify(r,x.b);r.km=Terrain.dist(home,r.pt)/1000});
-  $("status").textContent="Lecture des sorties récentes publiées sur Camptocamp…";
+  stage="sorties";$("status").textContent="Lecture des sorties récentes publiées sur Camptocamp…";
   let outs=[];
   try{for(let off=0;off<400;off+=100){const r=await fetch(`https://api.camptocamp.org/outings?act=skitouring&bbox=${bb}&limit=100&offset=${off}&pl=fr`);if(!r.ok)break;const j=await r.json();const d=j.documents||[];outs=outs.concat(d.map(Reco.outing));if(d.length<100)break}}catch(e){}
   Reco.attachFreq(R,outs,iso2(new Date()));
-  $("status").textContent="Prévisions météo des itinéraires…";
+  stage="météo";$("status").textContent="Prévisions météo des itinéraires…";
   const day=wantDate(),wx=await meteo(R.filter(r=>r.c.status==="ok"||r.c.status==="prudence").slice(0,80),day);
   R.sort(Reco.rankWith($("freq").value));
   // Le bulletin passe toujours avant la météo : on ne trie par le temps qu'à l'intérieur d'un même statut.
@@ -273,14 +280,14 @@ $("find").addEventListener("click",async()=>{
   const cand=R.filter(r=>r.c.status==="ok"||r.c.status==="prudence");
   const ugly=mode==="eviter"&&wx?cand.filter(r=>r.w&&r.w.bad):[];
   const good=cand.filter(r=>!ugly.includes(r)).slice(0,12),non=R.filter(r=>r.c.status==="non"),hors=R.filter(r=>r.c.status==="hors");
-  render(iso,good,non,hors,before,R.length,ugly,wx);
+  stage="affichage";render(iso,good,non,hors,before,R.length,ugly,wx);stage="route";
   $("status").textContent="Calcul des temps de route…";
   for(const r of good.slice(0,8)){
    try{const j=await (await fetch("https://api.camptocamp.org/routes/"+r.id)).json();r.access=Reco.accessPoint(j)}catch(e){}
    r.drive=await driveMin(r.access||r.pt);updCard(r,min);
   }
   $("status").textContent=iso.approx?"Zone accessible approximée à vol d'oiseau : le service de l'IGN n'a pas répondu.":"";
- }catch(e){$("status").textContent=e.message||"Recherche impossible pour le moment.";$("status").className="err"}
+ }catch(e){console.error("Trouver, étape "+stage,e);const own=e&&e.message&&/Camptocamp/.test(e.message);$("status").textContent=own?e.message:tx("Recherche impossible pour le moment (étape : "+stage+"). Réessayez, et si ça recommence, écrivez-nous à team@labonnetrace.fr avec ce message : ","Search failed (step: "+stage+"). Try again; if it happens again, email team@labonnetrace.fr with this message: ","Suche fehlgeschlagen (Schritt: "+stage+"). Erneut versuchen; falls es wieder passiert, schreiben Sie an team@labonnetrace.fr mit dieser Meldung: ")+String(e&&e.message||e).slice(0,120);$("status").className="err"}
  finally{$("tload").hidden=true;$("find").disabled=false}
 });
 

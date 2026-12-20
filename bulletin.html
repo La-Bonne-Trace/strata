@@ -16,7 +16,8 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#0c1620">
-<script src="assets/i18n.js?v=2"></script>
+<script src="assets/i18n.js?v=3"></script>
+<script src="assets/mode.js?v=1"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=9">
 <style>.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#eef3f7}.brand img{border-radius:8px;flex:none}.brand b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}.brand small{display:block;font:500 13px/1.2 Barlow,sans-serif;color:#c9d5de;margin-top:2px}
 
@@ -120,7 +121,7 @@ details.txt summary{cursor:pointer;list-style:none}details.txt summary::-webkit-
    <p class="small" id="mzones" style="margin:-6px 0 10px"></p>
    <svg id="coupe" viewBox="0 0 420 240" role="img" aria-label="Coupe de montagne avec épaisseurs de neige"></svg>
    <p class="small" id="hsnote"></p>
-   <div id="ventch" class="ventch" hidden></div>
+   <div id="ventch" class="ventch adv" hidden></div>
   </div>
   <aside class="side">
    <h3 style="font-size:22px;margin-bottom:6px">Pentes les plus exposées</h3>
@@ -147,7 +148,7 @@ details.txt summary{cursor:pointer;list-style:none}details.txt summary::-webkit-
   <h2>Ce que dit le bulletin</h2>
   <div id="probs"></div>
   <div class="it" id="italie"></div>
-  <div id="sigbul"></div>
+  <div id="sigbul" class="adv"></div>
  </div>
 </section>
 
@@ -169,7 +170,7 @@ details.txt summary{cursor:pointer;list-style:none}details.txt summary::-webkit-
 .sigb{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}.sigb h3{font-size:18px;margin:0 0 8px}.sigb .sigc{max-width:none;padding:8px 0;border-top:1px solid var(--line)}.sigb .sigc:first-of-type{border-top:0}.sigage{color:var(--soft);font-size:13px}.sigok{color:var(--r1);font-weight:600}.signo{color:var(--soft)}.sigl{margin:10px 0 0;font-size:15px}
 .ventch{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}.ventch h3{font-size:18px;margin:0 0 6px}.ventch ul{margin:0 0 6px;padding-left:18px;font-size:15px;line-height:1.45}.ventch p{margin:0}
 </style>
-<section class="band" style="background:var(--snow)">
+<section class="band adv" style="background:var(--snow)">
  <div class="wrap">
   <h2 id="htitle">Risque jour par jour</h2>
   <div id="hist"></div>
@@ -194,7 +195,7 @@ details.txt summary{cursor:pointer;list-style:none}details.txt summary::-webkit-
 .dtrack i{position:absolute;top:-3px;bottom:-3px;left:100%;width:2px;background:var(--r1)}
 .cf p{margin:6px 0;font-size:15px}
 </style>
-<section class="band">
+<section class="band adv">
  <div class="wrap">
   <h2>Couches fragiles suivies</h2>
   <p class="small" style="margin-top:-6px">Profondeur estimée sous la surface, sur une échelle de 0 à 1 m. Le trait vert marque le mètre de recouvrement.</p>
