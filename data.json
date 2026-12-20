@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T17:03",
+ "maj": "2026-12-20T18:58",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -16843,6 +16843,164 @@
    "source": "https://skitour.fr/neige/bulletin_avalanche_74.pdf"
   },
   {
+   "massif": "chablais",
+   "date": "2026-12-21",
+   "redige": "2026-12-20 16h",
+   "titre": "Instabilités dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "- Au-dessus de 1800 m, plaques à vent dans la neige récente, plus nombreuses et plus épaisses en montant en altitude.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "- Au-dessus de 1800 m, plaques à vent dans la neige récente, plus nombreuses et plus épaisses en montant en altitude.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "ATTENTION : Localement dans les pentes les plus en altitude en ubacs, une couche fragile persistante enfouie peut-être sollicitée dans le cas d'une avalanche en cascade.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Glissement",
+     "detail": "Rares avalanches de glissement : possibles en toute orientation dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "* En dessous de 1800 m : on retrouve une couche de neige fraiche rapidement sèche et de plus en plus épaisse en montant en altitude. L'épaisseur de neige récente atteint 40 cm à 1800 m. * Au-dessus de 1800 m : 40 cm de neige récente, travaillée par le vent dès la sortie des zones boisées, cartonnée proche des crêtes et sommets. Elle repose le plus souvent sur un fond dur, quelques fois sur un fond plus meuble dans les ubacs d'altitude abrités du vent. * Les averses de neige de la journée apportent 5/7 cm de neige supplémentaire.",
+   "enneigement": "L'enneigement est normal voire légèrement excédentaire pour la saison à toutes altitudes. Ce lundi matin, la neige est présente au sol dès 900 m. On peut chausser les skis à la montée à partir de 1200 m, les quantités de neige augmentent rapidement avec l'altitude. Une sous-couche est présente au-dessus de 1200 m dans les ubacs, 1400 m dans les adrets. Limite d'enneigement : 1100 m au nord, 1100 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 60,
+     "2000": 110
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 40,
+     "2000": 90
+    },
+    "approx": false,
+    "date": "2026-12-20"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "2500 m"
+    ],
+    "bas": "20 à 30 km/h",
+    "haut": "25 à 35 km/h",
+    "direction": "W"
+   },
+   "iso0": "1300 m (6h) · 1300 m (12h) · 1300 m (18h)",
+   "neige_prevue": "10 à 15 cm à 1800 m",
+   "tendance": {
+    "date": "2026-12-22",
+    "risque": 3,
+    "texte": "De faibles chutes de neige et un vent toujours sensible entretiennent les plaques en altitude. Risque en légère baisse."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     2500
+    ],
+    "commentaire": "Averses de neige, faiblisant au fil des heures. Températures à 2000 m : -6/-3°C.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1300,
+      "pluie_neige": 900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "W"
+       ],
+       [
+        35,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1300,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "W"
+       ],
+       [
+        25,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1300,
+      "pluie_neige": 900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "W"
+       ],
+       [
+        25,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués :\n* - Au-dessus de 1800 m, plaques à vent dans la neige récente, plus nombreuses et plus épaisses en montant en altitude. Ces plaques se sont formées avec le fort vent de sud-ouest dans la nuit de samedi à dimanche. On les retrouve parfois loin des crêtes, le plus souvent dans les orientations NW - N - E. Taille 1 à 2 (petite à moyenne). En dessous de 1800 m, ces plaques sont moins volumineuses, taille 1, parfois 2. \n- Quelques nouvelles plaques à vent se forment ce lundi au-dessus de 1800 m avec le vent d'ouest. Elle sont peu épaisses et se forment uniquement dans les secteurs les plus exposés au vent (crêtes, sommets). Facilement déclenchables par un skieur. Taille 1, rarement 2.\nObservables : transport de neige par le vent, zones d'accumulation, fissures sous les skis ... \n* ATTENTION : Localement dans les pentes les plus en altitude en ubacs, une couche fragile persistante enfouie peut-être sollicitée dans le cas d'une avalanche en cascade. Taille 2. \n\nDéparts spontanés :\n* Rares départs de neige fraiche, sous les plus fortes averses. Taille 1, rarement 2.\n* Rares avalanches de glissement : possibles en toute orientation dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 1 à 2.",
+   "resume": "Départs spontanés : Rares départs sous les plus fortes averses.\nDéclenchements skieurs : Plaques à vent dans la neige récente.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_1.pdf"
+  },
+  {
    "massif": "champsaur",
    "date": "2026-12-21",
    "redige": "2026-12-20 16h",
@@ -22026,7 +22184,7 @@
     ],
     [
      "2026-12-14",
-     30,
+     20,
      35,
      "N"
     ],
@@ -22065,6 +22223,12 @@
      50,
      70,
      "SW"
+    ],
+    [
+     "2026-12-21",
+     40,
+     45,
+     "W"
     ]
    ]
   },
@@ -23468,7 +23632,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "chablais": {
-   "cumul": 10,
+   "cumul": 30,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "aravis": {
