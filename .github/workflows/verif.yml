@@ -2,7 +2,7 @@ name: Vérification hebdo
 
 on:
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 6 * * 1"   # lundi, 7h17 heure de Paris (hiver)
   workflow_dispatch:
     inputs:
       url:
@@ -11,7 +11,7 @@ on:
         default: "https://labonnetrace.fr"
 
 permissions:
-  contents: read
+  contents: write
   issues: write
   actions: read
 
@@ -75,6 +75,19 @@ jobs:
               gh issue create --title "$TITRE" --body-file corps.md
             fi
           fi
+
+      - name: Publier le rapport dans le dépôt (robot/verif/dernier)
+        if: always()
+        run: |
+          rm -rf robot/verif/dernier && mkdir -p robot/verif/dernier
+          cp verif-sortie/rapport.md verif-sortie/resume.json robot/verif/dernier/ 2>/dev/null || true
+          cp verif-sortie/echec-*.png robot/verif/dernier/ 2>/dev/null || true
+          git config user.name "robot-neige"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A robot/verif/dernier
+          if git diff --cached --quiet; then echo "Rapport inchangé"; exit 0; fi
+          git commit -m "Vérification du $(date +'%F %Hh%M')"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
 
       - name: Échouer si un point grave est en échec
         if: steps.verif.outcome == 'failure'
