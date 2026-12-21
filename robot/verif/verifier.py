@@ -87,6 +87,8 @@ class Verificateur:
         ecran = point.get("ecran", "ordinateur")
         langue = point.get("langue", "fr")
         ctx = browser.new_context(locale=LOCALES.get(langue, "fr-FR"), user_agent=None, **ECRANS[ecran])
+        if point.get("mode") in ("simple", "avance"):
+            ctx.add_init_script(f"try{{localStorage.setItem('lbt-mode','{point['mode']}')}}catch(e){{}}")
         page = ctx.new_page()
         etat = {"erreurs": [], "reseau": []}
         page.on("pageerror", lambda e: etat["erreurs"].append(str(e)[:200]))
@@ -167,6 +169,27 @@ class Verificateur:
                 elif "texte" in e:
                     sel, rx = e["texte"]
                     page.wait_for_function("([s,r])=>{const el=document.querySelector(s);return el&&new RegExp(r).test(el.innerText)}", arg=[sel, rx], timeout=delai)
+                elif "remplir" in e:
+                    sel, val = e["remplir"]
+                    page.locator(sel).first.fill(val, timeout=delai)
+                elif "choisir" in e:
+                    sel, val = e["choisir"]
+                    page.locator(sel).first.select_option(val, timeout=delai)
+                elif "visible" in e:
+                    if not page.locator(e["visible"]).first.is_visible():
+                        return False, f"{e['visible']} devrait être visible"
+                elif "cache" in e:
+                    loc = page.locator(e["cache"])
+                    if loc.count() and loc.first.is_visible():
+                        return False, f"{e['cache']} devrait être masqué"
+                elif "attendre_fin" in e:
+                    # Attend qu'un texte d'état ne finisse plus par « … » (calcul en cours), puis lit les erreurs.
+                    sel = e["attendre_fin"]
+                    page.wait_for_function("s=>{const el=document.querySelector(s);return el&&!/…\\s*$/.test(el.innerText)&&!document.querySelector('#tload:not([hidden])')}", arg=sel, timeout=delai)
+                elif "pas_erreur" in e:
+                    loc = page.locator(e["pas_erreur"])
+                    if loc.count() and loc.first.is_visible():
+                        return False, "message d'erreur affiché : " + loc.first.inner_text()[:220]
                 elif "compte" in e:
                     sel, n = e["compte"]
                     c = page.locator(sel).count()
@@ -276,6 +299,38 @@ class Verificateur:
         if h > p.get("max_heures", 26) and en_saison(self.cfg):
             return Resultat(p, "échec", f"dernier passage réussi il y a {h:.0f} h")
         return Resultat(p, "ok", f"réussi il y a {h:.0f} h")
+
+    def t_statique(self, browser, p):
+        """Contrôles sur les fichiers du dépôt (pas le site en ligne) : casse, syntaxe JS, liens internes, cache hors ligne."""
+        import re as _re, shutil, subprocess
+        racine = ICI.parent.parent
+        pb = []
+        ignores = {".git", "node_modules", "__pycache__"}
+        fichiers = [f for f in racine.rglob("*") if not (set(f.relative_to(racine).parts) & ignores)]
+        vus = {}
+        for f in fichiers:
+            k = str(f.relative_to(racine)).lower()
+            if k in vus and vus[k] != f:
+                pb.append(f"collision de casse : {vus[k].relative_to(racine)} / {f.relative_to(racine)}")
+            vus[k] = f
+        if shutil.which("node"):
+            for js in sorted(list((racine / "assets").glob("*.js")) + [racine / "sw.js"]):
+                r = subprocess.run(["node", "--check", str(js)], capture_output=True, text=True)
+                if r.returncode:
+                    pb.append(f"JavaScript invalide : {js.name} ({r.stderr.strip().splitlines()[-1][:120] if r.stderr.strip() else ''})")
+        noms = {str(f.relative_to(racine)) for f in fichiers if f.is_file()}
+        for html in racine.glob("*.html"):
+            for h in _re.findall(r'href="([a-z0-9_-]+\.html)(?:[?#][^"]*)?"', html.read_text(encoding="utf-8")):
+                if h not in noms:
+                    pb.append(f"lien mort : {html.name} → {h}")
+        sw = (racine / "sw.js").read_text(encoding="utf-8")
+        m = _re.search(r"SHELL\s*=\s*\[(.*?)\];", sw, _re.S)
+        for u in _re.findall(r'"([^"]+)"', m.group(1) if m else ""):
+            if u not in ("./",) and u not in noms and u not in ("data.json",):
+                pb.append(f"sw.js : fichier absent du dépôt : {u}")
+        if pb:
+            return Resultat(p, "échec", f"{len(pb)} problème(s) : " + " ; ".join(sorted(set(pb))[:12]))
+        return Resultat(p, "ok", f"{len(fichiers)} fichiers contrôlés")
 
     # --- boucle -------------------------------------------------------------
     def lancer(self, filtre=None):

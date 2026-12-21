@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bêta : quelques questions avant de découvrir le site · La Bonne Trace</title>
+<meta name="description" content="Deux minutes pour nous dire comment vous pratiquez la montagne, avant de découvrir La Bonne Trace.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Bonne Trace">
+<meta property="og:title" content="Bêta : quelques questions avant de découvrir le site · La Bonne Trace">
+<meta property="og:description" content="Deux minutes pour nous dire comment vous pratiquez la montagne, avant de découvrir La Bonne Trace.">
+<meta property="og:image" content="https://labonnetrace.fr/icons/partage.png">
+<meta property="og:url" content="https://labonnetrace.fr/beta.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#0c1620">
+<script src="assets/i18n.js?v=4"></script>
+<script src="assets/mode.js?v=9"></script>
+<link rel="stylesheet" href="assets/fonts.css?v=9">
+<link rel="stylesheet" href="assets/site.css?v=12">
+<style>.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#eef3f7}.brand img{border-radius:8px;flex:none}.brand b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}.brand small{display:block;font:500 13px/1.2 Barlow,sans-serif;color:#c9d5de;margin-top:2px}
+nav.site{display:flex;gap:2px}nav.site a{color:#c9d5de;text-decoration:none;padding:10px;border-radius:8px;font-weight:600;min-height:44px;display:flex;align-items:center}nav.site a[aria-current]{background:#eef3f7;color:#0c1620}
+.tabbar{display:none}
+@media(max-width:760px){nav.site{display:none}.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:3000;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#0c1620;border-top:1px solid #24333f;padding-bottom:env(safe-area-inset-bottom,0px)}.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;color:#9fb0bd;text-decoration:none;font-size:13px;font-weight:600}.tabbar a[aria-current]{color:#fff}.tabbar a[aria-current] svg{color:#ff9a1f}.tabbar svg{width:22px;height:22px}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}}
+</style>
+<script src="assets/stats.js?v=9"></script>
+<style>
+.bqf{display:grid;gap:18px;max-width:640px}
+.bq{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0;display:grid;gap:8px}
+.bq legend{font-weight:700;font-size:17px;padding:0 4px}
+.bq-aide{margin:0}
+.bq-opts{display:grid;gap:6px}
+.bq-opt{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 10px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.bq-opt input{width:20px;height:20px;flex:none}
+.bq-opt:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.bq textarea,.bq input[type=text],.bq input[type=email]{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.bq-nps{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px}
+.bq-nps label{display:block}.bq-nps input{position:absolute;opacity:0}
+.bq-nps span{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:8px;font-weight:600;cursor:pointer}
+.bq-nps input:checked+span{background:var(--acc);border-color:var(--acc);color:#0c1620}
+.bq-nps input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.bq-npsl{display:flex;justify-content:space-between;margin:0}
+#bq-err{color:var(--r4);font-weight:600}
+.bq-fin{max-width:640px;display:grid;gap:12px}
+.bq-intro{max-width:640px;display:flex;gap:14px;align-items:flex-start;margin-bottom:18px;padding:14px;border-radius:14px;background:var(--snow)}
+.bq-intro img{border-radius:50%;object-fit:cover;flex:none}
+.bq-intro p{margin:0 0 8px;font-size:17px;line-height:1.45}.bq-intro p:last-child{margin:0}
+</style>
+</head>
+<body>
+<header class="site band">
+ <div class="wrap">
+  <div class="top"><h1 style="margin:0"><a class="brand" href="index.html" aria-label="La Bonne Trace, accueil"><img src="icons/logo.svg" alt="" width="34" height="34"><span><b>La Bonne Trace</b><small>Bon spot. Bon jour. Belle descente</small></span></a></h1><nav class="site" aria-label="Pages"><a href="index.html" title="Carte des massifs et du risque">Carte</a><a href="bulletin.html" title="Bulletin détaillé d'un massif">Bulletin</a><a href="itineraire.html" title="Vérifier un itinéraire">Vérifier</a><a href="sorties.html" title="Trouver une sortie">Trouver</a><a href="apprendre.html" title="Formation, glossaire et aide">Apprendre</a></nav></div>
+  <p class="lead" id="blead"></p>
+  <p id="bsub"></p>
+ </div>
+</header>
+<main class="band">
+ <div class="wrap" id="bq"><div class="loading" role="status">…</div></div>
+</main>
+<footer class="site band">
+ <div class="wrap">
+  <p class="warn">Ce site résume les bulletins officiels et aide à préparer une sortie. Il ne dit jamais qu'une pente est sûre : l'observation sur place et votre jugement décident.</p>
+ </div>
+</footer>
+<nav class="tabbar" aria-label="Pages"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Carte</span></a><a href="bulletin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 6 3-4 6 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bulletin</span></a><a href="itineraire.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Vérifier</span></a><a href="sorties.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Trouver</span></a><a href="apprendre.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v13.5" stroke="currentColor" stroke-width="2"/></svg><span>Apprendre</span></a></nav>
+<script src="assets/beta.js?v=3"></script>
+<script>
+document.title=tx("Bêta · La Bonne Trace","Beta · La Bonne Trace","Beta · La Bonne Trace");
+document.getElementById("blead").innerHTML=tx("Merci de tester La Bonne Trace","Thanks for testing La Bonne Trace","Danke, dass Sie La Bonne Trace testen")+' <span class="beta">'+tx("Bêta","Beta","Beta")+'</span>';
+document.getElementById("bsub").textContent=tx("Deux minutes, anonyme, et ça aide vraiment.","Two minutes, anonymous, and it really helps.","Zwei Minuten, anonym, und es hilft wirklich.");
+const intro=`<div class="bq-intro"><img src="assets/leo.jpg" alt="" width="72" height="72" onerror="this.remove()"><div><p>${tx("<b>Salut, c'est Léo !</b> Je construis un outil de montagne par et pour les pratiquants : bulletin avalanche, météo, pentes et itinéraires réunis au même endroit, pour mieux gérer le risque avalanche, bien organiser ses sorties et profiter à fond de la descente.","<b>Hi, it's Léo!</b> I'm building a mountain tool by and for the people who use it: avalanche bulletin, weather, slopes and routes in one place, to manage avalanche risk better, plan your outings well and make the most of the descent.","<b>Hallo, ich bin Léo!</b> Ich baue ein Bergsport-Werkzeug von Tourengehern für Tourengeher: Lawinenbericht, Wetter, Hangneigung und Touren an einem Ort, um das Lawinenrisiko besser einzuschätzen, Touren gut zu planen und die Abfahrt voll zu genießen.")}</p><p>${tx("La première version est en ligne, et j'ai besoin de vos retours, francs et sans filtre. Deux minutes de questions, et c'est parti !","The first version is live, and I need your honest feedback. Two minutes of questions, and off you go!","Die erste Version ist online, und ich brauche euer ehrliches Feedback. Zwei Minuten Fragen, und los geht's!")}</p></div></div>`;
+const fin=(el,ok)=>{el.innerHTML=`<div class="bq-fin"><h2>${tx("Merci !","Thank you!","Danke!")}</h2><p>${tx("À vous de jouer : explorez la carte, ouvrez le bulletin d'un massif que vous connaissez, vérifiez une trace. Quand vous aurez fait le tour, le bouton « Votre avis » en haut de chaque page vous attend.","Over to you: explore the map, open the bulletin of an area you know, check a route. When you're done, the « Feedback » button at the top of each page is waiting for you.","Jetzt sind Sie dran: Erkunden Sie die Karte, öffnen Sie den Lawinenbericht eines Gebiets, das Sie kennen, prüfen Sie eine Tour. Danach wartet oben auf jeder Seite der Knopf „Feedback“.")}</p><p class="small">${tx("Le bulletin officiel prime toujours. Le site ne dit jamais qu'une pente est sûre.","The official bulletin always comes first. The site never says a slope is safe.","Der offizielle Lawinenlagebericht hat immer Vorrang. Die Seite sagt nie, dass ein Hang sicher ist.")}</p><p><a class="btn primary" href="index.html">${tx("Découvrir La Bonne Trace","Discover La Bonne Trace","La Bonne Trace entdecken")}</a></p></div>`;el.scrollIntoView()};
+if(localStorage.getItem("lbt-avant")&&!new URLSearchParams(location.search).has("refaire"))fin(document.getElementById("bq"),true);else{Beta.questionnaire(document.getElementById("bq"),"avant",fin);document.getElementById("bq").insertAdjacentHTML("afterbegin",intro)}
+</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+</body>
+</html>

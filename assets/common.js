@@ -113,7 +113,7 @@
       x.problemes = (b.problemes || []).map((p, i) => Object.assign({}, p, { detail: o["p" + i] || p.detail }));
       x.orig = null;
     }
-    x.lang = "de"; x.traduit = null; x.anglais = true; x.allemand = true;
+    x.lang = "de"; x.traduit = null; x.anglais = true; x.allemand = !b.de_auto; x.deAuto = !!b.de_auto;
     return x;
   }
   // Liste déroulante des massifs : France d'abord, puis les pays voisins.
@@ -137,5 +137,27 @@
     const f = G.features.find(f => f.geometry.coordinates.some(p => inRing(lon, lat, p[0]) && !p.slice(1).some(h => inRing(lon, lat, h))));
     return f ? f.properties.id : null;
   }
-  root.Common = { COL, LV, FR, esc, pd, fd, iso, rel, store, norm, bulletinsOf, latest, forDate, brief, loadMassifs, massifAt, loadEurope, withEurope, massifOptions };
+  // Bandeau de fraîcheur : hors connexion, ou aucun bulletin français pour aujourd'hui dans nos données.
+  // Un bulletin du jour J est publié la veille vers 16 h ; s'il manque, on dit clairement de vérifier l'officiel.
+  function fraicheur(D, el) {
+    if (!el || !D) return;
+    const dates = [...new Set((D.bulletins || []).filter(b => !b.etranger).map(b => b.date))].sort();
+    const auj = iso(new Date()), last = dates[dates.length - 1] || "";
+    const msgs = [];
+    if (root.navigator && navigator.onLine === false)
+      msgs.push(T("Vous êtes hors connexion : vous voyez les dernières données enregistrées sur ce téléphone.", "You are offline: you are seeing the last data saved on this phone.", "Sie sind offline: Sie sehen die zuletzt auf diesem Gerät gespeicherten Daten."));
+    if (last && !dates.includes(auj))
+      msgs.push(T("Le bulletin du jour n'est pas encore dans nos données (dernier reçu : " + fd(last) + ").", "Today's bulletin is not in our data yet (latest received: " + fd(last) + ").", "Der heutige Bericht ist noch nicht in unseren Daten (zuletzt erhalten: " + fd(last) + ")."));
+    if (!msgs.length) { el.hidden = true; el.textContent = ""; return; }
+    el.hidden = false;
+    el.className = "fraicheur";
+    el.setAttribute("role", "alert");
+    el.textContent = msgs.join(" ") + " " + T("Vérifiez le bulletin officiel à jour avant de partir.", "Check the latest official bulletin before you go.", "Prüfen Sie vor dem Aufbruch den aktuellen offiziellen Lawinenbericht.");
+  }
+  if (root.addEventListener) {
+    root.addEventListener("offline", () => root.dispatchEvent(new Event("lbt-fraicheur")));
+    root.addEventListener("online", () => root.dispatchEvent(new Event("lbt-fraicheur")));
+  }
+
+  root.Common = { COL, LV, FR, esc, pd, fd, iso, rel, store, norm, bulletinsOf, latest, forDate, brief, loadMassifs, massifAt, loadEurope, withEurope, massifOptions, fraicheur };
 })(typeof window !== "undefined" ? window : globalThis);

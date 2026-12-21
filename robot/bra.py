@@ -21,6 +21,14 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 
+
+def ecrire_json(path, obj, **kw):
+    """Écriture atomique : fichier temporaire complet, puis remplacement (jamais de JSON à moitié écrit)."""
+    tmp = str(path) + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, **kw)
+    os.replace(tmp, path)
+
 ARCHIVE = "https://files.data.gouv.fr/meteofrance/data/BULLETIN/BRA"
 API = "https://public-api.meteofrance.fr/public/DPBRA/v1/massif/BRA?id-massif={id}&format=xml"
 UA = {"User-Agent": "labonnetrace-robot/1.0 (+https://labonnetrace.fr)"}
@@ -353,7 +361,7 @@ def main(path="data.json"):
         note = "Les bulletins sont lus automatiquement dans les données ouvertes de Météo-France (XML) : épaisseurs de neige exactes. Les types de problèmes d'avalanche sont repérés dans le texte du bulletin."
         if note not in D["limites"]:
             D["limites"].insert(0, note)
-        json.dump(D, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        ecrire_json(path, D, ensure_ascii=False, indent=1)
     status = {"passage": now.strftime("%Y-%m-%dT%H:%M"), "source": src if parsed else None, "bulletins_lus": len(parsed),
               "mis_a_jour": changed, "dates": sorted({k[1] for k in parsed}), "journal": log[-40:]}
     # Pays voisins (Suisse, Autriche, Tyrol du Sud…) : fichiers séparés, une panne ici ne bloque pas la France.
@@ -363,7 +371,7 @@ def main(path="data.json"):
         status.update(europe.main(os.path.dirname(os.path.abspath(path)) or "."))
     except Exception as e:
         status["europe"] = {"erreur": f"{type(e).__name__}: {e}"[:200]}
-    json.dump(status, open("robot.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    ecrire_json("robot.json", status, ensure_ascii=False, indent=1)
     print(json.dumps(status, ensure_ascii=False, indent=1))
     return 0
 

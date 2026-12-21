@@ -142,6 +142,108 @@ points:
     gravite: moyen
     origine: création 2026-12
 
+  - id: trouver-recherche
+    titre: Trouver va au bout d'une recherche réelle (Pontcharra, 1 h de route)
+    page: sorties.html
+    type: etapes
+    etapes:
+      - remplir: ["#home", "Pontcharra"]
+      - attendre: "#sugg button"
+      - clic: "#sugg button"
+      - choisir: ["#tmax", "60"]
+      - clic: "#find"
+      - attendre_fin: "#status"
+      - pas_erreur: "#status.err"
+      - texte: ["#list", "itinéraire"]
+    delai_ms: 90000
+    gravite: grave
+    origine: "bug signalé 2026-12-20 (Pontcharra, 1 h, erreur)"
+
+  - id: mode-simple
+    titre: En mode simple, l'interrupteur et le bouton d'avis sont là, les calques bêta sont masqués
+    page: index.html
+    mode: simple
+    type: etapes
+    etapes:
+      - attendre: ".modesw"
+      - compte: [".avisbtn", 1]
+      - cache: "#cat"
+      - cache: "#sig"
+    gravite: moyen
+    origine: v31 2026-12
+
+  - id: mode-avance-verifier
+    titre: En mode avancé, Vérifier montre le profil de la trace
+    page: itineraire.html
+    mode: avance
+    type: etapes
+    etapes:
+      - clic: "#demo"
+      - clic_si_present: "#go"
+      - attendre: "#sum"
+      - visible: "#prof"
+    delai_ms: 40000
+    gravite: mineur
+    origine: v31 2026-12
+
+  - id: mode-simple-verifier
+    titre: En mode simple, Vérifier donne le résumé sans le profil
+    page: itineraire.html
+    mode: simple
+    type: etapes
+    etapes:
+      - clic: "#demo"
+      - clic_si_present: "#go"
+      - attendre: "#sum"
+      - cache: "#prof"
+    delai_ms: 40000
+    gravite: mineur
+    origine: v31 2026-12
+
+  - id: beta-avant
+    titre: La page bêta (lien /guide) affiche le mot de Léo et le questionnaire « avant »
+    page: guide/
+    type: etapes
+    etapes:
+      - attendre: ".bq-intro"
+      - compte: ["fieldset.bq", 5]
+    gravite: moyen
+    origine: bêta 2026-12
+
+  - id: avis-apres
+    titre: La page « Votre avis » affiche le questionnaire « après »
+    page: avis.html
+    type: etapes
+    etapes:
+      - compte: ["fieldset.bq", 5]
+    gravite: moyen
+    origine: bêta 2026-12
+
+  - id: depot-statique
+    titre: "Dépôt sain : pas de collision de casse, JavaScript valide, pas de lien mort, cache hors ligne complet"
+    type: statique
+    gravite: grave
+    origine: audit 2026-12-20 (dossiers Annelise/annelise)
+
+  - id: bouton-flottant
+    titre: Le bouton flottant « Une suggestion ? » est présent hors de la carte
+    page: bulletin.html
+    type: etapes
+    etapes:
+      - compte: [".avisfab", 1]
+    gravite: mineur
+    origine: v33 2026-12
+
+  - id: apropos-faq
+    titre: La page « Qui sommes-nous » affiche le texte de Léo et au moins 15 questions fréquentes
+    page: apropos.html
+    type: etapes
+    etapes:
+      - attendre: ".qui"
+      - compte: [".faq details", 15]
+    gravite: mineur
+    origine: v33 2026-12
+
   - id: sortie
     titre: La page Sortie de groupe s'ouvre avec son formulaire
     page: sortie.html
@@ -211,6 +313,16 @@ points:
     langue: de
     gravite: mineur
     origine: création 2026-12
+
+  - id: baviere-allemand
+    titre: Le bulletin bavarois s'affiche en allemand (original ou traduction signalée)
+    page: bulletin.html?lang=de#DE-BY-12
+    type: element
+    selecteur: "#mkv"
+    texte: "Deutsch|Automatisch"
+    langue: de
+    gravite: moyen
+    origine: testeurs allemands 2026-12
 
   # --- Hors ligne --------------------------------------------------------
   - id: hors-ligne

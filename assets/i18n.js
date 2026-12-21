@@ -175,7 +175,7 @@
     "Ces modules aident à comprendre. Ils ne disent jamais qu'une pente est sûre : l'observation sur place, une formation pratique et votre jugement décident.": "These modules help you understand. They never say a slope is safe: what you observe on site, hands-on training and your own judgement decide.",
     // Aide, 404
     "Aide, glossaire et sources · La Bonne Trace": "Help and sources · La Bonne Trace", "Comment se servir du site, et ce que veulent dire les mots": "How to use the site", "Ce site résume les bulletins officiels et aide à préparer une sortie. Il ne dit jamais qu'une pente est sûre : l'observation sur place et votre jugement décident.": "This site summarises the official bulletins and helps you plan a tour. It never says a slope is safe: what you observe on site and your own judgement decide.", "Comprendre le bulletin d'avalanche : échelle de risque, rose des pentes, plaques à vent, couches fragiles. Glossaire, sources et mentions légales.": "About La Bonne Trace: how to use it, sources, privacy and legal notice.",
-    "Page introuvable · La Bonne Trace": "Page not found · La Bonne Trace", "Cette page n'existe pas": "This page does not exist", "Retour à": "Back to",
+    "Page introuvable · La Bonne Trace": "Page not found · La Bonne Trace", "Cette page n'existe pas": "This page does not exist", "Vous êtes arrivé ici par un lien ?": "Did a link bring you here?", "Dites-le-nous": "Tell us", ", on le répare.": ", we will fix it.", "Retour à": "Back to",
     // Pages France seulement
     "Vérifier un itinéraire · La Bonne Trace": "Check a route · La Bonne Trace", "Trouver une sortie · La Bonne Trace": "Find a tour · La Bonne Trace"
   };

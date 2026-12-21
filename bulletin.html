@@ -16,8 +16,8 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#0c1620">
-<script src="assets/i18n.js?v=3"></script>
-<script src="assets/mode.js?v=1"></script>
+<script src="assets/i18n.js?v=4"></script>
+<script src="assets/mode.js?v=9"></script>
 <link rel="stylesheet" href="assets/fonts.css?v=9">
 <style>.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#eef3f7}.brand img{border-radius:8px;flex:none}.brand b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}.brand small{display:block;font:500 13px/1.2 Barlow,sans-serif;color:#c9d5de;margin-top:2px}
 
@@ -36,6 +36,7 @@ button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.fraicheur{margin:0 0 10px;padding:10px 12px;border-radius:10px;background:#fff3cd;color:#5a3b00;border:2px solid #e0a100;font-size:15px;font-weight:600;line-height:1.4}
 </style>
 <script src="assets/stats.js?v=9"></script>
 </head>
@@ -79,6 +80,7 @@ dialog#picker::backdrop{background:rgba(12,22,32,.6)}
   <p class="small" id="maj" style="color:#9fb0bd;margin:10px 0 0">Chargement des bulletins…</p>
  </div>
 </header>
+<div class="wrap" style="padding-top:10px"><div id="fresh" hidden></div></div>
 
 <dialog id="picker" aria-labelledby="pktitle">
  <div class="pkhead"><h2 id="pktitle">Choisir un massif</h2><button id="pkclose" class="pkx" type="button" aria-label="Fermer">×</button></div>
@@ -265,7 +267,7 @@ footer .warn{font-size:17px;color:#eef3f7;max-width:70ch}
  </div>
 </footer>
 
-<script src="assets/common.js?v=13"></script>
+<script src="assets/common.js?v=15"></script>
 <script src="assets/signaler.js?v=2"></script>
 <script>
 {
@@ -402,9 +404,9 @@ function massif(id,date){
  if(b.neige_prevue)kv.push(["Neige prévue",esc(b.neige_prevue)]);
  const longEn=b.enneigement&&b.enneigement.length>140;
  if(b.enneigement&&!longEn)kv.push(["Enneigement",esc(b.enneigement)]);
- if(eu){kv.push(["Service",`<a href="${esc(b.source)}" target="_blank" rel="noopener">${esc(b.source_nom||cur.zones)}</a>`]);
+ if(eu){kv.push(["Service",`<a href="${esc(b.source)}" target="_blank" rel="noopener">${esc(b.source_nom?I18N.sv(b.source_nom):cur.zones)}</a>`]);
   const LG={en:"anglais",de:"allemand",it:"italien",sl:"slovène",es:"espagnol",ca:"catalan",no:"norvégien",nb:"norvégien",sv:"suédois",pl:"polonais",sk:"slovaque",cs:"tchèque"};
-  if(LANG!=="fr")kv.push([tx("","Language","Sprache"),b.allemand?tx("","","Deutsch, vom Lawinenwarndienst veröffentlicht"):b.anglais?tx("","English, published by the service","Englisch, vom Lawinenwarndienst veröffentlicht"):b.traduit?tx("","French machine translation (DeepL)","Maschinelle Übersetzung ins Französische (DeepL)"):tx("","French","Französisch")]);
+  if(LANG!=="fr")kv.push([tx("","Language","Sprache"),b.deAuto?tx("","","Automatisch aus dem Englischen übersetzt (DeepL)"):b.allemand?tx("","","Deutsch, vom Lawinenwarndienst veröffentlicht"):b.anglais?tx("","English, published by the service","Englisch, vom Lawinenwarndienst veröffentlicht"):b.traduit?tx("","French machine translation (DeepL)","Maschinelle Übersetzung ins Französische (DeepL)"):tx("","French","Französisch")]);
   else if(b.lang&&b.lang!=="fr")kv.push(["Langue",b.traduit?"Traduit automatiquement de l'"+esc(LG[b.lang]||b.lang)+" (DeepL)":"Texte en "+esc(LG[b.lang]||b.lang)]);
   kv.push([tx("Météo prévue","Forecast"),`<span id="euwx">${tx("Chargement…","Loading…")}</span>`]);}
  $("mkv").innerHTML=kv.map(([k,v])=>`<b>${k}</b><span>${k==="Rédigé"?esc(v):v}</span>`).join("");
@@ -517,7 +519,7 @@ addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(D&&h&&h!==c
 
 $("pkq").addEventListener("input",e=>pickList(e.target.value));
 $("pkq").addEventListener("keydown",e=>{if(e.key==="Enter"){const f=$("pklist").querySelector("button");if(f)f.click()}});
-fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>Common.withEurope(j)).then(j=>{D=j;if($("bload"))$("bload").remove();header();bilan();all();
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>Common.withEurope(j)).then(j=>{D=j;Common.fraicheur(D,$("fresh"));addEventListener("lbt-fraicheur",()=>Common.fraicheur(D,$("fresh")));if($("bload"))$("bload").remove();header();bilan();all();
  const h=location.hash.slice(1),known=id=>D.massifs.some(m=>m.id===id),last=store.get("last",null);
  const start=known(h)?h:known(last)?last:favs.find(known)||(LANG!=="fr"&&(D.massifs.find(m=>m.region==="suisse")||{}).id)||"maurienne";massif(start);
  if(!known(h)&&!known(last)&&!favs.length)openPicker(true)}).catch(()=>{$("maj").textContent="Impossible de charger les données."});

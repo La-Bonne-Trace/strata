@@ -17,7 +17,7 @@ Site public d'avalanche, de neige et de préparation de sorties. Bulletins BERA 
 - Ne jamais écrire le mot « kiffe ».
 - Textes courts et percutants. Le site vouvoie.
 - Clés d'API uniquement dans les secrets GitHub (`MF_API_KEY`, `DEEPL_API_KEY`). Jamais dans une conversation, jamais dans le code.
-- Le robot possède `data.json`, `robot.json`, `europe.json`, `europe-zones.json`, `signalements.json`, `conditions-ete.json` et le dossier `assets/terrain-avalanche/` : ne jamais les modifier à la main ni les inclure dans un envoi.
+- Le robot possède `data.json`, `robot.json`, `europe.json`, `europe-zones.json`, `signalements.json`, `conditions-ete.json` et les dossiers `assets/terrain-avalanche/` `robot/verif/dernier/`, `robot/beta/journal.md`, `assets/beta-config.json` (rapport de la vérification, à lire après chaque passage) : ne jamais les modifier à la main ni les inclure dans un envoi.
 - Les secrets GitHub du projet : `MF_API_KEY`, `DEEPL_API_KEY`, `FORMBRICKS_API_KEY`, `SIGNAL_CODES` (et `OPENMETEO_API_KEY` si on passe à une offre payante).
 - Données SLF : licence CC BY 4.0, lien visible vers slf.ch. Données swisstopo : usage commercial soumis à autorisation.
 
@@ -42,3 +42,14 @@ Site public d'avalanche, de neige et de préparation de sorties. Bulletins BERA 
 - Tout élément avec `class="adv"` n'apparaît qu'en mode avancé. Nouvelle fonction technique, bêta ou expérimentale : la marquer `adv` par défaut.
 - Les pages écoutent l'événement `lbt-mode` pour couper ce qui doit l'être (ex. calques de la carte).
 - Le mode simple répond à « je peux y aller où aujourd'hui ? » : risque, pentes > 30°, bulletin en clair, Vérifier et Trouver.
+
+## Bêta et pages humaines (v33)
+- Liens d'invitation `/guide`, `/pote`, `/club`, `/annelise`, `/anne-lise`, `/chloe`, `/daniel` (dossiers en minuscules uniquement ; 404.html renvoie /Daniel, /Chloé… vers la version minuscule sans accent), `/caf` (diffusion au CAF), `/daniel` (et `/Daniel`) → `beta.html?g=…` (questionnaire « avant », mot de Léo), bouton « Votre avis » → `avis.html` (« après », e-mail en fin, ton contributeur). Voir docs/beta.md.
+- `apropos.html` : « Qui sommes-nous » (Léo, projet perso, pas une entreprise) et 20 questions fréquentes en FR/EN/DE (assets/apropos.js).
+- Photo de Léo : `assets/leo.jpg` (facultative, la page s'en passe si absente).
+
+## Audit du 20/12/2026 (v33)
+- Jamais deux chemins qui ne diffèrent que par la casse : le point « depot-statique » de la vérification échoue sinon (il contrôle aussi `node --check`, les liens internes et la liste de `sw.js`).
+- Bandeau de fraîcheur (`Common.fraicheur`) sur la carte et le bulletin : hors connexion, ou pas de bulletin français du jour → « vérifiez le bulletin officiel ».
+- Robots : écritures JSON atomiques (`ecrire_json`) dans bra.py et europe.py.
+- GitHub Pages n'accepte pas d'en-têtes HTTP personnalisés (_headers inutile). Le dépôt est public : rien de secret dans les fichiers, les clés sont dans les secrets GitHub.

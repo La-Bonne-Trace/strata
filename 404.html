@@ -1,6 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page introuvable · La Bonne Trace</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0c1620;color:#eef3f7;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px}a{color:#ffe23a}</style><script src="assets/i18n.js?v=3"></script>
+<html lang="fr"><head><meta charset="utf-8"><script>
+// Adresse tapée avec majuscules ou accents (/Daniel, /Chloé, /ANNELISE) : on renvoie vers la version en minuscules sans accents.
+(function(){var d=location.pathname;try{d=decodeURIComponent(d)}catch(e){}
+var q=d.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+if(q!==d)location.replace(q+location.search+location.hash);})();
+</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page introuvable · La Bonne Trace</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0c1620;color:#eef3f7;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px}a{color:#ffe23a}</style><script src="assets/i18n.js?v=4"></script>
 </head>
-<body><main><h1>Cette page n'existe pas</h1><p>Retour à <a id="home" href="/">La Bonne Trace</a>.</p></main>
+<body><main><h1>Cette page n'existe pas</h1><p>Retour à <a id="home" href="/">La Bonne Trace</a>.</p><p style="font-size:15px">Vous êtes arrivé ici par un lien ? <a id="lien404" href="/avis.html?de=404">Dites-le-nous</a>, on le répare.</p></main>
 <script>const base=location.hostname.endsWith("github.io")?"/"+location.pathname.split("/")[1]+"/":"/";document.getElementById("home").href=base;setTimeout(()=>location.replace(base),2500)</script></body></html>

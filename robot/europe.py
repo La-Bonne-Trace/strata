@@ -12,6 +12,14 @@ Contours et noms : EAWS regions (CC0).
 import hashlib, json, math, os, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
+
+def ecrire_json(path, obj, **kw):
+    """Écriture atomique : fichier temporaire complet, puis remplacement (jamais de JSON à moitié écrit)."""
+    tmp = str(path) + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, **kw)
+    os.replace(tmp, path)
+
 UA = {"User-Agent": "labonnetrace-robot/1.0 (+https://labonnetrace.fr)"}
 
 # Services lus : code EAWS -> (pays, nom du service, page officielle)
@@ -382,17 +390,91 @@ def h16(t):
     return hashlib.sha1(t.encode("utf-8")).hexdigest()[:16]
 
 
-def deepl(texts, key, log):
+def deepl(texts, key, log, target=None):
     host = "https://api-free.deepl.com" if key.endswith(":fx") else "https://api.deepl.com"
     out = []
     for i in range(0, len(texts), 40):
         part = texts[i:i + 40]
-        body = json.dumps({"text": part, "target_lang": LANGUE.upper(), "preserve_formatting": True}).encode("utf-8")
+        body = json.dumps({"text": part, "target_lang": (target or LANGUE).upper(), "preserve_formatting": True}).encode("utf-8")
         req = urllib.request.Request(host + "/v2/translate", data=body, method="POST",
                                      headers={**UA, "Authorization": "DeepL-Auth-Key " + key, "Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=40) as rsp:
             out += [(t.get("text"), (t.get("detected_source_language") or "").lower()) for t in json.loads(rsp.read().decode("utf-8")).get("translations", [])]
     return out
+
+
+BUDGET_DE = 80000        # caractères par mois pour l'allemand de secours (Bavière…), dans la même limite DeepL
+
+
+def traduire_de(jours, E, now, log):
+    """Services germanophones sans version allemande publiée : traduction automatique de l'anglais (DeepL), signalée."""
+    key = os.environ.get("DEEPL_API_KEY", "").strip()
+    cache = {}
+    for d in (E.get("jours_avant") or {}).values():
+        for b in d.get("b", {}).values():
+            if b.get("de_auto") and b.get("de") and b.get("de_src"):
+                for f, h in b["de_src"].items():
+                    v = b["de"].get(f) if not f.startswith("p") else (b["de"].get("p") or [None] * 99)[int(f[1:])]
+                    if v:
+                        cache[h] = v
+    compte = E.get("deepl") or {}
+    mois = now.strftime("%Y-%m")
+    if compte.get("mois") != mois:
+        compte = {"mois": mois, "car": 0}
+    compte.setdefault("car_de", 0)
+    jobs = []  # (bulletin, champ, texte)
+    for d in jours.values():
+        for b in d["b"].values():
+            if b.get("service") not in ALLEMAND or b.get("de") or b.get("lang") != "en":
+                continue
+            o = b.get("orig") or {}
+            src = {f: o.get(f) or (b.get(f) if f not in o and not b.get("traduit") else None) for f in ("titre", "resume", "stabilite")}
+            t = b.get("tendance") or {}
+            src["tendance"] = o.get("tendance") or (t.get("texte") if not b.get("traduit") else None)
+            for i, pb in enumerate(b.get("problemes") or []):
+                src["p%d" % i] = o.get("p%d" % i) or (pb.get("detail") if "p%d" % i not in o and not b.get("traduit") else None)
+            src = {f: re.sub(r"^Tendance [^.]{1,20}\.\s*", "", v) for f, v in src.items() if v}
+            src = {f: v for f, v in src.items() if v}
+            if src:
+                jobs.append((b, src))
+    # La Bavière d'abord (testeurs allemands), puis les voisins ; le budget s'arrête où il s'arrête.
+    PRIO = ["DE-BY", "AT-08", "AT-05", "AT-06", "AT-04", "AT-03"]
+    jobs.sort(key=lambda j: PRIO.index(j[0]["service"]) if j[0]["service"] in PRIO else 99)
+    todo = []
+    for b, src in jobs:
+        for t in src.values():
+            h = h16(t)
+            if h not in cache and t not in todo:
+                if compte["car_de"] + sum(len(x) for x in todo) + len(t) > BUDGET_DE or compte.get("car", 0) + len(t) > 490000:
+                    continue
+                todo.append(t)
+    if todo and key:
+        try:
+            res = deepl(todo, key, log, "de")
+            for t, (de, det) in zip(todo, res):
+                if de:
+                    cache[h16(t)] = de
+            n = sum(len(t) for t in todo)
+            compte["car_de"] += n
+            compte["car"] = compte.get("car", 0) + n
+            log.append(f"allemand automatique : {len(todo)} textes, {compte['car_de']} caractères ce mois")
+        except Exception as e:
+            log.append(f"allemand automatique : {type(e).__name__} {str(e)[:80]}")
+    for b, src in jobs:
+        out, hs = {}, {}
+        for f, t in src.items():
+            v = cache.get(h16(t))
+            if not v:
+                continue
+            hs[f] = h16(t)
+            if f.startswith("p"):
+                ps = out.setdefault("p", [""] * len(b.get("problemes") or []))
+                ps[int(f[1:])] = v
+            else:
+                out[f] = v
+        if out.get("titre") or out.get("resume"):
+            b["de"], b["de_auto"], b["de_src"] = out, "DeepL", hs
+    E["deepl"] = compte
 
 
 def traduire(jours, E, now, log):
@@ -623,10 +705,13 @@ def version_en(kind, url, log, lang="en", p=None, date=None):
         urls.append(url.replace("/caaml/fr/", f"/caaml/{lang}/"))
     elif kind == "albina" and "_fr_" in url:
         urls.append(url.replace("_fr_", f"_{lang}_"))
+    elif kind == "lwe" and "_en_" in url:
+        urls.append(url.replace("_en_", f"_{lang}_"))
     elif kind == "eaws" and lang == "de" and p in ALLEMAND and date:
-        # L'agrégat européen est en anglais : la version allemande se lit chez avalanche.report / lawinen-warnung.eu.
-        urls += [f"https://static.lawinen-warnung.eu/bulletins/{date}/{date}_{p}_de_CAAMLv6.json",
-                 f"https://static.avalanche.report/bulletins/{date}/{date}_{p}_de_CAAMLv6.json"]
+        # L'agrégat européen est en anglais : la version allemande se lit chez lawinen-warnung.eu
+        # (un serveur par service depuis décembre 2026 : static.<service>.lawinen-warnung.eu) ou avalanche.report.
+        urls += [u for h in lwe_hosts(p) for u in (f"{h}/bulletins/{date}/{date}_{p}_de_CAAMLv6.json", f"{h}/bulletins/latest/{p}_de_CAAMLv6.json")]
+        urls.append(f"https://static.avalanche.report/bulletins/{date}/{date}_{p}_de_CAAMLv6.json")
     out = {}
     for u in urls:
         j = get_json(u, log, quiet=True)
@@ -646,6 +731,14 @@ def version_en(kind, url, log, lang="en", p=None, date=None):
     return out
 
 
+# Services publiés par lawinen-warnung.eu (Autriche hors Tyrol, Bavière, Slovénie).
+LWE = {"AT-03", "AT-04", "AT-05", "AT-06", "AT-08", "DE-BY", "SI"}
+
+
+def lwe_hosts(p):
+    return [f"https://static.{p.lower()}.lawinen-warnung.eu", "https://static.lawinen-warnung.eu"]
+
+
 def sources(p, date):
     """Adresses à essayer, de la plus riche (texte en français) à la plus sûre."""
     out = []
@@ -656,6 +749,9 @@ def sources(p, date):
         for lang in ("fr", "en"):
             out.append(("albina", f"https://avalanche.report/bulletins/{date}/{date}_{p}_{lang}_CAAMLv6.json"))
     out.append(("eaws", f"https://static.avalanche.report/eaws_bulletins/{date}/{date}-{p}.json"))
+    if p in LWE:
+        # Secours quand l'agrégat européen manque : le fichier du service lui-même.
+        out += [("lwe", f"{h}/bulletins/{date}/{date}_{p}_en_CAAMLv6.json") for h in lwe_hosts(p)]
     return out
 
 
@@ -673,7 +769,7 @@ def main(root="."):
         nz = zones(log, today.isoformat())
         if nz["features"]:
             Z = nz
-            json.dump(Z, open(zpath, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+            ecrire_json(zpath, Z, ensure_ascii=False, separators=(",", ":"))
     else:
         # Services ajoutés depuis la dernière lecture des contours : on ne télécharge que les leurs.
         have = {f["properties"].get("service") for f in Z["features"]}
@@ -682,7 +778,7 @@ def main(root="."):
             nz = zones(log, today.isoformat(), missing)
             if nz["features"]:
                 Z["features"] += nz["features"]
-                json.dump(Z, open(zpath, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+                ecrire_json(zpath, Z, ensure_ascii=False, separators=(",", ":"))
     for lg in ("en", "de"):
         if Z and Z.get("features") and any("nom_" + lg not in f["properties"] for f in Z["features"]):
             nn = noms_en(log, lg)
@@ -690,7 +786,7 @@ def main(root="."):
                 for f in Z["features"]:
                     pr = f["properties"]
                     pr["nom_" + lg] = nn.get(pr["id"]) or pr.get("nom_en") or pr.get("nom") or pr["id"]
-                json.dump(Z, open(zpath, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+                ecrire_json(zpath, Z, ensure_ascii=False, separators=(",", ":"))
     known = {f["properties"]["id"]: f["properties"] for f in (Z or {}).get("features", [])}
 
     epath = os.path.join(root, "europe.json")
@@ -758,7 +854,7 @@ def main(root="."):
                 pr["nom"] = noms[pr["id"]]
                 dirty = True
         if dirty:
-            json.dump(Z, open(zpath, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+            ecrire_json(zpath, Z, ensure_ascii=False, separators=(",", ":"))
     # Purge : bulletins orphelins et jours anciens (on garde 3 jours).
     keep = sorted(jours)[-3:]
     jours = {d: jours[d] for d in keep}
@@ -769,6 +865,10 @@ def main(root="."):
         traduire(jours, E, now, log)
     except Exception as e:
         log.append(f"traduction : {type(e).__name__} {str(e)[:80]}")
+    try:
+        traduire_de(jours, E, now, log)
+    except Exception as e:
+        log.append(f"allemand automatique : {type(e).__name__} {str(e)[:80]}")
     neige = E.get("neige") or {}
     try:
         sts = stations(log)
@@ -787,7 +887,7 @@ def main(root="."):
          "deepl": E.get("deepl", {}),
          "services": {k: {"pays": v[0], "nom": v[1], "url": v[2]} for k, v in SERVICES.items()},
          "jours": jours}
-    json.dump(E, open(epath, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    ecrire_json(epath, E, ensure_ascii=False, separators=(",", ":"))
     status = {"europe": {"passage": E["maj"], "lus": lus, "regions": sum(len(d["r"]) for d in jours.values()),
                          "contours": len((Z or {}).get("features", [])), "neige": len(neige), "journal": log[-30:]}}
     print(json.dumps(status, ensure_ascii=False, indent=1))

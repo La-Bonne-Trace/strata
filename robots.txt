@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /beta.html
+Disallow: /avis.html
+Disallow: /guide/
+Disallow: /pote/
+Disallow: /club/
+Disallow: /caf/
+Disallow: /chloe/
+Disallow: /daniel/
+Disallow: /annelise/
+Disallow: /anne-lise/
+Disallow: /robot/
+Disallow: /docs/
+
+Sitemap: https://labonnetrace.fr/sitemap.xml
