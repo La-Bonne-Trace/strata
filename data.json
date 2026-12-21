@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T18:55",
+ "maj": "2026-12-21T21:47",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -21415,7 +21415,7 @@
     ],
     "bas": "25 à 50 km/h",
     "haut": "85 à 95 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "2000 m (6h) · 1200 m (12h) · 1300 m (18h)",
    "neige_prevue": "5 à 15 cm à 1800 m",
@@ -22450,7 +22450,7 @@
     ],
     "bas": "5 à 15 km/h",
     "haut": "15 à 30 km/h",
-    "direction": "NE"
+    "direction": "NW"
    },
    "iso0": "1600 m (6h) · 1400 m (12h) · 1400 m (18h)",
    "neige_prevue": "1 à 2 cm à 1800 m",
@@ -23052,7 +23052,7 @@
     ],
     "bas": "10 à 20 km/h",
     "haut": "20 à 25 km/h",
-    "direction": "NE"
+    "direction": "N"
    },
    "iso0": "1400 m (6h) · 1300 m (12h) · 1400 m (18h)",
    "neige_prevue": "2 à 5 cm à 1800 m",
@@ -23466,7 +23466,7 @@
     ],
     "bas": "10 à 15 km/h",
     "haut": "10 à 15 km/h",
-    "direction": "W"
+    "direction": "S"
    },
    "iso0": "1600 m (6h) · 1300 m (12h) · 1500 m (18h)",
    "neige_prevue": "0 à 1 cm à 1800 m",
@@ -24415,7 +24415,7 @@
     ],
     "bas": "5 à 25 km/h",
     "haut": "10 à 35 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "1500 m (6h) · 1400 m (12h) · 1300 m (18h)",
    "neige_prevue": "7 à 15 cm à 1800 m",
@@ -24855,7 +24855,7 @@
     ],
     "bas": "10 à 40 km/h",
     "haut": "15 à 45 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "1400 m (6h) · 1200 m (12h) · 1300 m (18h)",
    "neige_prevue": "2 à 4 cm à 1800 m",
@@ -25169,7 +25169,7 @@
     ],
     "bas": "50 à 55 km/h",
     "haut": "75 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "2100 m (6h) · 1200 m (12h) · 1300 m (18h)",
    "neige_prevue": "10 à 20 cm à 1800 m",
@@ -25617,7 +25617,7 @@
     ],
     "bas": "15 à 30 km/h",
     "haut": "30 à 50 km/h",
-    "direction": "W"
+    "direction": "S"
    },
    "iso0": "1500 m (6h) · 1500 m (12h) · 1700 m (18h)",
    "neige_prevue": "1 à 5 cm à 1800 m",
@@ -25778,7 +25778,7 @@
     ],
     "bas": "10 à 15 km/h",
     "haut": "15 à 30 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "1700 m (6h) · 1400 m (12h) · 1400 m (18h)",
    "neige_prevue": "0 à 1 cm à 1800 m",
