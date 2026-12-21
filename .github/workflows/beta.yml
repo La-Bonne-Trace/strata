@@ -1,0 +1,36 @@
+name: Questionnaires bêta
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment_id:
+        description: "Environment ID Formbricks (réglages de l'espace de travail ; pas secret)"
+        required: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: beta
+  cancel-in-progress: false
+
+jobs:
+  creer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer les questionnaires chez Formbricks
+        env:
+          FORMBRICKS_API_KEY: ${{ secrets.FORMBRICKS_API_KEY }}
+        run: python3 robot/beta_questionnaires.py "${{ inputs.environment_id }}"
+      - name: Enregistrer la configuration et le journal
+        if: always()
+        run: |
+          git config user.name "robot-neige"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add robot/beta/journal.md assets/beta-config.json assets/signaler-config.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Questionnaires bêta"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
