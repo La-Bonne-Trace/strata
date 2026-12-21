@@ -1,5 +1,5 @@
 {
- "passage": "2026-12-20T21:59",
+ "passage": "2026-12-21T01:44",
  "source": "archive data.gouv.fr + API Météo-France",
  "bulletins_lus": 35,
  "mis_a_jour": 0,
@@ -7,150 +7,132 @@
   "2026-12-21"
  ],
  "journal": [
-  "archive 2026-12-19: 0 fichiers",
-  "  réponse : <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <title>No Files Available for Listing</title> </head> <body><h1>No Files Available for Listing</h1></body> </html> ",
   "archive 2026-12-20: 0 fichiers",
+  "  réponse : <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <title>No Files Available for Listing</title> </head> <body><h1>No Files Available for Listing</h1></body> </html> ",
+  "archive 2026-12-21: 0 fichiers",
   "  réponse : <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <title>No Files Available for Listing</title> </head> <body><h1>No Files Available for Listing</h1></body> </html> ",
   "api: 35 bulletins"
  ],
  "europe": {
-  "passage": "2026-12-20T21:59",
+  "passage": "2026-12-21T01:44",
   "lus": {
    "CH": [
-    "12-20:slf+de",
-    "12-21:slf+de"
+    "12-21:slf+de",
+    "12-22:slf+de"
    ],
    "AT-07": [
-    "12-20:albina+de",
     "12-21:albina+de"
    ],
    "IT-32-BZ": [
-    "12-20:albina+de",
     "12-21:albina+de"
    ],
    "IT-32-TN": [
-    "12-20:albina+de",
     "12-21:albina+de"
    ],
    "IT-23": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "IT-21": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "IT-25": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "IT-34": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "IT-36": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "IT-57": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "AT-02": [
-    "12-20:albina+de",
     "12-21:albina+de"
    ],
    "AT-08": [
-    "12-20:eaws+de",
     "12-21:eaws+de"
    ],
    "AT-05": [
-    "12-20:eaws",
-    "12-21:eaws"
+    "12-21:eaws+de"
    ],
    "AT-06": [
-    "12-20:eaws",
-    "12-21:eaws"
+    "12-21:eaws+de"
    ],
    "AT-04": [
-    "12-20:eaws",
-    "12-21:eaws"
+    "12-21:lwe+de"
    ],
    "AT-03": [
-    "12-20:eaws",
-    "12-21:eaws"
+    "12-21:lwe+de"
    ],
    "DE-BY": [
-    "12-20:eaws",
-    "12-21:eaws"
+    "12-21:eaws+de"
    ],
    "SI": [
-    "12-20:eaws",
-    "12-21:eaws"
-   ],
-   "ES-CT": [
-    "12-20:eaws"
+    "12-21:lwe"
    ],
    "ES-CT-L": [
-    "12-20:eaws",
-    "12-21:eaws"
-   ],
-   "ES": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "ES-AR": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "AD": [
-    "12-20:eaws",
-    "12-21:eaws"
+    "12-21:eaws",
+    "12-22:eaws"
    ],
    "NO": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "SE": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "GB": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "PL-12": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "PL": [
-    "12-20:eaws",
     "12-21:eaws"
    ],
    "SK": [
-    "12-20:eaws",
     "12-21:eaws"
-   ],
-   "CZ": [
-    "12-20:eaws"
    ]
   },
-  "regions": 1459,
+  "regions": 1113,
   "contours": 543,
-  "neige": 123,
+  "neige": 81,
   "journal": [
-   "  static.avalanche.report/eaws_bulletins/2026-12-21/2026-12-21-ES-CT.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-SI.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-21/2026-12-21-ES-CT.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-ES-CT.json : HTTPError HTTP Error 404: Not Found",
+   "ES-CT : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-21/2026-12-21-ES.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-ES.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "ES : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-ES-AR.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-NO.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-SE.json : HTTPError HTTP Error 404: Not Found",
    "FI : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2026-12-20/2026-12-20-IS.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-21/2026-12-21-IS.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-IS.json : HTTPError HTTP Error 404: Not Found",
    "IS : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-GB.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-PL-12.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-PL.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-SK.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-21/2026-12-21-CZ.json : HTTPError HTTP Error 404: Not Found",
-   "  static.avalanche.report/eaws_bulletins/2026-12-20/2026-12-20-UA.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-CZ.json : HTTPError HTTP Error 404: Not Found",
+   "CZ : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2026-12-21/2026-12-21-UA.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-22/2026-12-22-UA.json : HTTPError HTTP Error 404: Not Found",
    "UA : aucun bulletin",
-   "traduction : 33 textes, 173232 caractères ce mois",
-   "stations SLF : 268",
-   "stations avalanche.report : 146",
+   "traduction : 2 textes, 173300 caractères ce mois",
+   "allemand automatique : 54 textes, 14196 caractères ce mois",
+   "stations SLF : 134",
+   "  static.avalanche.report/weather_stations/stations.geojson : URLError <urlopen error [Errno 111] Connection refused>",
    "vent SLF : 62 stations, 129 régions"
   ]
  }
