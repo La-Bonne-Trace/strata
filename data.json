@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T18:56",
+ "maj": "2026-12-23T21:47",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -28366,7 +28366,7 @@
     ],
     "bas": "25 à 35 km/h",
     "haut": "15 à 35 km/h",
-    "direction": "E"
+    "direction": "N"
    },
    "iso0": "1500 m (6h) · 1800 m (12h) · 2000 m (18h)",
    "neige_prevue": "10 à 15 cm à 1800 m",
@@ -28818,7 +28818,7 @@
     ],
     "bas": "5 à 15 km/h",
     "haut": "10 à 15 km/h",
-    "direction": "NE"
+    "direction": "N"
    },
    "iso0": "1800 m (6h) · 2300 m (12h) · 2400 m (18h)",
    "neige_prevue": "0 à 5 cm à 1800 m",
@@ -30840,7 +30840,7 @@
     ],
     "bas": "10 à 15 km/h",
     "haut": "15 à 25 km/h",
-    "direction": "E"
+    "direction": "N"
    },
    "iso0": "1700 m (6h) · 2200 m (12h) · 2200 m (18h)",
    "neige_prevue": null,
@@ -31129,7 +31129,7 @@
     ],
     "bas": "15 à 30 km/h",
     "haut": "10 à 45 km/h",
-    "direction": "NE"
+    "direction": "N"
    },
    "iso0": "1700 m (6h) · 2000 m (12h) · 2000 m (18h)",
    "neige_prevue": null,
@@ -37392,7 +37392,7 @@
     [
      "2026-12-23",
      30,
-     55,
+     45,
      "N"
     ],
     [
@@ -39656,7 +39656,7 @@
     [
      "2026-12-17",
      20,
-     40,
+     45,
      "SW"
     ],
     [
@@ -39784,7 +39784,7 @@
     [
      "2026-12-23",
      35,
-     55,
+     35,
      "N"
     ],
     [
@@ -40153,8 +40153,8 @@
     [
      "2026-12-23",
      15,
-     25,
-     "NW"
+     15,
+     "NE"
     ],
     [
      "2026-12-24",
@@ -40551,7 +40551,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "devoluy": {
-   "cumul": 60,
+   "cumul": 50,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "champsaur": {
@@ -40567,7 +40567,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haut-var-haut-verdon": {
-   "cumul": 44,
+   "cumul": 43,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "mercantour": {
