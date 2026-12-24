@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T18:54",
+ "maj": "2026-12-24T21:46",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -37607,7 +37607,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "35 à 45 km/h",
-    "direction": "N"
+    "direction": "NE"
    },
    "iso0": "3300 m (6h) · 3400 m (12h) · 3600 m (18h)",
    "neige_prevue": null,

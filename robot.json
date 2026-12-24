@@ -1,8 +1,8 @@
 {
- "passage": "2026-12-24T18:54",
+ "passage": "2026-12-24T21:46",
  "source": "archive data.gouv.fr + API Météo-France",
  "bulletins_lus": 70,
- "mis_a_jour": 5,
+ "mis_a_jour": 1,
  "dates": [
   "2026-12-24",
   "2026-12-25"
@@ -14,7 +14,7 @@
   "api: 35 bulletins"
  ],
  "europe": {
-  "passage": "2026-12-24T18:54",
+  "passage": "2026-12-24T21:47",
   "lus": {
    "CH": [
     "12-24:slf+de",
@@ -66,26 +66,26 @@
    ],
    "AT-05": [
     "12-24:eaws+de",
-    "12-25:eaws+de"
+    "12-25:lwe+de"
    ],
    "AT-06": [
     "12-24:lwe+de",
-    "12-25:eaws+de"
+    "12-25:lwe+de"
    ],
    "AT-04": [
     "12-24:eaws+de",
-    "12-25:eaws+de"
+    "12-25:lwe+de"
    ],
    "AT-03": [
-    "12-24:eaws+de",
+    "12-24:lwe+de",
     "12-25:eaws+de"
    ],
    "DE-BY": [
-    "12-24:eaws+de",
-    "12-25:eaws+de"
+    "12-24:lwe+de",
+    "12-25:lwe+de"
    ],
    "SI": [
-    "12-24:eaws",
+    "12-24:lwe",
     "12-25:eaws"
    ],
    "ES-CT": [
@@ -100,31 +100,15 @@
     "12-24:eaws",
     "12-25:eaws"
    ],
-   "NO": [
-    "12-24:eaws",
-    "12-25:eaws"
-   ],
    "SE": [
-    "12-24:eaws",
     "12-25:eaws"
    ],
    "GB": [
     "12-24:eaws",
     "12-25:eaws"
    ],
-   "PL-12": [
-    "12-24:eaws",
-    "12-25:eaws"
-   ],
    "PL": [
     "12-25:eaws"
-   ],
-   "SK": [
-    "12-24:eaws",
-    "12-25:eaws"
-   ],
-   "CZ": [
-    "12-24:eaws"
    ],
    "UA": [
     "12-24:eaws",
@@ -135,20 +119,33 @@
   "contours": 543,
   "neige": 123,
   "journal": [
-   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-AT-06.json : URLError <urlopen error [Errno 111] Connection refused>",
    "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "ES-CT-L : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-ES.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-ES.json : HTTPError HTTP Error 404: Not Found",
    "ES : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-NO.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-NO.json : URLError <urlopen error timed out>",
+   "NO : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-SE.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-FI.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-FI.json : URLError <urlopen error timed out>",
    "FI : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-IS.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-IS.json : HTTPError HTTP Error 404: Not Found",
    "IS : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-PL-12.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-PL-12.json : URLError <urlopen error timed out>",
+   "PL-12 : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-PL.json : URLError <urlopen error [Errno 111] Connection refused>",
-   "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-CZ.json : HTTPError HTTP Error 404: Not Found",
-   "traduction : 24 textes, 350740 caractères ce mois",
+   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-SK.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-SK.json : URLError <urlopen error timed out>",
+   "SK : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2026-12-24/2026-12-24-CZ.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-25/2026-12-25-CZ.json : URLError <urlopen error timed out>",
+   "CZ : aucun bulletin",
+   "traduction : 3 textes, 350830 caractères ce mois",
    "stations SLF : 268",
    "stations avalanche.report : 146",
    "vent SLF : 65 stations, 129 régions"
