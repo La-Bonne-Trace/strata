@@ -52,7 +52,7 @@ APRES = [PROFIL, HIVER, OUTIL, OUTIL_AUTRE,
           "lowerLabel": {"default": "Pas du tout"}, "upperLabel": {"default": "Sans hésiter"}},
          plusieurs("ete", "Et hors de l'hiver, quelles autres activités de montagne pratiquez-vous ?", ["Randonnée", "Trail", "Alpinisme", "Escalade", "Via ferrata", "VTT", "Canyoning", "Parapente", "Pas de montagne l'été"]),
          texte("email", "Envie de suivre la suite ? (e-mail)", email=True),
-         plusieurs("contact", "Accord pour être recontacté·e", ["J'accepte d'être recontacté·e pour contribuer"])]
+         plusieurs("contact", "Accord pour être recontacté·e", ["J'accepte d'être recontacté·e pour contribuer", "Non"])]
 
 
 # Signalements de terrain (assets/signaler.js) : toutes les valeurs arrivent en texte.
@@ -71,9 +71,11 @@ def api(method, path, key, body=None):
 
 
 def questionnaire(nom, questions, env):
+    deja = {q["id"] for q in questions}
+    caches = [c for c in CACHES if c not in deja]
     return {"environmentId": env, "name": nom, "type": "link", "status": "inProgress",
             "welcomeCard": {"enabled": False}, "questions": questions,
-            "hiddenFields": {"enabled": True, "fieldIds": CACHES},
+            "hiddenFields": {"enabled": bool(caches), "fieldIds": caches},
             "endings": [{"id": "fin", "type": "endScreen", "headline": {"default": "Merci !"}}]}
 
 
@@ -113,7 +115,7 @@ def main():
     if ids.get("signalements"):
         # Le formulaire Signaler passe de l'e-mail à Formbricks.
         sp = RACINE / "assets" / "signaler-config.json"
-        sc = json.loads(sp.read_text(encoding="utf-8"))
+        sc = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else {}
         sc["provider"] = "formbricks"
         sc.setdefault("formbricks", {}).update({"base": BASE, "environmentId": env, "surveyId": ids["signalements"]})
         sp.write_text(json.dumps(sc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
