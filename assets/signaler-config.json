@@ -1,30 +1,30 @@
 {
-  "_aide": "Configuration des signalements. Pas de secret ici : tout est public. Choisir le fournisseur dans provider (formbricks, google ou email) et remplacer les valeurs REMPLACER en suivant docs/signalements-setup.md. Tant que le fournisseur choisi n'est pas complet, la page Signaler propose l'envoi par e-mail.",
-  "provider": "formbricks",
-  "ete": false,
-  "email": "team@labonnetrace.fr",
-  "formbricks": {
-    "_aide": "Formbricks (Berlin, hébergé à Francfort). Envoi direct depuis la page, sans clé. Le robot lit les réponses avec la clé FORMBRICKS_API_KEY rangée dans les secrets GitHub. Les identifiants des questions du sondage doivent être exactement : type, lat, lon, date, role, pseudo, texte, details, photo, code, langue.",
-    "base": "https://app.formbricks.com",
-    "environmentId": "REMPLACER",
-    "surveyId": "REMPLACER"
+ "_aide": "Configuration des signalements. Pas de secret ici : tout est public. Choisir le fournisseur dans provider (formbricks, google ou email) et remplacer les valeurs REMPLACER en suivant docs/signalements-setup.md. Tant que le fournisseur choisi n'est pas complet, la page Signaler propose l'envoi par e-mail.",
+ "provider": "formbricks",
+ "ete": false,
+ "email": "team@labonnetrace.fr",
+ "formbricks": {
+  "_aide": "Formbricks (Berlin, hébergé à Francfort). Envoi direct depuis la page, sans clé. Le robot lit les réponses avec la clé FORMBRICKS_API_KEY rangée dans les secrets GitHub. Les identifiants des questions du sondage doivent être exactement : type, lat, lon, date, role, pseudo, texte, details, photo, code, langue.",
+  "base": "https://app.formbricks.com",
+  "environmentId": "cmy1hpb6j2hkf01u876vk0c2r",
+  "surveyId": "cmy1ilnzu2lwn01tm4dz2kghl"
+ },
+ "google": {
+  "_aide": "Solution de rechange : Google Form + feuille publiée en CSV.",
+  "url": "https://docs.google.com/forms/d/e/REMPLACER/formResponse",
+  "entries": {
+   "type": "entry.REMPLACER_TYPE",
+   "lat": "entry.REMPLACER_LAT",
+   "lon": "entry.REMPLACER_LON",
+   "date": "entry.REMPLACER_DATE",
+   "role": "entry.REMPLACER_ROLE",
+   "pseudo": "entry.REMPLACER_PSEUDO",
+   "texte": "entry.REMPLACER_TEXTE",
+   "details": "entry.REMPLACER_DETAILS",
+   "photo": "entry.REMPLACER_PHOTO",
+   "code": "entry.REMPLACER_CODE",
+   "langue": "entry.REMPLACER_LANGUE"
   },
-  "google": {
-    "_aide": "Solution de rechange : Google Form + feuille publiée en CSV.",
-    "url": "https://docs.google.com/forms/d/e/REMPLACER/formResponse",
-    "entries": {
-      "type": "entry.REMPLACER_TYPE",
-      "lat": "entry.REMPLACER_LAT",
-      "lon": "entry.REMPLACER_LON",
-      "date": "entry.REMPLACER_DATE",
-      "role": "entry.REMPLACER_ROLE",
-      "pseudo": "entry.REMPLACER_PSEUDO",
-      "texte": "entry.REMPLACER_TEXTE",
-      "details": "entry.REMPLACER_DETAILS",
-      "photo": "entry.REMPLACER_PHOTO",
-      "code": "entry.REMPLACER_CODE",
-      "langue": "entry.REMPLACER_LANGUE"
-    },
-    "csv": "https://docs.google.com/spreadsheets/d/e/REMPLACER/pub?gid=REMPLACER&single=true&output=csv"
-  }
+  "csv": "https://docs.google.com/spreadsheets/d/e/REMPLACER/pub?gid=REMPLACER&single=true&output=csv"
+ }
 }
