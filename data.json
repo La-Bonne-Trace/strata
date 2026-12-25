@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T18:49",
+ "maj": "2026-12-25T21:43",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -42990,7 +42990,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "10 à 30 km/h",
-    "direction": "NW"
+    "direction": "W"
    },
    "iso0": "3800 m (6h) · 3800 m (12h) · 3800 m (18h)",
    "neige_prevue": null,
@@ -43124,7 +43124,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "10 à 25 km/h",
-    "direction": "NW"
+    "direction": "W"
    },
    "iso0": "3800 m (6h) · 3800 m (12h) · 3800 m (18h)",
    "neige_prevue": null,
@@ -45680,7 +45680,7 @@
     ],
     "bas": "5 km/h",
     "haut": "10 à 25 km/h",
-    "direction": "NW"
+    "direction": "W"
    },
    "iso0": "3800 m (6h) · 3800 m (12h) · 3800 m (18h)",
    "neige_prevue": null,
@@ -46164,7 +46164,7 @@
     ],
     "bas": "5 km/h",
     "haut": "10 à 25 km/h",
-    "direction": "NW"
+    "direction": "W"
    },
    "iso0": "3800 m (6h) · 3800 m (12h) · 3800 m (18h)",
    "neige_prevue": null,
