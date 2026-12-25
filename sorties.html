@@ -68,4 +68,330 @@ nav.site{display:flex;gap:2px}nav.site a{color:#c9d5de;text-decoration:none;padd
    <div class="field"><label for="meteo">Météo</label><select id="meteo"><option value="indif">Indifférent</option><option value="beau">Privilégier le beau temps</option><option value="eviter">Écarter le mauvais temps</option></select></div>
    </details>
    <button class="btn primary" id="find" type="button" disabled>Trouver des sorties</button>
-   <div class="full" id="tload" hidden style="margin-bottom:-8px"><svg class="flake" style="width:26px;height:26px" viewBox="-12 -12 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><g transform="rotate(0)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(60)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2
+   <div class="full" id="tload" hidden style="margin-bottom:-8px"><svg class="flake" style="width:26px;height:26px" viewBox="-12 -12 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><g transform="rotate(0)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(60)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(120)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(180)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(240)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g><g transform="rotate(300)"><path d="M0 0V-10M0-6.5L-3-9.5M0-6.5L3-9.5M0-3L-2-5M0-3L2-5"/></g></g></svg></div>
+   <p id="status" class="small full" aria-live="polite"></p>
+   <p class="notsafe full">Aucune sortie n'est sûre par principe. Les suggestions sont des itinéraires dont la cotation, les orientations et les altitudes déclarées s'accordent avec le bulletin. Vérifiez la trace, puis les conditions sur place.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#res{display:none}
+#res.on{display:block}
+#sum{font:600 clamp(26px,4vw,40px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 6px}
+#map{height:min(55vh,520px);min-height:340px;border-radius:14px;overflow:hidden;background:var(--snow);margin:12px 0 18px}
+.keys{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}
+.keys span{display:inline-flex;align-items:center;gap:6px}
+.keys i{width:14px;height:14px;border-radius:50%;display:inline-block;border:2px solid #0c1620}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-top:8px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg);display:flex;flex-direction:column;gap:6px}
+.card.ok{border-top-color:#2fa84f}.card.prudence{border-top-color:#ff9a1f}.card.non{border-top-color:#ff3b2f}
+.card h3{font-size:23px}
+.card.far{opacity:.6}
+.badge{align-self:flex-start;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;color:#0c1620}
+.badge.ok{background:#9be15d}.badge.prudence{background:#ff9a1f}.badge.non{background:#ff3b2f;color:#fff}.badge.hors{background:var(--line);color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.snow{margin:4px 0 0;font-size:15px}.snow summary{cursor:pointer;list-style:none}.snow summary::-webkit-details-marker{display:none}.snow summary::after{content:" ▾";color:var(--soft)}.snow.good b{color:light-dark(#1f7a1f,#9be15d)}.snow.bad b{color:var(--soft)}.snow ul{margin:4px 0;padding-inline-start:20px;font-size:14px}.snow p{margin:2px 0}
+.wx{margin:6px 0 0;font-size:15px}.wx .conf{font-style:normal;font-size:12px;font-weight:600;padding:1px 7px;border-radius:99px;background:var(--snow);border:1px solid var(--line);white-space:nowrap}.wx .conf.inc{border-color:var(--r3)}.wxb{display:block;font-size:13px;color:var(--soft)}.wx b{font-weight:600}.wx span{color:var(--soft);font-size:14px}.wx.bad b{color:light-dark(#b3261e,#ff8a80)}
+.card ul{margin:0;padding-inline-start:18px;font-size:15px}
+.card .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.card .acts a{text-decoration:none;display:inline-flex;align-items:center}
+details.more{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+details.more summary{cursor:pointer;font-weight:600;min-height:32px}
+details.more li{margin:4px 0;font-size:15px}
+</style>
+<section class="band" id="res" style="padding-top:0">
+ <div class="wrap">
+  <p id="sum"></p>
+  <p class="small" id="sumsub"></p>
+  <div class="keys"><span><i style="background:#9be15d"></i>Compatible avec le bulletin</span><span><i style="background:#ff9a1f"></i>Possible avec prudence</span><span><i style="background:#ff3b2f"></i>Déconseillé avec ce bulletin</span><span><i style="background:#fff"></i>Départ</span></div>
+  <div id="map" role="region" aria-label="Carte des suggestions"></div>
+  <div id="list"></div>
+  <details class="more" id="uglybox" hidden><summary id="uglysum"></summary><ul id="uglylist"></ul></details>
+  <details class="more" id="nonbox"><summary id="nonsum"></summary><ul id="nonlist"></ul></details>
+  <p class="small" id="horsnote"></p>
+  <p class="small" id="wxnote"></p>
+ </div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px 28px}
+.how h3{font-size:22px;margin-bottom:4px}
+.how p,.how li{margin:0 0 6px;font-size:15px}
+.how ul{padding-inline-start:18px;margin:0}
+</style>
+<section class="band" style="background:var(--snow)">
+ <div class="wrap">
+  <h2>Comment les suggestions sont choisies</h2>
+  <div class="how">
+   <div>
+    <h3>La zone accessible</h3>
+    <p>Le service d'itinéraire de l'IGN calcule la zone que vous atteignez en voiture dans le temps choisi. On garde les itinéraires dont le point de référence est dans cette zone ou à moins de 6 km. Pour les meilleures suggestions, le temps de route jusqu'au parking est ensuite calculé.</p>
+   </div>
+   <div>
+    <h3>Vos critères</h3>
+    <p>Cotation de ski (échelle Toponeige, de 1 à 5) au plus égale à votre niveau, dénivelé positif au plus égal au maximum choisi. Les fiches sans dénivelé renseigné sont gardées et signalées.</p>
+   </div>
+   <div>
+    <h3>La qualité de la neige</h3>
+    <p>Parce qu'une bonne trace, c'est aussi une belle descente, chaque suggestion indique une qualité de neige probable : conditions décrites dans les sorties publiées ces 10 derniers jours sur Camptocamp, neige froide ou de printemps citée par le bulletin selon l'orientation, neige fraîche des 7 derniers jours, lumière et vent. C'est une estimation à confirmer sur place. Comme la météo, elle ne départage que des sorties qui ont le même avis du bulletin.</p>
+    <h3>La météo</h3>
+    <p>Pour chaque suggestion : le ciel prévu entre 8h et 14h, les rafales et l'isotherme, un indice de fiabilité, et ce qu'en dit le bulletin du massif. On part du bulletin de Météo-France, on affine au point de départ avec le modèle AROME, et on compare avec deux autres modèles. La météo ne départage que des sorties qui ont le même avis du bulletin avalanche. <a href="aide.html#methode-meteo">Toute la méthode</a>.</p>
+    <h3>La fréquentation</h3>
+    <p>Elle est estimée à partir des sorties publiées sur Camptocamp ces 30 derniers jours pour chaque itinéraire : forte à partir de 5, moyenne de 2 à 4, faible en dessous. Seule une partie des skieurs publie ses sorties, c'est donc un ordre de grandeur. La fréquentation départage les suggestions sans jamais passer avant le bulletin.</p>
+    <p>Une pente souvent tracée a tendance à être mieux stabilisée, mais du monde au-dessus de soi est un danger de plus. Peu fréquentée veut aussi dire : pas de traces et peu d'aide en cas de problème.</p>
+   </div>
+   <div>
+    <h3>Le bulletin</h3>
+    <ul>
+     <li><b>Déconseillé</b> : au risque 4, dès la cotation 2 ; au risque 3, cotation 3 et plus, ou cotation 2 dans une orientation citée ; au risque 2, cotation 3 et plus dans une orientation citée ; exposition E3-E4 dans une orientation citée.</li>
+     <li><b>Prudence</b> : orientation citée, problème avalancheux qui concerne le secteur, ou risque 3 sur un itinéraire de cotation 2.</li>
+     <li><b>Compatible</b> : aucune de ces situations.</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Limites</h3>
+    <p>Le classement repose sur ce que déclarent les fiches Camptocamp, rédigées par des bénévoles, et sur un bulletin qui décrit tout un massif. Une fiche « compatible » peut traverser une pente raide non signalée : analysez sa trace.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="site band">
+ <div class="wrap">
+  <p class="warn">Ces suggestions aident à choisir où regarder. Elles ne disent jamais qu'une sortie est sûre : l'observation sur place et votre jugement décident.</p>
+  <p>Itinéraires : Camptocamp (licence CC-BY-SA). Zone accessible, temps de route et cartes : IGN Géoplateforme. Bulletins : Météo-France.</p>
+ </div>
+</footer>
+
+<script src="vendor/leaflet.js"></script>
+<script src="assets/map.js?v=10"></script>
+<script src="assets/terrain.js?v=10"></script>
+<script src="assets/reco.js?v=10"></script>
+<script src="assets/common.js?v=15"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const FR={N:"N",NE:"NE",E:"E",SE:"SE",S:"S",SW:"SO",W:"O",NW:"NO"};
+const COND={excellent:"excellentes",good:"bonnes",average:"moyennes",poor:"mauvaises",awful:"très mauvaises"};
+const fdate=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(LOC,{day:"numeric",month:"short"})};
+function freqLine(f){if(!f||f.level==="inconnue")return"Fréquentation inconnue";
+ let t="Fréquentation "+f.level+" · "+(f.n30?f.n30+" sortie"+(f.n30>1?"s":"")+" publiée"+(f.n30>1?"s":"")+" en 30 jours":"aucune sortie publiée en 30 jours");
+ if(f.last)t+=" · dernière le "+fdate(f.last.date)+(f.last.cond&&COND[f.last.cond]?", conditions "+COND[f.last.cond]:"");return t}
+const LBL={ok:"Compatible avec le bulletin",prudence:"Possible avec prudence",non:"Déconseillé avec ce bulletin",hors:"Hors des massifs suivis"};
+const COL={ok:"#9be15d",prudence:"#ff9a1f",non:"#ff3b2f",hors:"#c9d5de"};
+const fr=s=>s.replace(/\b(SW|NW|W)\b/g,m=>FR[m]);
+let D=null,home=null,map=null,lyr=null;
+
+// Réglages mémorisés sur l'appareil
+let saved={};try{saved=JSON.parse(localStorage.getItem("reco")||"{}")}catch(e){}
+["tmax","lvl","dmax","freq","meteo","envie"].forEach(id=>{if(saved[id])$(id).value=saved[id]});
+if(saved.home){home=saved.home;$("home").value=home.label;}
+// Résumé des critères repliés, pour voir d'un coup d'œil ce qui filtre.
+function moreSum(){const t=[];const o=id=>$(id).options[$(id).selectedIndex].text;t.push("dénivelé "+o("dmax"));if($("freq").value!=="indif")t.push(o("freq").toLowerCase());if($("envie").value!=="indif")t.push(o("envie").toLowerCase());if($("meteo").value!=="indif")t.push(o("meteo").toLowerCase());$("moresum").textContent="· "+t.join(", ")}
+["dmax","freq","envie","meteo"].forEach(id=>$(id).addEventListener("change",moreSum));moreSum();
+// Jour partagé avec la carte, le Bulletin et Vérifier.
+{const t=new Date(),pad=n=>String(n).padStart(2,"0"),isoL=x=>x.getFullYear()+"-"+pad(x.getMonth()+1)+"-"+pad(x.getDate()),today=isoL(t),tom=isoL(new Date(t.getFullYear(),t.getMonth(),t.getDate()+1));let j=null;try{j=JSON.parse(localStorage.getItem("jour"))}catch(e){}
+ if(j===today)$("jour").value="auj";else if(j===tom)$("jour").value="demain";
+ $("jour").addEventListener("change",()=>{try{localStorage.setItem("jour",JSON.stringify($("jour").value==="auj"?today:tom))}catch(e){}})}
+const save=()=>{try{localStorage.setItem("reco",JSON.stringify({home,tmax:$("tmax").value,lvl:$("lvl").value,dmax:$("dmax").value,freq:$("freq").value,meteo:$("meteo").value,envie:$("envie").value}))}catch(e){}};
+["tmax","lvl","dmax","freq","meteo","envie"].forEach(id=>$(id).addEventListener("change",save));
+const ready=()=>{$("find").disabled=!home};ready();
+
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>Common.withEurope(j)).then(j=>{D=j}).catch(()=>{});
+
+// Autocomplétion du point de départ (IGN)
+let tm=null;
+$("home").addEventListener("input",e=>{home=null;ready();clearTimeout(tm);const q=e.target.value.trim();if(q.length<3){$("sugg").hidden=true;return}
+ tm=setTimeout(async()=>{try{const r=await fetch("https://data.geopf.fr/geocodage/completion/?"+new URLSearchParams({text:q,maximumResponses:6,type:"StreetAddress,PositionOfInterest"}));const j=await r.json();
+  const res=(j.results||[]).filter(x=>isFinite(x.x)&&isFinite(x.y));
+  $("sugg").innerHTML=res.map((x,i)=>`<li><button type="button" data-i="${i}">${esc(x.fulltext||[x.street,x.zipcode,x.city].filter(Boolean).join(" "))}</button></li>`).join("");
+  $("sugg").hidden=!res.length;$("sugg").onclick=ev=>{const b=ev.target.closest("button");if(!b)return;const x=res[+b.dataset.i];home={lat:+x.y,lon:+x.x,label:b.textContent};$("home").value=home.label;$("sugg").hidden=true;save();ready()};
+ }catch(err){$("status").textContent="Recherche d'adresse indisponible. Utilisez « Ma position »."}},300)});
+document.addEventListener("click",e=>{if(!e.target.closest(".home"))$("sugg").hidden=true});
+$("geo").addEventListener("click",()=>{
+ if(!navigator.geolocation){$("status").textContent="Localisation indisponible sur cet appareil.";return}
+ $("status").textContent="Localisation en cours…";
+ navigator.geolocation.getCurrentPosition(p=>{home={lat:p.coords.latitude,lon:p.coords.longitude,label:"Ma position"};$("home").value=home.label;$("status").textContent="";save();ready()},
+  ()=>{$("status").textContent="Localisation refusée ou indisponible : tapez une ville."},{timeout:10000});
+});
+
+// Bulletin du jour visé pour un point
+function iso2(d){return iso(d)}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+let MG=null;(Common.loadMassifs?Common.loadMassifs():Promise.resolve(null)).then(g=>{MG=g});
+function bulletinFor(pt){
+ if(!D||!pt)return{b:null};
+ const inId=(Common.massifAt||(()=>null))(MG,pt.lat,pt.lon);let m=inId?D.massifs.find(x=>x.id===inId):null,bd=0;
+ if(!m){bd=1e12;D.massifs.forEach(x=>{if(!x.centre)return;const d=Terrain.dist(pt,{lat:x.centre[0],lon:x.centre[1]});if(d<bd){bd=d;m=x}})}
+ if(!m||bd>(MG?15000:30000))return{b:null};
+ const t=new Date(),want=$("jour").value==="demain"?iso(new Date(t.getFullYear(),t.getMonth(),t.getDate()+1)):iso(t);
+ const l=D.bulletins.filter(b=>b.massif===m.id).sort((a,b)=>a.date<b.date?1:-1);
+ let b=l.find(x=>x.date===want),note="";
+ if(!b&&l[0]&&l[0].tendance&&l[0].tendance.date===want){const up=Math.max(0,l[0].tendance.risque-l[0].risque);b={...l[0],risque:l[0].risque+up,risque_bas:l[0].risque_bas!=null?l[0].risque_bas+up:null};note="tendance"}
+ if(!b)return{b:null,m,note:"absent"};
+ return{b,m,note};
+}
+
+async function isochrone(min){
+ const u="https://data.geopf.fr/navigation/isochrone?"+new URLSearchParams({point:home.lon+","+home.lat,resource:"bdtopo-valhalla",costValue:min,costType:"time",timeUnit:"minute",profile:"car",direction:"departure",geometryFormat:"geojson"});
+ try{const r=await fetch(u);if(!r.ok)throw 0;const j=await r.json();if(j.geometry)return{g:j.geometry,approx:false}}catch(e){}
+ // Secours : cercle à vol d'oiseau (environ 0,8 km par minute)
+ const R=min*800,c=[];for(let i=0;i<=48;i++){const p=Terrain.offset(home,R*Math.sin(i/48*2*Math.PI),R*Math.cos(i/48*2*Math.PI));c.push([p.lon,p.lat])}
+ return{g:{type:"Polygon",coordinates:[c]},approx:true};
+}
+async function driveMin(to){
+ const u="https://data.geopf.fr/navigation/itineraire?"+new URLSearchParams({resource:"bdtopo-osrm",start:home.lon+","+home.lat,end:to.lon+","+to.lat,profile:"car",optimization:"fastest",timeUnit:"minute",getSteps:"false"});
+ try{const r=await fetch(u);if(!r.ok)return null;const j=await r.json();return isFinite(j.duration)?Math.round(j.duration):null}catch(e){return null}
+}
+
+// Relais CORS dédié Cloudflare pour api.camptocamp.org (avec relais de secours)
+const C2C="https://api.camptocamp.org",C2C_PROXY="https://c2c-proxy.team-588.workers.dev/?url=";
+const C2C_RELAYS=[
+ u=>C2C_PROXY+encodeURIComponent(u),
+ u=>"https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(u),
+ u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
+ u=>"https://corsproxy.io/?url="+encodeURIComponent(u),
+ u=>u
+];
+let c2cBest=0;
+async function fetchT(u,ms=15000){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);
+ try{return await fetch(u,{signal:c.signal})}finally{clearTimeout(t)}
+}
+async function c2cJson(path){
+ const target=C2C+path,order=[c2cBest,...C2C_RELAYS.map((_,i)=>i).filter(i=>i!==c2cBest)];
+ for(const idx of order){
+  try{
+   const r=await fetchT(C2C_RELAYS[idx](target));if(!r.ok)continue;
+   let j=JSON.parse(await r.text());
+   if(j&&typeof j.contents==="string")j=JSON.parse(j.contents);
+   if(!j||typeof j!=="object"||(!Array.isArray(j.documents)&&j.document_id==null))continue;
+   c2cBest=idx;return j;
+  }catch(e){}
+ }
+ return null;
+}
+
+$("find").addEventListener("click",async()=>{
+ if(!home)return;save();$("find").disabled=true;$("tload").hidden=false;Stats.ev("trouver/recherche");["meteo","envie","freq"].forEach(k=>{const v=$(k).value;if(v!=="indif")Stats.ev("trouver/filtre-"+k,v)});$("status").className="small";
+ let stage="départ";
+ try{
+  const min=+$("tmax").value,lvl=+$("lvl").value,dmax=+$("dmax").value;
+  $("status").textContent="Calcul de la zone accessible en "+$("tmax").selectedOptions[0].text+"…";
+  stage="zone";const iso=await isochrone(min);
+  $("status").textContent="Recherche des itinéraires de ski de randonnée…";
+  const bb=Reco.bbox(iso.g,6000).join(",");let docs=[],total=Infinity;
+  stage="camptocamp";
+  for(let off=0;off<total&&off<400;off+=100){let j=null;
+   for(let k=0;k<2&&!j;k++){j=await c2cJson(`/routes?act=skitouring&bbox=${bb}&limit=100&offset=${off}&pl=fr`);if(!j)await new Promise(z=>setTimeout(z,1200))}
+   if(!j){if(docs.length)break;throw new Error(tx("Camptocamp ne répond pas pour le moment. Réessayez dans une minute.","Camptocamp is not responding right now. Try again in a minute.","Camptocamp antwortet gerade nicht. Versuchen Sie es in einer Minute erneut."))}
+   total=j.total||0;docs=docs.concat(j.documents||[])}
+  stage="tri";
+  let R=docs.map(Reco.route).filter(r=>r.pt&&(Reco.inPoly(r.pt,iso.g)||Reco.distToPoly(r.pt,iso.g)<=6000));
+  const before=R.length;
+  R=R.filter(r=>(Reco.ratingInt(r.rating)??2)<=lvl&&(!r.dplus||r.dplus<=dmax));
+  R.forEach(r=>{const x=bulletinFor(r.pt);r.b=x.b;r.m=x.m;r.note=x.note;r.c=x.note==="absent"?{status:"hors",why:["Pas de bulletin disponible pour ce jour"]}:Reco.classify(r,x.b);r.km=Terrain.dist(home,r.pt)/1000});
+  stage="sorties";$("status").textContent="Lecture des sorties récentes publiées sur Camptocamp…";
+  let outs=[];
+  try{for(let off=0;off<400;off+=100){const j=await c2cJson(`/outings?act=skitouring&bbox=${bb}&limit=100&offset=${off}&pl=fr`);if(!j)break;const d=j.documents||[];outs=outs.concat(d.map(Reco.outing));if(d.length<100)break}}catch(e){}
+  Reco.attachFreq(R,outs,iso2(new Date()));
+  stage="météo";$("status").textContent="Prévisions météo des itinéraires…";
+  const day=wantDate(),wx=await meteo(R.filter(r=>r.c.status==="ok"||r.c.status==="prudence").slice(0,80),day);
+  R.sort(Reco.rankWith($("freq").value));
+  // Le bulletin passe toujours avant la météo : on ne trie par le temps qu'à l'intérieur d'un même statut.
+  const S={ok:0,prudence:1,non:2,hors:3},mode=$("meteo").value,envie=$("envie").value;
+  R.forEach(r=>{if(r.c.status==="ok"||r.c.status==="prudence")r.p=Reco.plaisir(r,r.b,r.m&&D.neige7j?D.neige7j[r.m.id]:null,r.w,iso2(new Date()))});
+  const ps=r=>r.p&&r.p.score!=null?r.p.score:0.5,ws=r=>r.w?r.w.score:2;
+  if(envie==="neige"||(mode!=="indif"&&wx))R.sort((a,b)=>S[a.c.status]-S[b.c.status]||(envie==="neige"?ps(b)-ps(a):0)||(mode!=="indif"&&wx?ws(a)-ws(b):0));
+  const cand=R.filter(r=>r.c.status==="ok"||r.c.status==="prudence");
+  const ugly=mode==="eviter"&&wx?cand.filter(r=>r.w&&r.w.bad):[];
+  const good=cand.filter(r=>!ugly.includes(r)).slice(0,12),non=R.filter(r=>r.c.status==="non"),hors=R.filter(r=>r.c.status==="hors");
+  stage="affichage";render(iso,good,non,hors,before,R.length,ugly,wx);stage="route";
+  $("status").textContent="Calcul des temps de route…";
+  for(const r of good.slice(0,8)){
+   try{const j=await c2cJson("/routes/"+r.id);if(j)r.access=Reco.accessPoint(j)}catch(e){}
+   r.drive=await driveMin(r.access||r.pt);updCard(r,min);
+  }
+  $("status").textContent=iso.approx?"Zone accessible approximée à vol d'oiseau : le service de l'IGN n'a pas répondu.":"";
+ }catch(e){console.error("Trouver, étape "+stage,e);const own=e&&e.message&&/Camptocamp/.test(e.message);$("status").textContent=own?e.message:tx("Recherche impossible pour le moment (étape : "+stage+"). Réessayez, et si ça recommence, écrivez-nous à team@labonnetrace.fr avec ce message : ","Search failed (step: "+stage+"). Try again; if it happens again, email team@labonnetrace.fr with this message: ","Suche fehlgeschlagen (Schritt: "+stage+"). Erneut versuchen; falls es wieder passiert, schreiben Sie an team@labonnetrace.fr mit dieser Meldung: ")+String(e&&e.message||e).slice(0,120);$("status").className="err"}
+ finally{$("tload").hidden=true;$("find").disabled=false}
+});
+
+function wantDate(){const t=new Date();return iso($("jour").value==="demain"?new Date(t.getFullYear(),t.getMonth(),t.getDate()+1):t)}
+// Météo : méthode détaillée dans aide.html#methode-meteo.
+// 1) le bulletin de Météo-France (ciel, mer de nuages) sert de socle ; 2) AROME via Open-Meteo donne le détail au point ;
+// 3) ICON et ECMWF servent à mesurer l'accord entre modèles ; 4) en cas de désaccord avec des précipitations, le bulletin tranche.
+const MODELS=["meteofrance_seamless","icon_seamless","ecmwf_ifs025"],HV="cloud_cover,cloud_cover_low,cloud_cover_mid,cloud_cover_high,precipitation,snowfall,wind_gusts_10m,freezing_level_height";
+const PRECIP=c=>c!=null&&c>=50,CIELI={0:"☀️",1:"🌤️",2:"⛅",3:"🌥️",4:"☁️",6:"🌤️",7:"☀️",32:"🌫️",38:"🌫️"};
+function pickModel(h,m){if(!h)return null;if(!m)return h;const o={time:h.time};let n=0;HV.split(",").forEach(k=>{const v=h[k+"_"+m];if(v){o[k]=v;n++}});return n?o:null}
+function beraMeteo(r,day){const b=r.m&&D.bulletins.find(x=>x.massif===r.m.id&&x.date===day);return b&&b.meteo&&b.meteo.echeances&&b.meteo.echeances.length?b.meteo:null}
+async function omFetch(L5,day,models){
+ const el=r=>{const a=r.zmin||r.zmax,b=r.zmax||r.zmin;return a&&b?Math.round((a+b)/2):"nan"};
+ const q={latitude:L5.map(r=>r.pt.lat.toFixed(3)).join(","),longitude:L5.map(r=>r.pt.lon.toFixed(3)).join(","),elevation:L5.map(el).join(","),hourly:HV,timezone:"Europe/Paris",start_date:day,end_date:day};
+ if(models)q.models=models.join(",");
+ const r=await fetch("https://api.open-meteo.com/v1/forecast?"+new URLSearchParams(q));if(!r.ok)throw r.status;let j=await r.json();return Array.isArray(j)?j:[j];
+}
+function wxOf(r,h,models,day){
+ const sums=(models||[null]).map(m=>Reco.meteoResume(pickModel(h,m),day)).filter(Boolean);
+ if(!sums.length)return null;
+ const bm=beraMeteo(r,day),day12=bm?(bm.echeances.find(e=>e.h===12)||bm.echeances[0]):null;
+ const mer=bm?Math.max(0,...bm.echeances.filter(e=>e.h>=6&&e.h<=12).map(e=>e.mer_nuages||0)):0,alt=r.zmax||r.zmin||0;
+ let w=sums[0];const above=mer>0&&alt>mer+100;
+ if(above){const ww=Reco.meteoResume(pickModel(h,models?models[0]:null),day,true);if(ww&&!ww.bad){w={...ww,label:"☀️ Beau au-dessus de "+mer+" m",k:"beau",score:0,bad:false}}}
+ const sc=sums.map(x=>x.score),spread=Math.max(...sc)-Math.min(...sc);
+ let conf=sums.length<2?null:spread<=1?"Prévision fiable":spread<=2?"Assez fiable":"Incertaine";
+ // Le bulletin tranche : s'il annonce des précipitations en journée et que le modèle ne les voit pas, on retient le bulletin.
+ const bp=bm?bm.echeances.filter(e=>e.h>=6&&e.h<=12).find(e=>PRECIP(e.ciel)):null;
+ if(bp&&!(w.k==="pluie"||w.k==="neige"||w.k==="averses")){w={...w,k:"bera",label:"🌨️ "+((bp.lib||"précipitations")[0].toUpperCase()+(bp.lib||"précipitations").slice(1))+" (bulletin)",score:3.5,bad:true};conf="Incertaine"}
+ else if(day12&&(day12.ciel===0||day12.ciel===1)&&w.score>=2&&!above&&conf)conf="Incertaine";
+ return{...w,conf,bera:bm?{lib:day12&&day12.lib,mer,pn:day12&&day12.pluie_neige}:null};
+}
+async function meteo(list,day){
+ if(!list.length)return false;let ok=false;
+ for(let i=0;i<list.length;i+=50){
+  const L5=list.slice(i,i+50);let res=null,models=MODELS;
+  try{res=await omFetch(L5,day,MODELS)}catch(e){try{res=await omFetch(L5,day,["meteofrance_seamless"]);models=["meteofrance_seamless"]}catch(e2){try{res=await omFetch(L5,day,null);models=null}catch(e3){}}}
+  if(!res)continue;ok=true;
+  res.forEach((x,k)=>{if(L5[k])L5[k].w=wxOf(L5[k],x.hourly,models,day)});
+ }
+ return ok;
+}
+function wxLine(w){if(!w)return"";const d=[w.g!=null?"rafales "+w.g+" km/h":"",w.pr>0?w.pr+" mm":"",w.iso?"iso 0 : "+w.iso+" m":""].filter(Boolean);
+ const b=w.bera&&(w.bera.lib||w.bera.mer)?`<span class="wxb">Bulletin : ${esc([w.bera.lib?w.bera.lib+" à midi":"",w.bera.mer?"mer de nuages vers "+w.bera.mer+" m":"",w.bera.pn>0?"pluie-neige "+w.bera.pn+" m":""].filter(Boolean).join(" · "))}</span>`:"";
+ return `<p class="wx ${w.bad?"bad":""}"><b>${esc(w.label)}</b> <span>8h-14h${d.length?" · "+d.join(" · "):""}</span>${w.conf?` <em class="conf ${w.conf==="Incertaine"?"inc":""}">${w.conf}</em>`:""}${b}</p>`}
+function snowLine(p){if(!p)return"";const c=p.score==null?"":p.score>=1.5?"good":p.score<-0.5?"bad":"";return `<details class="snow ${c}"><summary data-ev="trouver/neige-detail"><b>❄️ ${esc(p.label)}</b></summary>${p.why.length?`<ul>${p.why.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"<p class='small'>Aucune sortie récente ni indice dans le bulletin.</p>"}<p class="small">Estimation à partir des sorties publiées, du bulletin et de la météo : à confirmer sur place.</p></details>`}
+function card(r){
+ const f=[r.dplus?r.dplus+" m D+":"D+ non renseigné",r.rating?"cotation "+r.rating:"",r.zmax?"jusqu'à "+r.zmax+" m":"",r.orientations.length?r.orientations.map(o=>FR[o]).join(", "):"",r.m?r.m.nom:""].filter(Boolean);
+ return `<article class="card ${r.c.status}" id="r${r.id}"><span class="badge ${r.c.status}">${LBL[r.c.status]}</span><h3>${esc(r.name)}</h3><p class="small" style="margin:0">${esc(r.range)} · <span class="drive">≈ ${Math.round(r.km)} km à vol d'oiseau</span></p><div class="facts">${f.map(x=>`<span>${esc(x)}</span>`).join("")}</div>${wxLine(r.w)}${snowLine(r.p)}<p class="small" style="margin:0">${esc(freqLine(r.freq))}${r.freq&&r.freq.last?` · <a href="https://www.camptocamp.org/outings/${esc(r.freq.last.id)}">lire</a>`:""}</p><ul>${r.c.why.map(w=>`<li>${esc(fr(w))}</li>`).join("")}${r.note==="tendance"?"<li>Bulletin de demain pas encore paru : tendance prise en compte</li>":""}</ul><div class="acts"><a class="btn primary" data-ev="trouver/analyser" href="itineraire.html?lien=${encodeURIComponent(r.page)}">${r.hasTrace?"Analyser la trace":"Vérifier la fiche"}</a><a class="btn" data-ev="trouver/fiche-c2c" href="${esc(r.page)}">Fiche Camptocamp</a><a class="btn" data-ev="trouver/groupe" href="sortie.html?lien=${encodeURIComponent(r.page)}">Préparer en groupe</a></div></article>`;
+}
+function updCard(r,min){
+ const el=document.querySelector(`#r${r.id} .drive`);if(!el)return;
+ if(r.drive!=null){el.textContent=(r.access&&r.access.name?"parking "+r.access.name+" · ":"")+"≈ "+r.drive+" min de route"+(r.drive>min?" (au-delà de votre limite)":"");if(r.drive>min+10)el.closest(".card").classList.add("far")}
+}
+function render(iso,good,non,hors,before,after,ugly=[],wx=null){
+ $("res").classList.add("on");
+ const nok=good.filter(r=>r.c.status==="ok").length;
+ $("sum").textContent=good.length?`${good.length} idée${good.length>1?"s":""} de sortie, dont ${nok} compatible${nok>1?"s":""} avec le bulletin`:"Aucune sortie ne convient avec ces critères et ce bulletin";
+ $("sumsub").textContent=`${before} itinéraires dans la zone, ${after} à votre niveau et dans votre dénivelé.`+(non.length?` ${non.length} déconseillé${non.length>1?"s":""} avec ce bulletin, listé${non.length>1?"s":""} plus bas.`:"");
+ $("list").innerHTML=good.map(card).join("")||`<p>Essayez un temps de route plus long, un autre jour, ou restez sur des pentes de moins de 30° bien connues.</p>`;
+ $("uglybox").hidden=!ugly.length;$("uglysum").textContent=`${ugly.length} sortie${ugly.length>1?"s":""} compatible${ugly.length>1?"s":""} avec le bulletin mais avec du mauvais temps prévu`;
+ $("uglylist").innerHTML=ugly.map(r=>`<li><a href="${esc(r.page)}">${esc(r.name)}</a> · ${esc(r.w.label)}${r.w.g!=null?" · rafales "+r.w.g+" km/h":""}</li>`).join("");
+ $("wxnote").innerHTML=wx?`Météo : bulletin de Météo-France + modèle AROME au point de départ (via <a href="https://open-meteo.com/">Open-Meteo</a>), comparé à deux autres modèles. <a href="aide.html#methode-meteo">Notre méthode météo</a>.`:`Météo indisponible pour le moment : les suggestions sont classées selon le bulletin seulement.`;
+ $("nonbox").hidden=!non.length;$("nonsum").textContent=`${non.length} itinéraire${non.length>1?"s":""} déconseillé${non.length>1?"s":""} avec ce bulletin`;
+ $("nonlist").innerHTML=non.slice(0,40).map(r=>`<li><a href="${esc(r.page)}">${esc(r.name)}</a> · ${esc(r.rating||"?")} · ${esc(fr(r.c.why.slice(0,2).join(" ; ")))}</li>`).join("");
+ $("horsnote").textContent=hors.length?`${hors.length} itinéraire${hors.length>1?"s":""} sans bulletin suivi pour ce jour (hors des massifs du bulletin, ou bulletin pas encore paru) ne ${hors.length>1?"sont":"est"} pas classé${hors.length>1?"s":""}.`:"";
+ if(!map){map=L.map("map");const Ly=IGNMap.layers(L);Ly.plan.addTo(map);IGNMap.watchTiles(Ly.plan,()=>{});IGNMap.abroad(map,Ly)}
+ if(lyr)map.removeLayer(lyr);lyr=L.layerGroup().addTo(map);
+ const z=L.geoJSON(iso.g,{style:{color:"#0c1620",weight:2,fillOpacity:.06,dashArray:iso.approx?"6 6":null}}).addTo(lyr);
+ L.circleMarker([home.lat,home.lon],{radius:9,color:"#0c1620",weight:3,fillColor:"#fff",fillOpacity:1}).addTo(lyr).bindTooltip("Départ");
+ good.concat(non).forEach(r=>L.circleMarker([r.pt.lat,r.pt.lon],{radius:r.c.status==="non"?5:8,color:"#0c1620",weight:1.5,fillColor:COL[r.c.status],fillOpacity:r.c.status==="non"?.6:1}).addTo(lyr).bindPopup(`<b>${esc(r.name)}</b><br>${esc(LBL[r.c.status])}<br><a href="#r${r.id}">Voir la suggestion</a>`));
+ map.fitBounds(z.getBounds().pad(0.05));setTimeout(()=>map.invalidateSize(),50);
+}
+}
+</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+<nav class="tabbar" aria-label="Pages"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Carte</span></a><a href="bulletin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 6 3-4 6 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bulletin</span></a><a href="itineraire.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Vérifier</span></a><a href="sorties.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Trouver</span></a><a href="apprendre.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v13.5" stroke="currentColor" stroke-width="2"/></svg><span>Apprendre</span></a></nav>
+</body>
+</html>
