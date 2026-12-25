@@ -186,10 +186,43 @@ function preview(){
  $("fprev").innerHTML=`<h3>Aperçu</h3><p><b>${esc(v("ft")||"Sortie")}</b> · ${esc(d)}</p><p>${tx("Rendez-vous ","Meet at ")}${esc(tx(v("fh").replace(":","h"),v("fh")))}${v("frv")?" · "+esc(v("frv")):""} · ${tx("demi-tour ","turn around at ")}${esc(tx(v("fdt").replace(":","h"),v("fdt")))}</p><p>${tx("Plan A : ","Plan A: ")}${esc(pl("a"))} · ${tx("Plan B : ","Plan B: ")}${esc(pl("b"))}</p>`;
 }
 $("f").addEventListener("click",e=>{const b=e.target.closest("[data-go],#stepper button");if(!b)return;step(+(b.dataset.go||b.dataset.s),true)});
+
+// Relais CORS pour api.camptocamp.org (possibilité de renseigner un relais dédié dans C2C_PROXY)
+const C2C="https://api.camptocamp.org",C2C_PROXY="";
+const C2C_RELAYS=[
+ ...(C2C_PROXY?[u=>C2C_PROXY+encodeURIComponent(u)]:[]),
+ u=>"https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(u),
+ u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
+ u=>"https://corsproxy.io/?url="+encodeURIComponent(u),
+ u=>"https://api.allorigins.win/get?url="+encodeURIComponent(u),
+ u=>u
+];
+let c2cBest=0,c2cLast=0;
+async function fetchT(u,ms=10000){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);
+ try{return await fetch(u,{signal:c.signal})}finally{clearTimeout(t)}
+}
+async function c2cJson(path){
+ const target=C2C+path,order=[c2cBest,...C2C_RELAYS.map((_,i)=>i).filter(i=>i!==c2cBest)];
+ for(const idx of order){
+  try{
+   const u=C2C_RELAYS[idx](target);
+   if(u.includes("codetabs.com")){const w=250-(Date.now()-c2cLast);if(w>0)await new Promise(z=>setTimeout(z,w));c2cLast=Date.now()}
+   const r=await fetchT(u);if(!r.ok)continue;
+   let j=JSON.parse(await r.text());
+   if(j&&typeof j.contents==="string")j=JSON.parse(j.contents);
+   if(!j||typeof j!=="object"||(!Array.isArray(j.documents)&&j.document_id==null))continue;
+   c2cBest=idx;return j;
+  }catch(e){}
+ }
+ return null;
+}
+
 async function readPlan(k){
  const u=$("u"+k).value.trim();
  if(u){const id=(u.match(/camptocamp\.org\/routes\/(\d+)/)||[])[1];if(!id)throw new Error(tx("Le lien du plan "+k.toUpperCase()+" n'est pas une fiche Camptocamp.","The plan "+k.toUpperCase()+" link is not a Camptocamp route."));
-  const doc=await (await fetch("https://api.camptocamp.org/routes/"+id)).json(),r=Reco.route(doc);
+  const doc=await c2cJson("/routes/"+id);if(!doc)throw new Error(tx("Impossible de lire la fiche Camptocamp du plan "+k.toUpperCase()+" pour le moment. Réessayez dans une minute ou remplissez les champs sans lien.","The Camptocamp route for plan "+k.toUpperCase()+" cannot be read right now. Try again in a minute or fill the fields without a link."));
+  const r=Reco.route(doc);
   const m=r.pt&&MG?Common.massifAt(MG,r.pt.lat,r.pt.lon):null;
   return{n:r.name,u:r.page,m,zmin:r.zmin,zmax:r.zmax,o:r.orientations,r:r.rating,e:r.expo,p:r.pt?[+r.pt.lat.toFixed(4),+r.pt.lon.toFixed(4)]:null};}
  const n=$("n"+k).value.trim();if(!n)return null;
@@ -203,7 +236,7 @@ $("f").addEventListener("submit",async e=>{
   store.set("prenom",$("forg").value.trim());
   S={v:1,t:$("ft").value.trim()||tx("Sortie du ","Outing on ")+fdl($("fd").value),d:$("fd").value,h:$("fh").value,rv:$("frv").value.trim(),org:$("forg").value.trim(),dt:$("fdt").value,no:$("fn").value.trim(),a,b,g:G.filter(p=>p.n.trim()),cr:(S&&S.cr)||today()};
   Stats.ev(editing?"sortie/modifiee":"sortie/creee");S.snap=snap();location.hash="s="+enc(S);
- }catch(err){$("fst").textContent=err.message||tx("Impossible de lire la fiche Camptocamp pour le moment.","The Camptocamp route cannot be read right now.");}
+ }catch(err){$("fst").textContent=err.message&&!/Failed to fetch/i.test(err.message)?err.message:tx("Impossible de lire la fiche Camptocamp pour le moment.","The Camptocamp route cannot be read right now.");}
  finally{$("fsave").disabled=false}
 });
 
