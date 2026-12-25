@@ -1,36 +1,36 @@
-# Vérification hebdomadaire — 2026-12-24
+# Vérification hebdomadaire — 2026-12-25
 
 Site vérifié : https://labonnetrace.fr/
 
-**35 OK · 1 échec(s) dont 1 grave(s) · 0 avertissement(s) · 1 sauté(s)**
+**35 OK · 0 échec(s) dont 0 grave(s) · 1 avertissement(s) · 1 sauté(s)**
 
 | État | Gravité | Point | Détail |
 | --- | --- | --- | --- |
-| ❌ Échec | grave | Trouver va au bout d'une recherche réelle (Pontcharra, 1 h de route) (`trouver-recherche`) | message d'erreur affiché : Camptocamp ne répond pas pour le moment. Réessayez dans une minute. (capture : echec-trouver-recherche.png) |
+| ⚠️ Avertissement | grave | Trouver va au bout d'une recherche réelle (Pontcharra, 1 h de route) (`trouver-recherche`) | délai dépassé : Page.wait_for_function: Timeout 90000ms exceeded. — réseau en cause (capture : echec-trouver-recherche.png) |
 | ⏭ Sauté | mineur | Le calque « Signalements » est proposé quand il y a des signalements (`calque-signalements`) | pas encore publié (élément absent) |
-| ✅ OK | grave | Les bulletins français ont été mis à jour il y a moins de 26 h (`donnees-france-fraiches`) | 2026-12-23T21:47 (il y a 13 h) |
-| ✅ OK | grave | Les bulletins européens ont été mis à jour il y a moins de 26 h (`donnees-europe-fraiches`) | 2026-12-24T07:26 (il y a 4 h) |
-| ✅ OK | grave | Le dernier lancement du robot GitHub Actions a réussi (`robot-actions`) | réussi il y a 6 h |
-| ✅ OK | grave | La carte s'ouvre sans erreur et affiche le panneau (`carte-chargement`) | Où skier aujourd'hui ? Avalanche, météo, neige : tout au même endroit.  Gratuit. |
-| ✅ OK | grave | La carte s'ouvre sur mobile sans erreur (`carte-mobile`) | Où skier aujourd'hui ? Avalanche, météo, neige : tout au même endroit.  Gratuit. |
-| ✅ OK | grave | Un massif français affiche son niveau de risque sur la carte (`carte-massif-francais`) | 3  Aujourd'hui  Maurienne  Marqué au-dessus de 2000 m, limité en dessous  ×  Où  |
-| ✅ OK | grave | Le bulletin d'un massif français affiche un niveau (`bulletin-france`) | Risque 3 · Marqué au-dessus de 2000 m |
+| ✅ OK | grave | Les bulletins français ont été mis à jour il y a moins de 26 h (`donnees-france-fraiches`) | 2026-12-25T17:09 (il y a -1 h) |
+| ✅ OK | grave | Les bulletins européens ont été mis à jour il y a moins de 26 h (`donnees-europe-fraiches`) | 2026-12-25T17:10 (il y a -1 h) |
+| ✅ OK | grave | Le dernier lancement du robot GitHub Actions a réussi (`robot-actions`) | réussi il y a 0 h |
+| ✅ OK | grave | La carte s'ouvre sans erreur et affiche le panneau (`carte-chargement`) | Où skier demain ? Avalanche, météo, neige : tout au même endroit.  Gratuit. 35 m |
+| ✅ OK | grave | La carte s'ouvre sur mobile sans erreur (`carte-mobile`) | Où skier demain ? Avalanche, météo, neige : tout au même endroit.  Gratuit. 35 m |
+| ✅ OK | grave | Un massif français affiche son niveau de risque sur la carte (`carte-massif-francais`) | 2  Demain  Maurienne  Limité  ×  Où être prudent : pentes raides de toutes orien |
+| ✅ OK | grave | Le bulletin d'un massif français affiche un niveau (`bulletin-france`) | Risque 2 · Limité |
 | ✅ OK | grave | Le bulletin d'une région suisse affiche un niveau (`bulletin-suisse`) | Risque 3= · Marqué |
 | ✅ OK | grave | Vérifier analyse la trace d'exemple et affiche un résultat (`verifier-exemple`) | 4 étape(s) passée(s) |
-| ✅ OK | grave | Dépôt sain : pas de collision de casse, JavaScript valide, pas de lien mort, cache hors ligne complet (`depot-statique`) | 1052 fichiers contrôlés |
+| ✅ OK | grave | Dépôt sain : pas de collision de casse, JavaScript valide, pas de lien mort, cache hors ligne complet (`depot-statique`) | 15964 fichiers contrôlés |
 | ✅ OK | grave | Aucun texte affiché ne dit qu'une pente est « sûre » (hors phrase qui le nie), ni « kiffe » (`mots-interdits`) | 11 pages relues |
-| ✅ OK | moyen | Le dernier passage du robot est récent (`robot-passage`) | 2026-12-24T07:25 (il y a 4 h) |
-| ✅ OK | moyen | Le bulletin d'une région autrichienne (Tyrol) affiche un niveau (`bulletin-autriche`) | Risque 3 · Marqué · 3 au-dessus de la limite de la forêt, 2 en dessous |
-| ✅ OK | moyen | La météo d'une région étrangère se charge (pas « indisponible ») (`meteo-europe`) | 🌨️ Neige · rafales 48 km/h · 0 °C vers 2200 m · neige 2 cm (8 h–14 h, modèle) |
+| ✅ OK | moyen | Le dernier passage du robot est récent (`robot-passage`) | 2026-12-25T17:09 (il y a -1 h) |
+| ✅ OK | moyen | Le bulletin d'une région autrichienne (Tyrol) affiche un niveau (`bulletin-autriche`) | Risque 4 · Fort au-dessus de 2000 m |
+| ✅ OK | moyen | La météo d'une région étrangère se charge (pas « indisponible ») (`meteo-europe`) | ☀️ Beau · rafales 7 km/h · 0 °C vers 3600 m (8 h–14 h, modèle) |
 | ✅ OK | moyen | La page Trouver s'ouvre avec son formulaire (`trouver`) | Trouver des sorties |
 | ✅ OK | moyen | En mode simple, l'interrupteur et le bouton d'avis sont là, les calques bêta sont masqués (`mode-simple`) | 4 étape(s) passée(s) |
 | ✅ OK | moyen | La page bêta (lien /guide) affiche le mot de Léo et le questionnaire « avant » (`beta-avant`) | 2 étape(s) passée(s) |
 | ✅ OK | moyen | La page « Votre avis » affiche le questionnaire « après » (`avis-apres`) | 1 étape(s) passée(s) |
 | ✅ OK | moyen | La page Sortie de groupe s'ouvre avec son formulaire (`sortie`) | Sortie en groupe |
 | ✅ OK | moyen | Apprendre liste au moins 6 modules (`apprendre-modules`) | 1 étape(s) passée(s) |
-| ✅ OK | moyen | La carte en anglais est bien en anglais (`anglais`) | Where to ski today? Avalanche danger, weather and snow in one place.  Free. Offi |
-| ✅ OK | moyen | La carte en allemand est bien en allemand (`allemand`) | Wo heute auf Tour? Lawinengefahr, Wetter und Schnee an einem Ort.  Kostenlos. Of |
-| ✅ OK | moyen | Le bulletin bavarois s'affiche en allemand (original ou traduction signalée) (`baviere-allemand`) | Veröffentlicht Mi., 23. Dez. 17:00 Uhr Dienst Lawinenwarndienst Bayern Sprache D |
+| ✅ OK | moyen | La carte en anglais est bien en anglais (`anglais`) | Where to ski tomorrow? Avalanche danger, weather and snow in one place.  Free. O |
+| ✅ OK | moyen | La carte en allemand est bien en allemand (`allemand`) | Wo morgen auf Tour? Lawinengefahr, Wetter und Schnee an einem Ort.  Kostenlos. O |
+| ✅ OK | moyen | Le bulletin bavarois s'affiche en allemand (original ou traduction signalée) (`baviere-allemand`) | Veröffentlicht Fr., 25. Dez. 17:00 Uhr Dienst Lawinenwarndienst Bayern Sprache D |
 | ✅ OK | moyen | Après une première visite, la carte s'ouvre encore sans réseau (service worker) (`hors-ligne`) | page servie sans réseau |
 | ✅ OK | mineur | En mode avancé, Vérifier montre le profil de la trace (`mode-avance-verifier`) | 4 étape(s) passée(s) |
 | ✅ OK | mineur | En mode simple, Vérifier donne le résumé sans le profil (`mode-simple-verifier`) | 4 étape(s) passée(s) |
