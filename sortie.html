@@ -188,7 +188,7 @@ function preview(){
 $("f").addEventListener("click",e=>{const b=e.target.closest("[data-go],#stepper button");if(!b)return;step(+(b.dataset.go||b.dataset.s),true)});
 
 // Relais CORS pour api.camptocamp.org (possibilité de renseigner un relais dédié dans C2C_PROXY)
-const C2C="https://api.camptocamp.org",C2C_PROXY="";
+const C2C="https://api.camptocamp.org",C2C_PROXY="https://c2c-proxy.team-588.workers.dev/?url=";
 const C2C_RELAYS=[
  ...(C2C_PROXY?[u=>C2C_PROXY+encodeURIComponent(u)]:[]),
  u=>"https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(u),
