@@ -323,4 +323,79 @@ $("find").addEventListener("click",async()=>{
  finally{$("tload").hidden=true;$("find").disabled=false}
 });
 
-function wantDate(){const t=new Date();
+function wantDate(){const t=new Date();return iso($("jour").value==="demain"?new Date(t.getFullYear(),t.getMonth(),t.getDate()+1):t)}
+// Météo : méthode détaillée dans aide.html#methode-meteo.
+// 1) le bulletin de Météo-France (ciel, mer de nuages) sert de socle ; 2) AROME via Open-Meteo donne le détail au point ;
+// 3) ICON et ECMWF servent à mesurer l'accord entre modèles ; 4) en cas de désaccord avec des précipitations, le bulletin tranche.
+const MODELS=["meteofrance_seamless","icon_seamless","ecmwf_ifs025"],HV="cloud_cover,cloud_cover_low,cloud_cover_mid,cloud_cover_high,precipitation,snowfall,wind_gusts_10m,freezing_level_height";
+const PRECIP=c=>c!=null&&c>=50,CIELI={0:"☀️",1:"🌤️",2:"⛅",3:"🌥️",4:"☁️",6:"🌤️",7:"☀️",32:"🌫️",38:"🌫️"};
+function pickModel(h,m){if(!h)return null;if(!m)return h;const o={time:h.time};let n=0;HV.split(",").forEach(k=>{const v=h[k+"_"+m];if(v){o[k]=v;n++}});return n?o:null}
+function beraMeteo(r,day){const b=r.m&&D.bulletins.find(x=>x.massif===r.m.id&&x.date===day);return b&&b.meteo&&b.meteo.echeances&&b.meteo.echeances.length?b.meteo:null}
+async function omFetch(L5,day,models){
+ const el=r=>{const a=r.zmin||r.zmax,b=r.zmax||r.zmin;return a&&b?Math.round((a+b)/2):"nan"};
+ const q={latitude:L5.map(r=>r.pt.lat.toFixed(3)).join(","),longitude:L5.map(r=>r.pt.lon.toFixed(3)).join(","),elevation:L5.map(el).join(","),hourly:HV,timezone:"Europe/Paris",start_date:day,end_date:day};
+ if(models)q.models=models.join(",");
+ const r=await fetch("https://api.open-meteo.com/v1/forecast?"+new URLSearchParams(q));if(!r.ok)throw r.status;let j=await r.json();return Array.isArray(j)?j:[j];
+}
+function wxOf(r,h,models,day){
+ const sums=(models||[null]).map(m=>Reco.meteoResume(pickModel(h,m),day)).filter(Boolean);
+ if(!sums.length)return null;
+ const bm=beraMeteo(r,day),day12=bm?(bm.echeances.find(e=>e.h===12)||bm.echeances[0]):null;
+ const mer=bm?Math.max(0,...bm.echeances.filter(e=>e.h>=6&&e.h<=12).map(e=>e.mer_nuages||0)):0,alt=r.zmax||r.zmin||0;
+ let w=sums[0];const above=mer>0&&alt>mer+100;
+ if(above){const ww=Reco.meteoResume(pickModel(h,models?models[0]:null),day,true);if(ww&&!ww.bad){w={...ww,label:"☀️ Beau au-dessus de "+mer+" m",k:"beau",score:0,bad:false}}}
+ const sc=sums.map(x=>x.score),spread=Math.max(...sc)-Math.min(...sc);
+ let conf=sums.length<2?null:spread<=1?"Prévision fiable":spread<=2?"Assez fiable":"Incertaine";
+ // Le bulletin tranche : s'il annonce des précipitations en journée et que le modèle ne les voit pas, on retient le bulletin.
+ const bp=bm?bm.echeances.filter(e=>e.h>=6&&e.h<=12).find(e=>PRECIP(e.ciel)):null;
+ if(bp&&!(w.k==="pluie"||w.k==="neige"||w.k==="averses")){w={...w,k:"bera",label:"🌨️ "+((bp.lib||"précipitations")[0].toUpperCase()+(bp.lib||"précipitations").slice(1))+" (bulletin)",score:3.5,bad:true};conf="Incertaine"}
+ else if(day12&&(day12.ciel===0||day12.ciel===1)&&w.score>=2&&!above&&conf)conf="Incertaine";
+ return{...w,conf,bera:bm?{lib:day12&&day12.lib,mer,pn:day12&&day12.pluie_neige}:null};
+}
+async function meteo(list,day){
+ if(!list.length)return false;let ok=false;
+ for(let i=0;i<list.length;i+=50){
+  const L5=list.slice(i,i+50);let res=null,models=MODELS;
+  try{res=await omFetch(L5,day,MODELS)}catch(e){try{res=await omFetch(L5,day,["meteofrance_seamless"]);models=["meteofrance_seamless"]}catch(e2){try{res=await omFetch(L5,day,null);models=null}catch(e3){}}}
+  if(!res)continue;ok=true;
+  res.forEach((x,k)=>{if(L5[k])L5[k].w=wxOf(L5[k],x.hourly,models,day)});
+ }
+ return ok;
+}
+function wxLine(w){if(!w)return"";const d=[w.g!=null?"rafales "+w.g+" km/h":"",w.pr>0?w.pr+" mm":"",w.iso?"iso 0 : "+w.iso+" m":""].filter(Boolean);
+ const b=w.bera&&(w.bera.lib||w.bera.mer)?`<span class="wxb">Bulletin : ${esc([w.bera.lib?w.bera.lib+" à midi":"",w.bera.mer?"mer de nuages vers "+w.bera.mer+" m":"",w.bera.pn>0?"pluie-neige "+w.bera.pn+" m":""].filter(Boolean).join(" · "))}</span>`:"";
+ return `<p class="wx ${w.bad?"bad":""}"><b>${esc(w.label)}</b> <span>8h-14h${d.length?" · "+d.join(" · "):""}</span>${w.conf?` <em class="conf ${w.conf==="Incertaine"?"inc":""}">${w.conf}</em>`:""}${b}</p>`}
+function snowLine(p){if(!p)return"";const c=p.score==null?"":p.score>=1.5?"good":p.score<-0.5?"bad":"";return `<details class="snow ${c}"><summary data-ev="trouver/neige-detail"><b>❄️ ${esc(p.label)}</b></summary>${p.why.length?`<ul>${p.why.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"<p class='small'>Aucune sortie récente ni indice dans le bulletin.</p>"}<p class="small">Estimation à partir des sorties publiées, du bulletin et de la météo : à confirmer sur place.</p></details>`}
+function card(r){
+ const f=[r.dplus?r.dplus+" m D+":"D+ non renseigné",r.rating?"cotation "+r.rating:"",r.zmax?"jusqu'à "+r.zmax+" m":"",r.orientations.length?r.orientations.map(o=>FR[o]).join(", "):"",r.m?r.m.nom:""].filter(Boolean);
+ return `<article class="card ${r.c.status}" id="r${r.id}"><span class="badge ${r.c.status}">${LBL[r.c.status]}</span><h3>${esc(r.name)}</h3><p class="small" style="margin:0">${esc(r.range)} · <span class="drive">≈ ${Math.round(r.km)} km à vol d'oiseau</span></p><div class="facts">${f.map(x=>`<span>${esc(x)}</span>`).join("")}</div>${wxLine(r.w)}${snowLine(r.p)}<p class="small" style="margin:0">${esc(freqLine(r.freq))}${r.freq&&r.freq.last?` · <a href="https://www.camptocamp.org/outings/${esc(r.freq.last.id)}">lire</a>`:""}</p><ul>${r.c.why.map(w=>`<li>${esc(fr(w))}</li>`).join("")}${r.note==="tendance"?"<li>Bulletin de demain pas encore paru : tendance prise en compte</li>":""}</ul><div class="acts"><a class="btn primary" data-ev="trouver/analyser" href="itineraire.html?lien=${encodeURIComponent(r.page)}">${r.hasTrace?"Analyser la trace":"Vérifier la fiche"}</a><a class="btn" data-ev="trouver/fiche-c2c" href="${esc(r.page)}">Fiche Camptocamp</a><a class="btn" data-ev="trouver/groupe" href="sortie.html?lien=${encodeURIComponent(r.page)}">Préparer en groupe</a></div></article>`;
+}
+function updCard(r,min){
+ const el=document.querySelector(`#r${r.id} .drive`);if(!el)return;
+ if(r.drive!=null){el.textContent=(r.access&&r.access.name?"parking "+r.access.name+" · ":"")+"≈ "+r.drive+" min de route"+(r.drive>min?" (au-delà de votre limite)":"");if(r.drive>min+10)el.closest(".card").classList.add("far")}
+}
+function render(iso,good,non,hors,before,after,ugly=[],wx=null){
+ $("res").classList.add("on");
+ const nok=good.filter(r=>r.c.status==="ok").length;
+ $("sum").textContent=good.length?`${good.length} idée${good.length>1?"s":""} de sortie, dont ${nok} compatible${nok>1?"s":""} avec le bulletin`:"Aucune sortie ne convient avec ces critères et ce bulletin";
+ $("sumsub").textContent=`${before} itinéraires dans la zone, ${after} à votre niveau et dans votre dénivelé.`+(non.length?` ${non.length} déconseillé${non.length>1?"s":""} avec ce bulletin, listé${non.length>1?"s":""} plus bas.`:"");
+ $("list").innerHTML=good.map(card).join("")||`<p>Essayez un temps de route plus long, un autre jour, ou restez sur des pentes de moins de 30° bien connues.</p>`;
+ $("uglybox").hidden=!ugly.length;$("uglysum").textContent=`${ugly.length} sortie${ugly.length>1?"s":""} compatible${ugly.length>1?"s":""} avec le bulletin mais avec du mauvais temps prévu`;
+ $("uglylist").innerHTML=ugly.map(r=>`<li><a href="${esc(r.page)}">${esc(r.name)}</a> · ${esc(r.w.label)}${r.w.g!=null?" · rafales "+r.w.g+" km/h":""}</li>`).join("");
+ $("wxnote").innerHTML=wx?`Météo : bulletin de Météo-France + modèle AROME au point de départ (via <a href="https://open-meteo.com/">Open-Meteo</a>), comparé à deux autres modèles. <a href="aide.html#methode-meteo">Notre méthode météo</a>.`:`Météo indisponible pour le moment : les suggestions sont classées selon le bulletin seulement.`;
+ $("nonbox").hidden=!non.length;$("nonsum").textContent=`${non.length} itinéraire${non.length>1?"s":""} déconseillé${non.length>1?"s":""} avec ce bulletin`;
+ $("nonlist").innerHTML=non.slice(0,40).map(r=>`<li><a href="${esc(r.page)}">${esc(r.name)}</a> · ${esc(r.rating||"?")} · ${esc(fr(r.c.why.slice(0,2).join(" ; ")))}</li>`).join("");
+ $("horsnote").textContent=hors.length?`${hors.length} itinéraire${hors.length>1?"s":""} sans bulletin suivi pour ce jour (hors des massifs du bulletin, ou bulletin pas encore paru) ne ${hors.length>1?"sont":"est"} pas classé${hors.length>1?"s":""}.`:"";
+ if(!map){map=L.map("map");const Ly=IGNMap.layers(L);Ly.plan.addTo(map);IGNMap.watchTiles(Ly.plan,()=>{});IGNMap.abroad(map,Ly)}
+ if(lyr)map.removeLayer(lyr);lyr=L.layerGroup().addTo(map);
+ const z=L.geoJSON(iso.g,{style:{color:"#0c1620",weight:2,fillOpacity:.06,dashArray:iso.approx?"6 6":null}}).addTo(lyr);
+ L.circleMarker([home.lat,home.lon],{radius:9,color:"#0c1620",weight:3,fillColor:"#fff",fillOpacity:1}).addTo(lyr).bindTooltip("Départ");
+ good.concat(non).forEach(r=>L.circleMarker([r.pt.lat,r.pt.lon],{radius:r.c.status==="non"?5:8,color:"#0c1620",weight:1.5,fillColor:COL[r.c.status],fillOpacity:r.c.status==="non"?.6:1}).addTo(lyr).bindPopup(`<b>${esc(r.name)}</b><br>${esc(LBL[r.c.status])}<br><a href="#r${r.id}">Voir la suggestion</a>`));
+ map.fitBounds(z.getBounds().pad(0.05));setTimeout(()=>map.invalidateSize(),50);
+}
+}
+</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+<nav class="tabbar" aria-label="Pages"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Carte</span></a><a href="bulletin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 6 3-4 6 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bulletin</span></a><a href="itineraire.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Vérifier</span></a><a href="sorties.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Trouver</span></a><a href="apprendre.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v13.5" stroke="currentColor" stroke-width="2"/></svg><span>Apprendre</span></a></nav>
+</body>
+</html>
