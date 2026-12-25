@@ -328,6 +328,37 @@ function setTrack(t,name){
 function err(m){$("status").textContent=m;$("status").className="err"}
 function readFile(f){f.text().then(x=>{try{const t=Terrain.parseAny(x);meta=null;$("srcinfo").hidden=true;setTrack(t,t.name||f.name);fiche()}catch(e){err(e.message)}})}
 
+// Relais CORS pour api.camptocamp.org (possibilité de renseigner un relais dédié dans C2C_PROXY)
+const C2C="https://api.camptocamp.org",C2C_PROXY="";
+const C2C_RELAYS=[
+ ...(C2C_PROXY?[u=>C2C_PROXY+encodeURIComponent(u)]:[]),
+ u=>"https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(u),
+ u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
+ u=>"https://corsproxy.io/?url="+encodeURIComponent(u),
+ u=>"https://api.allorigins.win/get?url="+encodeURIComponent(u),
+ u=>u
+];
+let c2cBest=0,c2cLast=0;
+async function fetchT(u,ms=10000){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);
+ try{return await fetch(u,{signal:c.signal})}finally{clearTimeout(t)}
+}
+async function c2cJson(urlOrPath){
+ const target=/^https?:\/\//i.test(urlOrPath)?urlOrPath:C2C+urlOrPath,order=[c2cBest,...C2C_RELAYS.map((_,i)=>i).filter(i=>i!==c2cBest)];
+ for(const idx of order){
+  try{
+   const u=C2C_RELAYS[idx](target);
+   if(u.includes("codetabs.com")){const w=250-(Date.now()-c2cLast);if(w>0)await new Promise(z=>setTimeout(z,w));c2cLast=Date.now()}
+   const r=await fetchT(u);if(!r.ok)continue;
+   let j=JSON.parse(await r.text());
+   if(j&&typeof j.contents==="string")j=JSON.parse(j.contents);
+   if(!j||typeof j!=="object"||(!Array.isArray(j.documents)&&j.document_id==null&&!Array.isArray(j.locales)))continue;
+   c2cBest=idx;return j;
+  }catch(e){}
+ }
+ return null;
+}
+
 // Chargement par lien
 async function loadLink(raw){
  const src=Terrain.linkSource(raw);Stats.ev("verifier/lien",src.kind);$("status").className="small";
@@ -336,7 +367,7 @@ async function loadLink(raw){
  $("status").textContent="Lecture de l'itinéraire…";
  try{
   if(src.kind==="file"){const r=await fetch(src.url);if(!r.ok)throw 0;const t=Terrain.parseAny(await r.text());meta={source:"Fichier en ligne",page:src.url};showSrc(t.name||"Trace en ligne");setTrack(t,t.name||"Trace en ligne")}
-  else{const r=await fetch(src.api);if(!r.ok)throw 0;const c=Terrain.parseC2C(await r.json());meta={source:"Camptocamp",page:src.page,...c};showSrc(c.name);setTrack({name:c.name,points:c.points},c.name);if(!c.points.length){detect(c.centre);$("status").textContent+=" Cette fiche n'a pas de tracé détaillé : voici une vérification simplifiée."}}
+  else{let doc=await c2cJson(src.api);if(!doc){await new Promise(z=>setTimeout(z,800));doc=await c2cJson(src.api)}if(!doc)throw 0;const c=Terrain.parseC2C(doc);meta={source:"Camptocamp",page:src.page,...c};showSrc(c.name);setTrack({name:c.name,points:c.points},c.name);if(!c.points.length){detect(c.centre);$("status").textContent+=" Cette fiche n'a pas de tracé détaillé : voici une vérification simplifiée."}}
   try{const u=new URL(location.href);u.search="?lien="+encodeURIComponent(raw.trim());history.replaceState(null,"",u)}catch(e){}
   fiche();
  }catch(e){
