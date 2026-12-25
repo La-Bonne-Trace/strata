@@ -329,7 +329,7 @@ function err(m){$("status").textContent=m;$("status").className="err"}
 function readFile(f){f.text().then(x=>{try{const t=Terrain.parseAny(x);meta=null;$("srcinfo").hidden=true;setTrack(t,t.name||f.name);fiche()}catch(e){err(e.message)}})}
 
 // Relais CORS pour api.camptocamp.org (possibilité de renseigner un relais dédié dans C2C_PROXY)
-const C2C="https://api.camptocamp.org",C2C_PROXY="";
+const C2C="https://api.camptocamp.org",C2C_PROXY="https://c2c-proxy.team-588.workers.dev/?url=";
 const C2C_RELAYS=[
  ...(C2C_PROXY?[u=>C2C_PROXY+encodeURIComponent(u)]:[]),
  u=>"https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(u),
