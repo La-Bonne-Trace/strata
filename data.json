@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T17:19",
+ "maj": "2026-12-28T18:56",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -58674,7 +58674,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "5 à 20 km/h",
-    "direction": "NE"
+    "direction": "N"
    },
    "iso0": "3300 m (6h) · 3400 m (12h) · 3400 m (18h)",
    "neige_prevue": null,
@@ -59563,7 +59563,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "10 à 30 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "3500 m (6h) · 3300 m (12h) · 3100 m (18h)",
    "neige_prevue": null,
@@ -60440,7 +60440,7 @@
     ],
     "bas": "5 km/h",
     "haut": "20 à 30 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "3400 m (6h) · 3300 m (12h) · 3200 m (18h)",
    "neige_prevue": null,
@@ -61426,7 +61426,7 @@
     ],
     "bas": "10 km/h",
     "haut": "20 à 25 km/h",
-    "direction": "W"
+    "direction": "SW"
    },
    "iso0": "3300 m (6h) · 3200 m (12h) · 3200 m (18h)",
    "neige_prevue": null,
@@ -61739,7 +61739,7 @@
     ],
     "bas": "5 à 15 km/h",
     "haut": "15 à 20 km/h",
-    "direction": "NW"
+    "direction": "SW"
    },
    "iso0": "3400 m (6h) · 3300 m (12h) · 3100 m (18h)",
    "neige_prevue": null,
@@ -62155,7 +62155,7 @@
     ],
     "bas": "10 km/h",
     "haut": "10 à 25 km/h",
-    "direction": "NW"
+    "direction": "SW"
    },
    "iso0": "3300 m (6h) · 3200 m (12h) · 3100 m (18h)",
    "neige_prevue": null,
@@ -62426,7 +62426,7 @@
     ],
     "bas": "10 à 25 km/h",
     "haut": "10 à 40 km/h",
-    "direction": "NW"
+    "direction": "SW"
    },
    "iso0": "3300 m (6h) · 3200 m (12h) · 3100 m (18h)",
    "neige_prevue": null,
@@ -62603,7 +62603,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "20 à 25 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "3400 m (6h) · 3300 m (12h) · 3100 m (18h)",
    "neige_prevue": null,
@@ -62780,7 +62780,7 @@
     ],
     "bas": "5 à 10 km/h",
     "haut": "20 à 35 km/h",
-    "direction": "NW"
+    "direction": "N"
    },
    "iso0": "2700 m (6h) · 2900 m (12h) · 2900 m (18h)",
    "neige_prevue": null,
