@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T21:40",
+ "maj": "2026-12-28T17:19",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -58467,6 +58467,4514 @@
    "stabilite": "Départs spontanés : Peu probables, ou éventuellement une très rare avalanche de glissement en pente raide herbeuse / secteur de reptation, avec départ au terrain, possible à toute heure du jour ou de la nuit.\n\nDéclenchements provoqués : Peu probables, hormis une rare plaque près des sommets du massif, dans une accumulation par le vent de Nord qui ne se serait pas humidifiée (par exemple sur un versant ou une contre-pente ombragée), probablement devenue difficile à déclencher.\n\nAutres : Des surfaces parfois très glissantes dans la neige humide croûtée, ainsi que vers les crêtes d'altitude, où le vent fort a pu mettre à nu des surfaces glacées.",
    "resume": "Départs spontanés : Peu probables, ou très rare avalanche de glissement en pente herbeuse / secteur de reptation.\nDéclenchements skieurs : Peu probables, ou rare plaque à vent vers les sommets du massif.",
    "source": "https://skitour.fr/neige/bulletin_avalanche_14.pdf"
+  },
+  {
+   "massif": "aravis",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Quelques instabilités dans la neige ventée",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2100,
+   "orientations": [
+    "N",
+    "NE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Quelques plaques à vent, au-dessus de 2100 m, en versants W/N/E. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours et se retrouvent parfois loin des crêtes.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Glissement",
+     "detail": "Quelques avalanches de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "* En dessous de 2000 m en ubac et à toute altitude en adret : croûte de regel cassante sous les skis le matin, sur un fond dense humidifié. La croûte se ramollit en journée. Enfoncement piéton de 15/25 cm. * Au-dessus de 2000 m en ubac : La neige est restée froide, densifiée. Elle est souvent cartonnée à cause du vent, mais elle reste meuble sur 10/20 cm. Dans quelques combes abritées, elle est restée légère en surface.",
+   "enneigement": "Pour la saison, l’enneigement est normal, voire légèrement excédentaire, à toutes altitudes. On peut chausser les skis au-dessus de 1300/1400 m. Les crêtes sont pelées. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 70,
+     "2000": 110
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 50,
+     "2000": 90
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "2500 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "10 à 20 km/h",
+    "direction": "N"
+   },
+   "iso0": "2400 m (6h) · 2600 m (12h) · 2600 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Temps couvert et températures douces. De rares plaques à vent restent réactives en altitude. Quelques départs en neige humide ou plaques de fond. Risque stationnaire."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     2500
+    ],
+    "commentaire": "Temps ensoleillé et doux. Le ciel se couvre la nuit suivante. Températures à 2000 m : -4/3°C.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 2400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        20,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        null
+       ],
+       [
+        10,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "S"
+       ],
+       [
+        15,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* Quelques plaques à vent, au-dessus de 2100 m, en versants W/N/E. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours et se retrouvent parfois loin des crêtes. Elles sont souvent difficilement sollicitables, mais le déclenchement par un skieur reste possible. Taille 1 (petite) à 2 (moyenne). \nObservables : fissures sous les skis, transport de neige par le vent, zones d'accumulations ... \n* Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux. Elle peut être déclenchée lors d'une avalanche en cascade. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (taille 3 : grande). \n\nDéparts spontanés :\n* Quelques avalanches de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2, rarement 3.",
+   "resume": "Départs spontanés : Départs au sol dans les pentes raides et lisses. \nDéclenchements skieurs : Quelques plaques à vent en altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_2.pdf"
+  },
+  {
+   "massif": "aspe-ossau",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Couches fragiles persistantes et humidification",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Glissement",
+     "detail": "Des fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).",
+     "orientations": [
+      "N",
+      "NE"
+     ]
+    }
+   ],
+   "qualite": "Neige dure au lever du jour sous les éclaircie nocturne. La neige s'humidifie en journée avec la course du soleil. Crêtes et sommets souvent pelés, ou en neige dure à très dure.",
+   "enneigement": "enneigement correct grâce aux chutes de neige de la semaine dernière, mais devenu un peu hétérogène après tassement de la neige récente et à la fonte en-dessous de 2000m. Skiable : premières traces de neige dès 1000/1100m, on peut chausser skis et raquettes dès 1100/1200m, épaisseur confortable à partir de 1300m avec une sous-couche maintenant constituée. Limite d'enneigement : 1100 m au nord, 1200 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 45,
+     "2000": 75,
+     "2500": 90
+    },
+    "sud": {
+     "1500": 40,
+     "2000": 70,
+     "2500": 75
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "5 à 20 km/h",
+    "direction": "NE"
+   },
+   "iso0": "3300 m (6h) · 3400 m (12h) · 3400 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Pas d'évolution attendue avant de nouvelles chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     3000
+    ],
+    "commentaire": "Belle journée dans la douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NE"
+       ],
+       [
+        20,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NE"
+       ],
+       [
+        15,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        null
+       ],
+       [
+        5,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord. \n - localement dans les versants nord et nord-est, un skieur ou randonneur peut déclencher une avalanche de taille moyenne. En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes).\nEn-dessous de 2200m, le risque de déclenchement accidentel est faible.\nObservables : travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...) même si les indices sont moins nets à cause de l'humidification en surface du manteau, fissures possibles devant les skis. \n\nDéparts spontanés : \nDéparts ponctuels dans les pentes raides ensoleillées avec la neige s'humidifiant avec la course du soleil (d'abord Est, puis Sud et Ouest), \nDes fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).\nCes deux types d'avalanches restent de petite taille, mais sont suffisantes pour déstabiliser un skieur/randonneur. \n\nAutres : Neige dure et présence locale de glace sur les rochers en versants ombragés sous 2200m.",
+   "resume": "Départs spontanés : En neige humide.\nDéclenchements skieurs : plaques peu épaisses sur plaques plus anciennes en nord et nord-est d'altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_65.pdf"
+  },
+  {
+   "massif": "aure-louron",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Couches fragiles persistantes et humidification",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Glissement",
+     "detail": "Des fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).",
+     "orientations": [
+      "N",
+      "NE"
+     ]
+    }
+   ],
+   "qualite": "Neige dure au lever du jour sous les éclaircie nocturne. La neige s'humidifie en journée avec la course du soleil. Crêtes et sommets souvent pelés, ou en neige dure à très dure.",
+   "enneigement": "enneigement correct grâce aux chutes de neige de la semaine dernière, mais devenu un peu hétérogène après tassement de la neige récente et à la fonte en-dessous de 2000m. Skiable : premières traces de neige dès 1000/1100m, on peut chausser skis et raquettes dès 1100/1200m, épaisseur confortable à partir de 1300m avec une sous-couche maintenant constituée. Limite d'enneigement : 1100 m au nord, 1200 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 35,
+     "2000": 80,
+     "2500": 90
+    },
+    "sud": {
+     "1500": 25,
+     "2000": 70,
+     "2500": 80
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "3000 m"
+    ],
+    "bas": "5 km/h",
+    "haut": "20 à 45 km/h",
+    "direction": "N"
+   },
+   "iso0": "3300 m (6h) · 3300 m (12h) · 3600 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Pas d'évolution attendue avant de nouvelles chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     3000
+    ],
+    "commentaire": "Belle journée dans la douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NE"
+       ],
+       [
+        45,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "N"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord. \n - localement dans les versants nord et nord-est, un skieur ou randonneur peut déclencher une avalanche de taille moyenne. En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes).\nEn-dessous de 2200m, le risque de déclenchement accidentel est faible.\nObservables : travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...) même si les indices sont moins nets à cause de l'humidification en surface du manteau, fissures possibles devant les skis. \n\nDéparts spontanés : \nDéparts ponctuels dans les pentes raides ensoleillées avec la neige s'humidifiant avec la course du soleil (d'abord Est, puis Sud et Ouest), \nDes fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).\nCes deux types d'avalanches restent de petite taille, mais sont suffisantes pour déstabiliser un skieur/randonneur. \n\nAutres : Neige dure et présence locale de glace sur les rochers en versants ombragés sous 2200m.",
+   "resume": "Départs spontanés : En neige humide.\nDéclenchements skieurs : plaques peu épaisses sur plaques plus anciennes en nord et nord-est d'altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_67.pdf"
+  },
+  {
+   "massif": "bauges",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau neigeux assez bien stabilisé",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Rares plaques à vent dans les combes W/N/E proches des sommets. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "Quelques avalanches de glissement (=plaque de fond) : départ possible au-dessus de 1700 m en tous versants.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Le matin, croûte de regel cassante sous les skis, sur un fond dense humidifié. En journée, la croûte se ramollit. Enfoncement piéton de 10/20 cm. De rares combes sont restées en neige froide assez légère au-dessus de 2000 m.",
+   "enneigement": "Pour la saison, l’enneigement est déficitaire vers 1500 m, dans les normales à partir de 1800 m. On peut chausser les skis au-dessus de 1300/1400 m. Les crêtes sont pelées, laissant ressortir les rochers. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 55,
+     "2000": 100
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 45,
+     "2000": 80
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "5 à 20 km/h",
+    "haut": "10 km/h",
+    "direction": "NE"
+   },
+   "iso0": "2600 m (6h) · 2700 m (12h) · 2700 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 1,
+    "texte": "Temps couvert et températures douces. Peu d'évolution : le manteau neigeux reste assez bien stabilisé."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Temps ensoleillé et doux. Le ciel se couvre la nuit suivante. Températures à 1500 m : -2/3°C.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 2600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "N"
+       ],
+       [
+        10,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        10,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        null
+       ],
+       [
+        10,
+        null
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Départs spontanés :\n* Quelques avalanches de glissement (=plaque de fond) : départ possible au-dessus de 1700 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2 (moyenne).\n\nDéclenchements provoqués : \n* Rares plaques à vent dans les combes W/N/E proches des sommets. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours. Elles sont souvent difficilement sollicitables, mais le déclenchement par un skieur reste possible. Taille 1 (petite).",
+   "resume": "Départs spontanés : Départs au sol dans les pentes raides et lisses. \nDéclenchements skieurs : Rares plaques à vent vers les plus hauts sommets.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_4.pdf"
+  },
+  {
+   "massif": "beaufortain",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau plutôt stable, rares plaques en versants restés froids et quelques avalanches de glissement",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "moyenne. Neige croutée à toutes altitudes en sud, ramollissant après quelques heures au soleil dans le plus raide. En nord, le manteau neigeux reste bien froid mais il a subi les assauts du vent : neige devenant cartonnée en prenant de l'altitude, avec des sections portantes d'autres non et des croupes/crêtes/cols expo en neige très dure voire complètement pelés. Petit saupoudrage et manteau irrégulier, les combes abritées ou la basse altitude sont plus agréables à skier.",
+   "enneigement": "bon pour la saison, souvent légèrement excédentaire, sauf aux plus basses altitude. Skiable : en nord dès 1300/1400 m voire 1200 m en cœur de massif. En sud, plutôt 1500 m. Limite d'enneigement : 1200 m au nord, 1400 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 70,
+     "2000": 140,
+     "2500": 170
+    },
+    "sud": {
+     "1500": 30,
+     "2000": 100,
+     "2500": 140
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "15 à 25 km/h",
+    "direction": "N"
+   },
+   "iso0": "2500 m (6h) · 2900 m (12h) · 2900 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Voilé devenant couvert avec le début des précipitations en fin de soirée. Le risque reste limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Très ensoleillé et doux, vent calme à faible secteur nord.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 2500,
+      "pluie_neige": null,
+      "mer_nuages": 1800,
+      "vent": [
+       [
+        10,
+        "NE"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SE"
+       ],
+       [
+        15,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 2900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "S"
+       ],
+       [
+        15,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Départs spontanés : quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses. Les départs ont généralement lieu sous 2500 m. Max taille 2.\n- petits départs humides en sud raide, taille 1.\n\nDéclenchements provoqués : rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est. Anciennes plaques dures près des crêtes, et plaques récentes friables en perte de réactivité mais encore déclenchables par un skieur plutôt en milieu/bas de versant. Les cassures sont modestes, généralement 20-30 cm, parfois plus volumineuses dans les ruptures de pente les plus chargées par le vent par exemple, possible moyenne avalanche (taille 1 et rare 2).\n- rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.\nObservables : neige devenant ferme dans un secteur poudreux, test du bâton pour déceler une couche peu résistante sous la surface.",
+   "resume": "Départs spontanés : quelques avalanches de glissement en terrains habituellement propices.\nDéclenchements skieurs : rares plaques ventées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_5.pdf"
+  },
+  {
+   "massif": "belledonne",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Rares plaques en versants froid d'altitude ; attention surfaces parfois croutees ou glacees / ski localement delicat",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2100,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Ces plaques dures seraient éventuellement sensibles à une forte surcharge (piétons ou skieurs groupés, parfois en pieds de barres ?.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Neige humide",
+     "detail": "En faces Sud avec des éclaircies et un redoux local, on attend tout au plus quelques coulées humides ponctuelles, près des rochers.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "En pentes herbeuses, secteur de reptation : Avalanche de glissement (au terrain) non exclue, à toute heure (de taille petite à moyenne).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Neige dense. A basses altitudes, neige humide ou croutée par regel le matin. En haute montagne, neige printanière en faces Sud (dégel au soleil). A l'ombre (faces Nord, Est à Ouest) neige soufflée changeante, souvent compacte, quelques zones verglacées, de rares \"combettes\" en poudre dense...",
+   "enneigement": "Qualification de l' L'enneigement est assez médiocre pour la saison, mais permet de pratiquer le ski dès la moyenne montagne, hors sapins. Limites skiables vers 1300/1600m, parfois 1800m en plein Sud. Limite d'enneigement : 1200 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 120,
+     "2500": 185
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 55,
+     "2500": 120
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 15 km/h",
+    "haut": "15 à 35 km/h",
+    "direction": "N"
+   },
+   "iso0": "2000 m (6h) · 3100 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Risque d'avalanche en légère hausse mercredi en altitude : Possiblement de nouvelles petites plaques sous le vent de Sud à Sud-Ouest... \nPuis il neigera la nuit suivante/jeudi matin"
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Mer de nuages matinale sous 2000/2200m. Brouillard localement givrant, puis quelques éclaircies. En altitude soleil, douceur en Sud, frais au Nord",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 38,
+      "lib": "brouillard givrant",
+      "iso0": 2000,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "E"
+       ],
+       [
+        35,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": 2000,
+      "vent": [
+       [
+        5,
+        "SE"
+       ],
+       [
+        20,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": 2100,
+      "vent": [
+       [
+        5,
+        "SW"
+       ],
+       [
+        15,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Le manteau est souvent densifié par le redoux ou très compacté par le vent en faces ombragées d'altitude. \nRisque d'avalanche faible à limité. Le pratiquant se méfiera de surfaces croutées ou durcies par regel.\n\nDéclenchements provoqués : Risque non exclu de déclenchement accidentel de plaque dure. Plutôt dans une face peu fréquentée/ ombragée, au dessus de 2100/2300m environ.\nCes plaques dures seraient éventuellement sensibles à une forte surcharge (piétons ou skieurs groupés, parfois en pieds de barres ?.\nDepuis dimanche le vent de Nord a chassé un peu de neige, bouchant des creux, de minces plaques (plus \"réactives\") seraient présentes loin des crêtes.\nDéparts spontanés : Peu d'activité attendue mardi.\nEn faces Sud avec des éclaircies et un redoux local, on attend tout au plus quelques coulées humides ponctuelles, près des rochers.\nEn pentes herbeuses, secteur de reptation : Avalanche de glissement (au terrain) non exclue, à toute heure (de taille petite à moyenne).",
+   "resume": "Départs spontanés : Au soleil, près des rochers, rares coulées humides ponctuelles. En pentes herbeuses/ secteurs de reptation rare avalanche de glissement (au terrain).\nDéclenchements skieurs : Dans la neige ventée en faces ombragées d'altitude, rares plaques à vent, plutôt sensibles à une forte surcharge.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_8.pdf"
+  },
+  {
+   "massif": "chablais",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Quelques instabilités dans la neige ventée",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2100,
+   "orientations": [
+    "N",
+    "NE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Quelques plaques à vent, au-dessus de 2100 m, en versants W/N/E. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours et se retrouvent parfois loin des crêtes.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Glissement",
+     "detail": "Quelques avalanches de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "* En dessous de 2000 m en ubac et à toute altitude en adret : croûte de regel cassante sous les skis le matin, sur un fond dense humidifié. La croûte se ramollit en journée. Enfoncement piéton de 15/25 cm. * Au-dessus de 2000 m en ubac : La neige est restée froide, densifiée. Elle est souvent cartonnée à cause du vent, mais elle reste meuble sur 10/20 cm. Dans quelques combes abritées, elle est restée légère en surface.",
+   "enneigement": "Pour la saison, l’enneigement est normal, voire légèrement excédentaire, à toutes altitudes. On peut chausser les skis au-dessus de 1300/1400 m. Les crêtes sont pelées. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 60,
+     "2000": 100
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 40,
+     "2000": 80
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "2500 m"
+    ],
+    "bas": "5 à 25 km/h",
+    "haut": "15 à 30 km/h",
+    "direction": "W"
+   },
+   "iso0": "2200 m (6h) · 2600 m (12h) · 2600 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Temps couvert et températures douces. De rares plaques à vent restent réactives en altitude. Quelques départs en neige humide ou plaques de fond. Risque stationnaire."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     2500
+    ],
+    "commentaire": "Temps ensoleillé et doux. Le ciel se couvre la nuit suivante. Températures à 2000 m : -4/3°C.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 2200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "W"
+       ],
+       [
+        15,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        15,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "SW"
+       ],
+       [
+        30,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* Quelques plaques à vent, au-dessus de 2100 m, en versants W/N/E. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours et se retrouvent parfois loin des crêtes. Elles sont souvent difficilement sollicitables, mais le déclenchement par un skieur reste possible. Taille 1 (petite) à 2 (moyenne). \nObservables : fissures sous les skis, transport de neige par le vent, zones d'accumulations ... \n* Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux. Elle peut être déclenchée lors d'une avalanche en cascade. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (taille 3 : grande). \n\nDéparts spontanés :\n* Quelques avalanches de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2, rarement 3.",
+   "resume": "Départs spontanés : Départs au sol dans les pentes raides et lisses. \nDéclenchements skieurs : Quelques plaques à vent en altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_1.pdf"
+  },
+  {
+   "massif": "champsaur",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Rares instabilités en neige ventée - un peu d’activité naturelle au soleil",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Dans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "enneigement": "Qualification de l' proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement. Skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier confortablement en ubacs, et vers 2000 m en adrets. Observé : 70 cm de neige totale à la nivôse d'Orcières à 2280 m, 91 cm au-dessus de Prapic à 2480 m. Limite d'enneigement : 1500 m au nord, 1800 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 75,
+     "2500": 125
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 40,
+     "2500": 85
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "10 à 30 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3500 m (6h) · 3300 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Ensoleillé et très doux.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3500,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NW"
+       ],
+       [
+        30,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        10,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "W"
+       ],
+       [
+        10,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_19.pdf"
+  },
+  {
+   "massif": "chartreuse",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Manteau souvent stabilisé, tres rare avalanche de glissement",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [],
+   "problemes": [
+    {
+     "type": "Glissement",
+     "detail": "En pentes herbeuses, secteur de reptation rare (petite) avalanche de glissement (possible à toute heure).",
+     "orientations": null
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Si éclaircies l'après-midi, près des rochers, rare coulée humide ponctuelle ? Des surfaces croutées par regel ou localement durcies/glacées près des hautes crêtes.",
+     "orientations": null
+    }
+   ],
+   "qualite": "Neige humide dense, le matin croûtée par regel en altitude. Humidification partielle l'après-midi. En bas du massifs, fonte... En faces d'altitude, restes de congères/neige sculptée par le vent. Vers les crêtes quelques secteurs dégarnis, des zones tendues/glacées et de (petites) corniches...",
+   "enneigement": "Qualification de l' L'enneigement s'est récemment dégradé (en Sud et en bas du massif), mais reste correct en combes d'altitude, sur l'Ouest et le Nord du massif... Skiable : Vers 1200/1600m, hors sapins. Limite d'enneigement : 1100 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 30,
+     "2000": 90
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 0,
+     "2000": 35
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "10 à 20 km/h",
+    "haut": "5 à 25 km/h",
+    "direction": "N"
+   },
+   "iso0": "1700 m (6h) · 3100 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Mercredi vent de Sud-Ouest doux et plus humide, risque d'avalanche locale en pentes Nord d'altitude, ruptures de petites corniches ?"
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Formation d'une vaste mer de nuages. Brouillard localement givrant en haut de ces brumes. Puis des chances d'éclaircies mardi après-midi ou soir.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 38,
+      "lib": "brouillard givrant",
+      "iso0": 1700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "N"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 4,
+      "lib": "couvert",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        15,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 3,
+      "lib": "très nuageux",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        5,
+        "N"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Neige dense, parfois durcie/croutée par regel (le matin notamment). Ski localement délicat, risque de glissade.\nDéparts spontanés : Peu probables. \nEn pentes herbeuses, secteur de reptation rare (petite) avalanche de glissement (possible à toute heure). \nSi éclaircies l'après-midi, près des rochers, rare coulée humide ponctuelle ?\nDéclenchements provoqués : Peu probables.\n\nAutres : Des surfaces croutées par regel ou localement durcies/glacées près des hautes crêtes.",
+   "resume": "Départs spontanés : Peu probables. L'après-midi si éclaircies rare coulée humide. En pentes herbeuses/secteur de reptation, rare avalanche de glissement ? .\nDéclenchements skieurs : Peu probables...",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_7.pdf"
+  },
+  {
+   "massif": "cinto-rotondo",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Des instabilités qui persistent en altitude",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2300,
+   "orientations": [
+    "N",
+    "NE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "dans les pentes ombragées au-dessus de 2200/2400 m, quelques plaques sont en place dans les accumulations de neige transportée par le vent, en contrebas des crêtes et ruptures de pente.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ],
+     "alt_min": 2300
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Dans les couloirs nord de haute altitude, les cassures peuvent être plus épaisses en cas de sollicitation de la vieille neige roulée enfouie dans le manteau neigeux, faisant office de couche fragile persistante.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ],
+     "alt_min": 2300
+    }
+   ],
+   "qualite": "versants sud parfois dégarnis jusqu'à haute altitude, nombreuses branches au sol en forêt, crêtes pelées, présence de cailloux sournois dans les versants enneigés, surface du manteau neigeux très hétérogène avec des zones poudreuses clairsemées, parfois de la neige croûtée et majoritairement de la neige compactée par le vent. Des surfaces dures ou glacées peuvent affleurer sur les crêtes balayées par les vents.",
+   "enneigement": "Qualification de l' l'enneigement reste modeste et très déficitaire pour une mi-décembre malgré le retour de la neige. On relève à peine 8 cm à la Sponde à 2000 m et jusque 78 cm sur la Maniccia à 2350m. Skiable : malgré les dernières chutes, la pratique du ski reste délicate et se limite en altitude aux couloirs ombragés. Limite d'enneigement : 1500 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 1,
+     "2000": 35
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 0,
+     "2000": 17
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "3000 m"
+    ],
+    "bas": "10 à 20 km/h",
+    "haut": "10 à 15 km/h",
+    "direction": "S"
+   },
+   "iso0": "3300 m (6h) · 3200 m (12h) · 3200 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Maintien d'un risque limité avec toujours des structures de plaques en altitude, localement épaisses dans les zones d'accumulation."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     3000
+    ],
+    "commentaire": "Temps calme avec un léger redoux",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "S"
+       ],
+       [
+        10,
+        "E"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "S"
+       ],
+       [
+        10,
+        "S"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        15,
+        "S"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : dans les pentes ombragées au-dessus de 2200/2400 m, quelques plaques sont en place dans les accumulations de neige transportée par le vent, en contrebas des crêtes et ruptures de pente. Ces plaques de taille limitée sont faciles à déclencher, notamment dans les pentes raides bien à l'ombre. Avalanches petites à moyennes (taille 1 à 2). Dans les couloirs nord de haute altitude, les cassures peuvent être plus épaisses en cas de sollicitation de la vieille neige roulée enfouie dans le manteau neigeux, faisant office de couche fragile persistante. Les petites chutes de neige récentes recouvrent parfois ces plaques et les rendent encore plus difficilement détectables. \nAu-dessous de 2300 m, la faiblesse, voire l'absence d'enneigement régulier, limite cette possibilité de déclenchement.\nDéparts spontanés : quelques coulées sont attendues dans les pentes ensoleillées.",
+   "resume": "Départs spontanés : quelques coulées de neige humide dans les pentes ensoleillées\nDéclenchements skieurs : quelques plaques à vent en place en altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_40.pdf"
+  },
+  {
+   "massif": "devoluy",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Rares instabilités en neige ventée - un peu d’activité naturelle au soleil",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Dans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "enneigement": "Qualification de l' proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement. Skiable : on peut chausser vers 1400/1500 m, mais il faut monter vers 1700/1800 m pour pouvoir skier en ubacs, et vers 2000 m en adrets. Observé : 63 cm vers 2000 m. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 10,
+     "2000": 55,
+     "2500": 105
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 30,
+     "2500": 75
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 30 km/h",
+    "haut": "20 à 25 km/h",
+    "direction": "N"
+   },
+   "iso0": "3200 m (6h) · 3200 m (12h) · 3200 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Ensoleillé et très doux.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "N"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        20,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "N"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_18.pdf"
+  },
+  {
+   "massif": "embrunais-parpaillon",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Rares instabilités en neige ventée - un peu d’activité naturelle au soleil",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Dans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "enneigement": "Qualification de l' proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement. Skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier en ubacs, et vers 2000 m en adrets. Observé : 37 cm de neige totale à la nivôse du Parpaillon à 2550 m. Limite d'enneigement : 1500 m au nord, 1800 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 45,
+     "2500": 85
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 55
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "15 à 25 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3300 m (6h) · 3200 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Ensoleillé et très doux.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NW"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SE"
+       ],
+       [
+        15,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_20.pdf"
+  },
+  {
+   "massif": "grandes-rousses",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Rares plaques en versants froid d'altitude ; attention surfaces parfois croutees ou tendues / ski localement delicat",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2100,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Ces plaques dures seraient éventuellement sensibles à une forte surcharge (piétons ou skieurs groupés, parfois en pieds de barres ?.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Neige humide",
+     "detail": "En faces Sud avec des éclaircies et un redoux local, on attend tout au plus quelques coulées humides ponctuelles, près des rochers (sous 2700m).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "En pentes herbeuses, secteur de reptation : Avalanche de glissement (au terrain) non exclue, à toute heure (de taille petite à moyenne).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Neige dense. A basses altitudes, neige humide ou croutée par regel le matin. En haute montagne, neige printanière en faces Sud (dégel au soleil). A l'ombre neige soufflée changeante, souvent compacte, de rares \"combettes\" en poudre dense...quelques zones tendues/glacées (en faces Ouest).",
+   "enneigement": "Qualification de l' L'enneigement est moyen à médiocre pour la saison, mais permet de pratiquer le ski dès la moyenne montagne peu ensoleillée (avec précautions). Limites skiables vers 1300/1700m selon l'exposition au soleil, parfois 1900m en plein Sud. Limite d'enneigement : 1200 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 20,
+     "2000": 90,
+     "2500": 145
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 25,
+     "2500": 95
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 15 km/h",
+    "haut": "15 à 35 km/h",
+    "direction": "NE"
+   },
+   "iso0": "3100 m (6h) · 3200 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Risque d'avalanche en légère hausse mercredi en altitude : Possiblement de nouvelles petites plaques sous le vent de Sud à Sud-Ouest... \nPuis il neigera la nuit suivante/jeudi matin"
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Calme. Mer de nuages le matin sous 1800/2000m, puis des éclaircies. En altitude : Soleil, douceur en Sud, frais au Nord",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": 1800,
+      "vent": [
+       [
+        15,
+        "NE"
+       ],
+       [
+        35,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": 2000,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        15,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "W"
+       ],
+       [
+        15,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Le manteau est souvent densifié par le redoux ou très compacté par le vent en faces ombragées d'altitude. \nRisque d'avalanche faible à limité. Le pratiquant se méfiera de surfaces croutées ou localement tendues par regel.\n\nDéclenchements provoqués : Risque non exclu de déclenchement accidentel de plaque dure. Plutôt dans une face peu fréquentée/ ombragée, au dessus de 2100/2300m environ.\nCes plaques dures seraient éventuellement sensibles à une forte surcharge (piétons ou skieurs groupés, parfois en pieds de barres ?.\nDepuis dimanche le vent de Nord a chassé un peu de neige, bouchant des creux, de minces plaques (plus \"réactives\") seraient présentes loin des crêtes.\nDéparts spontanés : Peu d'activité attendue mardi.\nEn faces Sud avec des éclaircies et un redoux local, on attend tout au plus quelques coulées humides ponctuelles, près des rochers (sous 2700m).\nEn pentes herbeuses, secteur de reptation : Avalanche de glissement (au terrain) non exclue, à toute heure (de taille petite à moyenne).",
+   "resume": "Départs spontanés : En Sud, près des rochers, rares coulées humides ponctuelles. En pentes herbeuses/ secteurs de reptation rare avalanche de glissement (au terrain).\nDéclenchements skieurs : Dans la neige ventée en faces ombragées d'altitude, rares plaques à vent, plutôt sensibles à une forte surcharge.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_12.pdf"
+  },
+  {
+   "massif": "haut-var-haut-verdon",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Quelques instabilités résiduelles en altitude - activité naturelle au soleil limitée",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Mardi dès la mi-journée, en pente raide bien ensoleillée, un skieur peut favoriser un petit départ ponctuel en neige humidifiée.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "Par ailleurs, éventuelles avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "le matin, neige croûtée sous 2100/2200 m environ en nord, sous 2500/2800 m en ouest et est, et jusqu'aux plus hautes altitudes du massif en sud suffisamment raide. Humidification au soleil en cours de journée, permettant un ski un peu plus agréable. Dans les pentes ombragées d'altitude, le manteau neigeux encore froid a souvent été fortement travaillé par le vent : neige dure/glacée ou cartonnée ; encore un peu de neige légère uniquement dans les quelques combes bien abritées.",
+   "enneigement": "Qualification de l' proche des normales à déficitaire selon les secteurs, notamment à basse altitude et en adrets. L'enneigement est très hétérogène suite aux épisodes de vents forts. Skiable : on peut encore chausser les skis à partir de 1500/1600 m en ubacs favorables, mais il faut monter au-delà de 1900/2000 m en adrets peu pentus. Les épaisseurs de neige restent modestes sous 2000 m en ubacs et sous 2300/2400 m en adrets. Rochers peu enfouis. Observé : vers 2000 m en fond de vallon, 68 cm dans le Haut-Verdon, 52 cm dans le Haut-Var. Limite d'enneigement : 1500 m au nord, 1800 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 10,
+     "2000": 50,
+     "2500": 85
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 50
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 km/h",
+    "haut": "20 à 30 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3400 m (6h) · 3300 m (12h) · 3200 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Maintien d'un risque limité, avec quelques plaques résiduelles en ubacs d'altitude."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Soleil et douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        30,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "S"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "W"
+       ],
+       [
+        20,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée. Ces instabilités sont plus ou moins faciles à solliciter. En cas de rupture, avalanches souvent petites, plus rarement moyennes. Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux. Avalanche moyenne dans ce cas.\nMardi dès la mi-journée, en pente raide bien ensoleillée, un skieur peut favoriser un petit départ ponctuel en neige humidifiée.\n\nDéparts spontanés :\nMardi dès la mi-journée, éventuelles avalanches en neige humide selon la course du soleil. Pentes raides, départs ponctuels près des rochers/barres rocheuses. Taille petite, plus rarement moyenne. \nPar ailleurs, éventuelles avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+   "resume": "Départs spontanés : éventuels départs ponctuels en neige humide au soleil + avalanches de glissement.\nDéclenchements skieurs : avalnches de plaque résiduelles + éventuelles départs ponctuels en neige humide au soleil",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_22.pdf"
+  },
+  {
+   "massif": "haute-bigorre",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Couches fragiles persistantes et humidification",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Glissement",
+     "detail": "Des fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).",
+     "orientations": [
+      "N",
+      "NE"
+     ]
+    }
+   ],
+   "qualite": "Neige dure au lever du jour sous les éclaircie nocturne. La neige s'humidifie en journée avec la course du soleil. Crêtes et sommets souvent pelés, ou en neige dure à très dure.",
+   "enneigement": "enneigement correct grâce aux chutes de neige de la semaine dernière, mais devenu un peu hétérogène après tassement de la neige récente et à la fonte en-dessous de 2000m. Skiable : premières traces de neige dès 1000/1100m, on peut chausser skis et raquettes dès 1100/1200m, épaisseur confortable à partir de 1300m avec une sous-couche maintenant constituée. Limite d'enneigement : 1100 m au nord, 1200 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 55,
+     "2000": 85,
+     "2500": 95
+    },
+    "sud": {
+     "1500": 45,
+     "2000": 80,
+     "2500": 85
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "10 à 30 km/h",
+    "direction": "NE"
+   },
+   "iso0": "3300 m (6h) · 3300 m (12h) · 3600 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Pas d'évolution attendue avant de nouvelles chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Belle journée dans la douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        30,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "N"
+       ],
+       [
+        20,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "W"
+       ],
+       [
+        10,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord. \n - localement dans les versants nord et nord-est, un skieur ou randonneur peut déclencher une avalanche de taille moyenne. En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes).\nEn-dessous de 2200m, le risque de déclenchement accidentel est faible.\nObservables : travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...) même si les indices sont moins nets à cause de l'humidification en surface du manteau, fissures possibles devant les skis. \n\nDéparts spontanés : \nDéparts ponctuels dans les pentes raides ensoleillées avec la neige s'humidifiant avec la course du soleil (d'abord Est, puis Sud et Ouest), \nDes fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).\nCes deux types d'avalanches restent de petite taille, mais sont suffisantes pour déstabiliser un skieur/randonneur. \n\nAutres : Neige dure et présence locale de glace sur les rochers en versants ombragés sous 2200m.",
+   "resume": "Départs spontanés : En neige humide.\nDéclenchements skieurs : plaques peu épaisses sur plaques plus anciennes en nord et nord-est d'altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_66.pdf"
+  },
+  {
+   "massif": "haute-maurienne",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau plutôt stable, rares plaques en versants restés froids et quelques avalanches de glissement",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "moyenne. Neige croutée à toutes altitudes en sud, ramollissant après quelques heures au soleil dans le plus raide. En nord, le manteau neigeux reste bien froid mais il a subi les assauts du vent : neige devenant cartonnée en prenant de l'altitude, avec des sections portantes d'autres non et des croupes/crêtes/cols expo en neige très dure voire complètement pelés. Petit saupoudrage et manteau irrégulier, les combes abritées ou la basse altitude sont plus agréables à skier.",
+   "enneigement": "globalement déficitaire, manteau peu épais et souvent démonté par le vent... Skiable : vers 1300/1500 m en nord, plutôt 1600/1700 m en sud. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 10,
+     "2000": 60,
+     "2500": 90
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 30,
+     "2500": 70
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "10 à 15 km/h",
+    "haut": "20 à 25 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2800 m (6h) · 3000 m (12h) · 3000 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Voilé devenant couvert avec le début des précipitations en fin de soirée. Le risque reste limité."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Très ensoleillé et doux, vent calme à faible secteur nord.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2800,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NW"
+       ],
+       [
+        25,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3000,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "S"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3000,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "W"
+       ],
+       [
+        25,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est. Anciennes plaques dures près des crêtes, et plaques récentes friables en perte de réactivité mais encore déclenchables par un skieur plutôt en milieu/bas de versant. Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement une taille 3).\n- rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.\nObservables : neige devenant ferme dans un secteur poudreux, test du bâton pour déceler une couche peu résistante sous la surface.\n\nDéparts spontanés : quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses. Les départs ont généralement lieu sous 2500 m. Max taille 2.\n- petits départs humides en sud raide, taille 1.",
+   "resume": "Départs spontanés : quelques avalanches de glissement en terrains habituellement propices.\nDéclenchements skieurs : rares plaques ventées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_11.pdf"
+  },
+  {
+   "massif": "haute-tarentaise",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau plutôt stable, rares plaques en versants restés froids et quelques avalanches de glissement",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "moyenne. Neige croutée à toutes altitudes en sud, ramollissant après quelques heures au soleil dans le plus raide. En nord, le manteau neigeux reste bien froid mais il a subi les assauts du vent : neige devenant cartonnée en prenant de l'altitude, avec des sections portantes d'autres non et des croupes/crêtes/cols expo en neige très dure voire complètement pelés. Petit saupoudrage et manteau irrégulier, les combes abritées ou la basse altitude sont plus agréables à skier.",
+   "enneigement": "bon pour la saison, souvent légèrement excédentaire, sauf aux plus basses altitude. Skiable : vers 1300/1400 m en nord, plutôt 1500/1600 m en sud. Limite d'enneigement : 1300 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 100,
+     "2500": 130
+    },
+    "sud": {
+     "1500": 20,
+     "2000": 80,
+     "2500": 100
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "10 km/h",
+    "haut": "20 à 25 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2800 m (6h) · 3000 m (12h) · 2900 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Voilé devenant couvert avec le début des précipitations en fin de soirée. Le risque reste limité."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Très ensoleillé et doux, vent calme à faible secteur nord.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2800,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SE"
+       ],
+       [
+        25,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3000,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "S"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 2900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        25,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est. Anciennes plaques dures près des crêtes, et plaques récentes friables en perte de réactivité mais encore déclenchables par un skieur plutôt en milieu/bas de versant. Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement une taille 3).\n- rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.\nObservables : neige devenant ferme dans un secteur poudreux, test du bâton pour déceler une couche peu résistante sous la surface.\n\nDéparts spontanés : quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses. Les départs ont généralement lieu sous 2500 m. Max taille 2.\n- petits départs humides en sud raide, taille 1.",
+   "resume": "Départs spontanés : quelques avalanches de glissement en terrains habituellement propices.\nDéclenchements skieurs : rares plaques ventées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_6.pdf"
+  },
+  {
+   "massif": "luchonnais",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Couches fragiles persistantes et humidification",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Glissement",
+     "detail": "Des fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).",
+     "orientations": [
+      "N",
+      "NE"
+     ]
+    }
+   ],
+   "qualite": "Neige dure au lever du jour sous les éclaircie nocturne. La neige s'humidifie en journée avec la course du soleil. Crêtes et sommets souvent pelés, ou en neige dure à très dure.",
+   "enneigement": "enneigement correct grâce aux chutes de neige de la semaine dernière, mais devenu un peu hétérogène après tassement de la neige récente et à la fonte en-dessous de 2000m. Skiable : premières traces de neige dès 1000/1100m, on peut chausser skis et raquettes dès 1100/1200m, épaisseur confortable à partir de 1300m avec une sous-couche maintenant constituée. Limite d'enneigement : 1100 m au nord, 1200 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 70,
+     "2500": 85
+    },
+    "sud": {
+     "1500": 20,
+     "2000": 65,
+     "2500": 75
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 km/h",
+    "haut": "20 à 45 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3300 m (6h) · 3300 m (12h) · 3400 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Pas d'évolution attendue avant de nouvelles chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Belle journée dans la douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        null
+       ],
+       [
+        45,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "N"
+       ],
+       [
+        30,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        null
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200m : - déclenchement encore aisé de petites plaques à vent peu épaisses s'étant formées entre dimanche et lundi sous le vent de nord. \n - localement dans les versants nord et nord-est, un skieur ou randonneur peut déclencher une avalanche de taille moyenne. En effet, les plaques récemment formées reposent sur des plaques plus anciennes pas encore stabilisées, car reposant sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes).\nEn-dessous de 2200m, le risque de déclenchement accidentel est faible.\nObservables : travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...) même si les indices sont moins nets à cause de l'humidification en surface du manteau, fissures possibles devant les skis. \n\nDéparts spontanés : \nDéparts ponctuels dans les pentes raides ensoleillées avec la neige s'humidifiant avec la course du soleil (d'abord Est, puis Sud et Ouest), \nDes fissures de reptation ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses (plutôt en versants Sud-Est à Sud-Ouest).\nCes deux types d'avalanches restent de petite taille, mais sont suffisantes pour déstabiliser un skieur/randonneur. \n\nAutres : Neige dure et présence locale de glace sur les rochers en versants ombragés sous 2200m.",
+   "resume": "Départs spontanés : En neige humide.\nDéclenchements skieurs : plaques peu épaisses sur plaques plus anciennes en nord et nord-est d'altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_68.pdf"
+  },
+  {
+   "massif": "maurienne",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau plutôt stable, rares plaques en versants restés froids et quelques avalanches de glissement",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "moyenne. Neige croutée à toutes altitudes en sud, ramollissant après quelques heures au soleil dans le plus raide. En nord, le manteau neigeux reste bien froid mais il a subi les assauts du vent : neige devenant cartonnée en prenant de l'altitude, avec des sections portantes d'autres non et des croupes/crêtes/cols expo en neige très dure voire complètement pelés. Petit saupoudrage et manteau irrégulier, les combes abritées ou la basse altitude sont plus agréables à skier.",
+   "enneigement": "tout juste correct pour la saison, en dehors de la basse altitude qui reste peu enneigée et déficitaire. Skiable : vers 1400 m en nord, plutôt 1600 m en sud. Limite d'enneigement : 1300 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 40,
+     "2000": 70,
+     "2500": 110
+    },
+    "sud": {
+     "1500": 10,
+     "2000": 50,
+     "2500": 80
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "15 à 40 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2700 m (6h) · 3000 m (12h) · 3000 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Voilé devenant couvert avec le début des précipitations en fin de soirée. Le risque reste limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Très ensoleillé et doux, vent calme à faible secteur nord.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        null
+       ],
+       [
+        40,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3000,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SE"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3000,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SW"
+       ],
+       [
+        15,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est. Anciennes plaques dures près des crêtes, et plaques récentes friables en perte de réactivité mais encore déclenchables par un skieur plutôt en milieu/bas de versant. Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement une taille 3).\n- rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.\nObservables : neige devenant ferme dans un secteur poudreux, test du bâton pour déceler une couche peu résistante sous la surface.\n\nDéparts spontanés : quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses. Les départs ont généralement lieu sous 2500 m. Max taille 2.\n- petits départs humides en sud raide, taille 1.",
+   "resume": "Départs spontanés : quelques avalanches de glissement en terrains habituellement propices.\nDéclenchements skieurs : rares plaques ventées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_9.pdf"
+  },
+  {
+   "massif": "mercantour",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Quelques instabilités résiduelles en altitude - activité naturelle au soleil limitée",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Mardi dès la mi-journée, en pente raide bien ensoleillée, un skieur peut favoriser un petit départ ponctuel en neige humidifiée.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "Par ailleurs, éventuelles avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "le matin, neige croûtée sous 2100/2200 m environ en nord, sous 2500/2800 m en ouest et est, et jusqu'aux plus hautes altitudes du massif en sud suffisamment raide. Humidification au soleil en cours de journée, permettant un ski un peu plus agréable. Dans les pentes ombragées d'altitude, le manteau neigeux encore froid a souvent été bien travaillé par le vent : neige dure/glacée ou cartonnée ; encore un peu de neige légère uniquement dans les quelques combes bien abritées.",
+   "enneigement": "Qualification de l' déficitaire pour une fin décembre, plus particulièrement dans les adrets et à basse altitude. Skiable : on peut encore chausser les skis à partir de 1700/1800 m en ubacs favorables, mais il faut monter au-delà de 2100/2300 m en adrets. Les épaisseurs de neige restent modestes sous 2000/2200 m en ubacs, ou à toute altitude dans les adrets. Rochers très peu enfouis sur l'ensemble du massif. Observé : 45 cm à Isola 2000 à 1900 m, 47 cm à la Nivôse de Millefonts à 2430 m. Limite d'enneigement : 1500 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 40,
+     "2500": 80
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 50
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "10 km/h",
+    "haut": "20 à 25 km/h",
+    "direction": "W"
+   },
+   "iso0": "3300 m (6h) · 3200 m (12h) · 3200 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Maintien d'un risque limité, avec quelques plaques résiduelles en ubacs d'altitude."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Soleil et douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NW"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "W"
+       ],
+       [
+        20,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        25,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée. Ces instabilités sont plus ou moins faciles à solliciter. En cas de rupture, avalanches souvent petites, plus rarement moyennes. Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux. Avalanche moyenne dans ce cas.\nMardi dès la mi-journée, en pente raide bien ensoleillée, un skieur peut favoriser un petit départ ponctuel en neige humidifiée.\n\nDéparts spontanés :\nMardi dès la mi-journée, éventuelles avalanches en neige humide selon la course du soleil. Pentes raides, départs ponctuels près des rochers/barres rocheuses. Taille petite, plus rarement moyenne. \nPar ailleurs, éventuelles avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+   "resume": "Départs spontanés : éventuels départs ponctuels en neige humide au soleil + avalanches de glissement.\nDéclenchements skieurs : avalnches de plaque résiduelles + éventuelles départs ponctuels en neige humide au soleil",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_23.pdf"
+  },
+  {
+   "massif": "mont-blanc",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Quelques instabilités dans la neige ventée",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2100,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Quelques plaques à vent, au-dessus de 2100 m en versants W/N/E et au-dessus de 2600 m en versant S.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Glissement",
+     "detail": "Quelques avalanches de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "* En dessous de 2000 m en ubac et en dessous de 3000 m en adret : croûte de regel cassante sous les skis le matin, sur un fond dense humidifié. La croûte se ramollit en journée. Enfoncement piéton de 15/25 cm. * Entre 2000 et 3000 m en ubac : La neige est restée froide, densifiée. Elle est souvent cartonnée à cause du vent, mais elle reste meuble sur 10/20 cm. Dans quelques combes abritées, elle est restée légère en surface. * Au-dessus de 3000 m : Neige cartonnée et nombreuses zones décapées par le vent, souvent en neige très dure voire glacée. De rares secteurs en neige légère, dans les combes abritées.",
+   "enneigement": "Pour la saison, l’enneigement est normal à toutes altitudes. On peut chausser les skis au-dessus de 1300/1400 m. Les crêtes sont pelées. En haute montagne, ces crêtes sont en neige dure. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 60,
+     "2000": 110,
+     "2500": 200
+    },
+    "sud": {
+     "1500": 45,
+     "2000": 100,
+     "2500": 180
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "4000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "40 à 45 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2600 m (6h) · 2700 m (12h) · 2700 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Temps couvert et températures douces. Le vent d'ouest forcit en haute montagne générant quelques nouvelles plaques. Risque en légère hausse en altitude."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     4000
+    ],
+    "commentaire": "Temps ensoleillé et doux. Le ciel se couvre la nuit suivante. Températures à 2000 m : -4/3°C, à 4000 m : -9/-7°C.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2600,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        45,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        null
+       ],
+       [
+        40,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "S"
+       ],
+       [
+        45,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* Quelques plaques à vent, au-dessus de 2100 m en versants W/N/E et au-dessus de 2600 m en versant S. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours et se retrouvent parfois loin des crêtes. Elles sont souvent difficilement sollicitables, mais le déclenchement par un skieur reste possible. Taille 1 (petite) à 2 (moyenne). \nObservables : fissures sous les skis, transport de neige par le vent, zones d'accumulations ... \n* Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux. Elle peut être déclenchée lors d'une avalanche en cascade. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (taille 3 : grande). \n\nDéparts spontanés :\n* Quelques avalanches de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2, rarement 3.",
+   "resume": "Départs spontanés : Départs au sol dans les pentes raides et lisses. \nDéclenchements skieurs : Quelques plaques à vent en altitude.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_3.pdf"
+  },
+  {
+   "massif": "oisans",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Rares plaques en versants froid d'altitude ; attention surfaces parfois croutees ou tendues / ski localement delicat",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2100,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Ces plaques dures seraient éventuellement sensibles à une forte surcharge (piétons ou skieurs groupés, parfois en pieds de barres ?.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2100
+    },
+    {
+     "type": "Neige humide",
+     "detail": "En faces Sud avec des éclaircies et un redoux local, on attend tout au plus quelques coulées humides ponctuelles, près des rochers (sous 2700m).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "En pentes herbeuses, secteur de reptation : Avalanche de glissement (au terrain) non exclue, à toute heure (de taille petite à moyenne).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Neige dense. A basses altitudes, neige humide ou croutée par regel le matin. En haute montagne, neige printanière en faces Sud (dégel au soleil). A l'ombre neige soufflée changeante, souvent compacte, de rares \"combettes\" en poudre dense...quelques zones tendues/glacées (en faces Ouest, vers Taillefer/Rochail).",
+   "enneigement": "Qualification de l' L'enneigement est moyen à médiocre pour la saison, mais permet de pratiquer le ski dès la moyenne montagne peu ensoleillée (avec précautions). Limites skiables vers 1300/1700m selon l'exposition au soleil, parfois 1900m en plein Sud. Limite d'enneigement : 1100 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 90,
+     "2500": 145
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 35,
+     "2500": 85
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "5 à 15 km/h",
+    "haut": "15 à 20 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3400 m (6h) · 3300 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Risque d'avalanche en légère hausse mercredi en altitude : Possiblement de nouvelles petites plaques sous le vent de Sud à Sud-Ouest... \nPuis il neigera la nuit suivante/jeudi matin"
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Calme. Mer de nuages le matin sous 1800/2000m, puis des éclaircies. En altitude : Soleil, douceur en Sud, frais au Nord",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": 1800,
+      "vent": [
+       [
+        15,
+        "N"
+       ],
+       [
+        20,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 7,
+      "lib": "mer de nuages",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": 2000,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        15,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SW"
+       ],
+       [
+        20,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Le manteau est souvent densifié par le redoux ou très compacté par le vent en faces ombragées d'altitude. \nRisque d'avalanche faible à limité. Le pratiquant se méfiera de surfaces croutées ou localement tendues par regel.\n\nDéclenchements provoqués : Risque non exclu de déclenchement accidentel de plaque dure. Plutôt dans une face peu fréquentée/ ombragée, au dessus de 2100/2300m environ.\nCes plaques dures seraient éventuellement sensibles à une forte surcharge (piétons ou skieurs groupés, parfois en pieds de barres ?.\nDepuis dimanche le vent de Nord a chassé un peu de neige, bouchant des creux, de minces plaques (plus \"réactives\") seraient présentes loin des crêtes.\nDéparts spontanés : Peu d'activité attendue mardi.\nEn faces Sud avec des éclaircies et un redoux local, on attend tout au plus quelques coulées humides ponctuelles, près des rochers (sous 2700m).\nEn pentes herbeuses, secteur de reptation : Avalanche de glissement (au terrain) non exclue, à toute heure (de taille petite à moyenne).",
+   "resume": "Départs spontanés : En Sud, près des rochers, rares coulées humides ponctuelles. En pentes herbeuses/ secteurs de reptation rare avalanche de glissement (au terrain).\nDéclenchements skieurs : Dans la neige ventée en faces ombragées d'altitude, rares plaques à vent, plutôt sensibles à une forte surcharge.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_15.pdf"
+  },
+  {
+   "massif": "pays-basque",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau bien stabilise, s'humidifiant dans la journee",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [],
+   "problemes": [
+    {
+     "type": "Neige humide",
+     "detail": "Départs ponctuels dans les pentes raides avec la neige s'humidifiant : - dans les pentes ensoleillées à la faveur de la course du soleil (d'abord Est, puis Sud et Ouest),",
+     "orientations": null
+    },
+    {
+     "type": "Glissement",
+     "detail": "Des fissures de reptations ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses.",
+     "orientations": null
+    }
+   ],
+   "qualite": "Neige dure au lever du jour sous les éclaircie nocturnes, regel peu efficace sous les nuages. La neige s'humidifie en journée avec la course du soleil. Crêtes et sommets souvent pelés, ou en neige dure à très dure.",
+   "enneigement": "enneigement encore correct grâce aux chutes de la semaine dernière, mais devenu un peu hétérogène après tassement et fonte à basse altitude de la neige récente. Skiable : premières traces de neige vers 1000m, on peut chausser skis et raquettes dès 1100/1200m, épaisseur confortable à partir de 1300/1400m avec une sous-couche maintenant constituée. Limite d'enneigement : 1100 m au nord, 1200 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 45,
+     "2000": 75
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 40,
+     "2000": 70
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1000 m",
+     "2000 m"
+    ],
+    "bas": "15 km/h",
+    "haut": "20 à 35 km/h",
+    "direction": "NE"
+   },
+   "iso0": "3300 m (6h) · 3400 m (12h) · 3500 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 1,
+    "texte": "Pas d'évolution avant les prochaines chutes de neige"
+   },
+   "meteo": {
+    "alt": [
+     1000,
+     2000
+    ],
+    "commentaire": "Variable avec nuages et éclaircies dans la douceur.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 3,
+      "lib": "très nuageux",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NE"
+       ],
+       [
+        35,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NE"
+       ],
+       [
+        30,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3500,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NE"
+       ],
+       [
+        20,
+        "NE"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Départs spontanés : \nDéparts ponctuels dans les pentes raides avec la neige s'humidifiant : - dans les pentes ensoleillées à la faveur de la course du soleil (d'abord Est, puis Sud et Ouest), \n - dans la couche nuageuse là où des nuages bas seront présents. \nDes fissures de reptations ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses.\nCes deux types d'avalanches restent de petite taille, mais sont suffisantes pour déstabiliser un skieur/randonneur. \n\nDéclenchements provoqués : Peu probables.\n\nAutres :",
+   "resume": "Départs spontanés : En neige humide dans la couche nuageuse\nDéclenchements skieurs : Peu probable",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_64.pdf"
+  },
+  {
+   "massif": "pelvoux",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Rares instabilités en neige ventée - un peu d’activité naturelle au soleil",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Dans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "enneigement": "Qualification de l' proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement. Skiable : on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier confortablement en ubacs, et vers 2000/2100 m en adrets. Observé : 182 cm à la Nivôse des Écrins à 2970 m, 83 cm de neige totale au Pré de Mme Carle à 1900 m. Limite d'enneigement : 1300 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 70,
+     "2500": 125
+    },
+    "sud": {
+     "1500": 10,
+     "2000": 35,
+     "2500": 85
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 15 km/h",
+    "haut": "10 à 30 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3200 m (6h) · 3200 m (12h) · 3200 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Ensoleillé et très doux.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NW"
+       ],
+       [
+        30,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        10,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        15,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_16.pdf"
+  },
+  {
+   "massif": "queyras",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Rares instabilités en neige ventée - un peu d’activité naturelle au soleil",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Dans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "enneigement": "Qualification de l' proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement. Skiable : au plus bas 1700/1800 m vers le Briançonnais, plutôt 2000 m sur l'est du massif, et rarement sous 2200/2400 m en adrets. Observé : 79 cm en versant nord du col Izoard à 2300 m, 54 cm à 2700 m dans le secteur de la Blanche au-dessus de St Véran, 23 cm à St Véran. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 15,
+     "2000": 30,
+     "2500": 60
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 15,
+     "2500": 30
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "10 km/h",
+    "haut": "10 à 25 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3300 m (6h) · 3200 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Ensoleillé et très doux.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NE"
+       ],
+       [
+        25,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        10,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SW"
+       ],
+       [
+        15,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_17.pdf"
+  },
+  {
+   "massif": "renoso-incudine",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Peu d'instabilités",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "quelques plaques sont en place dans les accumulations de neige transportée par le vent, en contrebas des crêtes et ruptures de pente.",
+     "orientations": [
+      "N",
+      "NE",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "versants sud parfois dégarnis jusqu'à haute altitude, nombreuses branches au sol en forêt, crêtes pelées, présence de cailloux sournois dans les versants enneigés, surface du manteau neigeux très hétérogène avec des zones poudreuses clairsemées, parfois de la neige croûtée et majoritairement de la neige compactée par le vent. Des surfaces dures ou glacées peuvent affleurer sur les crêtes balayées par les vents.",
+   "enneigement": "Qualification de l' enneigement encore déficitaire à toutes les altitudes malgré le retour de la neige. Elle apparaît vers 1500 m mais n'est exploitable que vers 1900 m en versant nord, plutôt 2000 m en versant sud. Skiable : malgré les dernières chutes, la pratique du ski reste délicate voire impossible. Limite d'enneigement : 1500 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 1,
+     "2000": 25
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 0,
+     "2000": 15
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "15 à 20 km/h",
+    "direction": "SE"
+   },
+   "iso0": "3300 m (6h) · 3300 m (12h) · 3200 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 1,
+    "texte": "Maintien d'un risque faible avec toujours quelques structures de plaques, en voie de stabilisation."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Temps calme avec un léger redoux",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "SE"
+       ],
+       [
+        20,
+        "SE"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SE"
+       ],
+       [
+        20,
+        "SE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 2,
+      "lib": "nuageux",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "S"
+       ],
+       [
+        15,
+        "S"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : quelques plaques sont en place dans les accumulations de neige transportée par le vent, en contrebas des crêtes et ruptures de pente. Peu épaisses, elles peuvent donner de petites avalanches, rarement une taille moyenne. Elles se stabilisent peu à peu. Les petites chutes de neige de ce Dimanche soir recouvrent parfois ces plaques et les rendent encore plus difficilement détectables. \nAu-dessous de 2300 m, la faiblesse, voire l'absence d'enneigement régulier, limite cette possibilité de déclenchement.\nDéparts spontanés : quelques coulées de neige sont attendues dans les pentes ensoleillées.",
+   "resume": "Départs spontanés : quelques coulées de neige humide dans les pentes ensoleillées\nDéclenchements skieurs : peu de plaques, en voie de stabilisation",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_41.pdf"
+  },
+  {
+   "massif": "thabor",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Rares instabilités en neige ventée - un peu d’activité naturelle au soleil",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Dans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Rares secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "enneigement": "Qualification de l' proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement. Skiable : on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier confortablement en ubacs, et vers 2000/2100 m en adrets. Observé : vers 2500 m, 57 cm de neige totale dans le vallon du Chardonnet, et 39 cm à la Nivôse du Galibier. Limite d'enneigement : 1300 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 15,
+     "2000": 45,
+     "2500": 75
+    },
+    "sud": {
+     "1500": 5,
+     "2000": 20,
+     "2500": 40
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "10 à 25 km/h",
+    "haut": "10 à 40 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3300 m (6h) · 3200 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Ensoleillé et très doux.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "NW"
+       ],
+       [
+        40,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NW"
+       ],
+       [
+        20,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "NW"
+       ],
+       [
+        10,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_13.pdf"
+  },
+  {
+   "massif": "ubaye",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Quelques instabilités résiduelles en altitude - activité naturelle au soleil limitée",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Mardi dès la mi-journée, en pente raide bien ensoleillée, un skieur peut favoriser un petit départ ponctuel en neige humidifiée.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "Par ailleurs, éventuelles avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "le matin neige croûtée sous 2100/2200 m environ en nord, sous 2500/2800 m en ouest et est, et jusqu'aux plus hautes altitudes du massif en sud suffisamment raide. Humidification au soleil en cours de journée, permettant un ski un peu plus agréable. Dans les pentes ombragées d'altitude, le manteau neigeux encore froid a souvent été fortement travaillé par le vent : neige dure/glacée ou cartonnée ; encore un peu de neige légère uniquement dans les quelques combes bien abritées.",
+   "enneigement": "Qualification de l' proche des normales dans les ubacs d'altitude à l'ouest du massif, mais déficitaire dans les adrets et à basse altitude, ainsi que sur les secteurs proches de l'Italie. L'enneigement est très hétérogène suite aux épisodes de vents forts passés. Skiable : on peut encore chausser les skis à partir de 1600/1700 m en ubacs favorables, mais il faut monter au-delà de 2000 m en adrets peu pentus. Les épaisseurs de neige restent modestes sous 2000 m en ubacs et sous 2300/2400 m en adrets. Rochers peu enfouis. Observé : 73 cm à la Nivôse de Restefond à 2550 m, 30 cm au dessus de Larche à 2270 m. Limite d'enneigement : 1500 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 45,
+     "2500": 75
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 15,
+     "2500": 40
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "20 à 25 km/h",
+    "direction": "NW"
+   },
+   "iso0": "3400 m (6h) · 3300 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Maintien d'un risque limité, avec quelques plaques résiduelles en ubacs d'altitude."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Soleil et douceur",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3400,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        25,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3300,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SW"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "S"
+       ],
+       [
+        20,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée. Ces instabilités sont plus ou moins faciles à solliciter. En cas de rupture, avalanches souvent petites, plus rarement moyennes. Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux. Avalanche moyenne dans ce cas.\nMardi dès la mi-journée, en pente raide bien ensoleillée, un skieur peut favoriser un petit départ ponctuel en neige humidifiée.\n\nDéparts spontanés :\nMardi dès la mi-journée, éventuelles avalanches en neige humide selon la course du soleil. Pentes raides, départs ponctuels près des rochers/barres rocheuses. Taille petite, plus rarement moyenne. \nPar ailleurs, éventuelles avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+   "resume": "Départs spontanés : éventuels départs ponctuels en neige humide au soleil + avalanches de glissement.\nDéclenchements skieurs : avalnches de plaque résiduelles + éventuelles départs ponctuels en neige humide au soleil",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_21.pdf"
+  },
+  {
+   "massif": "vanoise",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 16h",
+   "titre": "Manteau plutôt stable, rares plaques en versants restés froids et quelques avalanches de glissement",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige humide",
+     "detail": "rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Glissement",
+     "detail": "quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "moyenne. Neige croutée à toutes altitudes en sud, ramollissant après quelques heures au soleil dans le plus raide. En nord, le manteau neigeux reste bien froid mais il a subi les assauts du vent : neige devenant cartonnée en prenant de l'altitude, avec des sections portantes d'autres non et des croupes/crêtes/cols expo en neige très dure voire complètement pelés. Petit saupoudrage et manteau irrégulier, les combes abritées ou la basse altitude sont plus agréables à skier.",
+   "enneigement": "plutôt bon pour la saison en dehors de la basse altitude qui reste peu enneigée. Skiable : vers 1300/1400 m en nord, plutôt 1500/1600 m en sud. Limite d'enneigement : 1200 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 80,
+     "2500": 120
+    },
+    "sud": {
+     "1500": 15,
+     "2000": 70,
+     "2500": 100
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "5 à 10 km/h",
+    "haut": "20 à 35 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2700 m (6h) · 2900 m (12h) · 2900 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Voilé devenant couvert avec le début des précipitations en fin de soirée. Le risque reste limité."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Très ensoleillé et doux, vent calme à faible secteur nord.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2700,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        10,
+        "N"
+       ],
+       [
+        35,
+        "N"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 2900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "SE"
+       ],
+       [
+        20,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 1,
+      "lib": "peu nuageux",
+      "iso0": 2900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        5,
+        "NW"
+       ],
+       [
+        25,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : rares instabilités en neige ventée, elles subsistent au dessus de la forêt vers 2000 m et en larges versants Ouest/Nord/Est. Anciennes plaques dures près des crêtes, et plaques récentes friables en perte de réactivité mais encore déclenchables par un skieur plutôt en milieu/bas de versant. Les cassures sont modestes, généralement 20-40 cm, parfois plus volumineuses en cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) allant jusqu'à la moyenne avalanche (taille 2) voire une (très) rare grande avalanche à haute altitude (exceptionnellement une taille 3).\n- rares petites coulées humides sous les skis en versant ensoleillés pentus ayant trop pris le soleil, taille 1.\nObservables : neige devenant ferme dans un secteur poudreux, test du bâton pour déceler une couche peu résistante sous la surface.\n\nDéparts spontanés : quelques avalanches de glissement (plaques de fond) possibles en tous versants et à toutes heures sur terrain propice, c'est-à-dire sur pentes herbeuses ou dalles rocheuses. Les départs ont généralement lieu sous 2500 m. Max taille 2.\n- petits départs humides en sud raide, taille 1.",
+   "resume": "Départs spontanés : quelques avalanches de glissement en terrains habituellement propices.\nDéclenchements skieurs : rares plaques ventées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_10.pdf"
+  },
+  {
+   "massif": "vercors",
+   "date": "2026-12-29",
+   "redige": "2026-12-28 15h",
+   "titre": "Manteau souvent stabilisé, tres rare avalanche de glissement",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [],
+   "problemes": [
+    {
+     "type": "Glissement",
+     "detail": "En pentes herbeuses, secteur de reptation rare (petite) avalanche de glissement (possible à toute heure).",
+     "orientations": null
+    },
+    {
+     "type": "Neige humide",
+     "detail": "Si éclaircies l'après-midi, près des rochers, rare coulée humide ponctuelle ? Des surfaces croutées par regel ou localement durcies/glacées près des hautes crêtes.",
+     "orientations": null
+    }
+   ],
+   "qualite": "Neige humide dense, le matin croûtée par regel en altitude. Humidification partielle l'après-midi. En bas du massifs, fonte... En faces d'altitude, restes de congères/neige sculptée par le vent. Vers les crêtes des zones tendues/glacées et quelques corniches...",
+   "enneigement": "Qualification de l' L'enneigement s'est récemment dégradé (en Sud et en bas du massif), mais reste correct en combes d'altitude, sur l'Ouest et le Nord du massif... Skiable : Vers 1100 à 1600m, en prairies. Limite d'enneigement : 1000 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 2,
+     "1500": 40,
+     "2000": 90
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 5,
+     "2000": 50
+    },
+    "approx": false,
+    "date": "2026-12-28"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "15 à 40 km/h",
+    "haut": "15 à 40 km/h",
+    "direction": "NE"
+   },
+   "iso0": "1900 m (6h) · 3200 m (12h) · 3100 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2026-12-30",
+    "risque": 2,
+    "texte": "Mercredi vent de Sud-Ouest doux et plus humide, risque d'avalanche locale en pentes Nord d'altitude, ruptures de petites corniches ?"
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Mer de nuages jusque 2000m environ . Brouillard localement givrant en haut de ces brumes. Puis des chances d'éclaircies mardi après-midi ou soir.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 38,
+      "lib": "brouillard givrant",
+      "iso0": 1900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "N"
+       ],
+       [
+        40,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 4,
+      "lib": "couvert",
+      "iso0": 3200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "N"
+       ],
+       [
+        20,
+        "NE"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 3,
+      "lib": "très nuageux",
+      "iso0": 3100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "N"
+       ],
+       [
+        15,
+        "NE"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Neige dense, parfois durcie/croutée par regel (le matin notamment). Ski localement délicat, risque de glissade.\nDéparts spontanés : Peu probables. \nEn pentes herbeuses, secteur de reptation rare (petite) avalanche de glissement (possible à toute heure). \nSi éclaircies l'après-midi, près des rochers, rare coulée humide ponctuelle ?\nDéclenchements provoqués : Peu probables.\n\nAutres : Des surfaces croutées par regel ou localement durcies/glacées près des hautes crêtes.",
+   "resume": "Départs spontanés : Peu probables. L'après-midi si éclaircies rare coulée humide. En pentes herbeuses/secteur de reptation, rare avalanche de glissement ? .\nDéclenchements skieurs : Peu probables...",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_14.pdf"
   }
  ],
  "vent": {
@@ -58476,12 +62984,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     5,
-     15,
-     "S"
-    ],
     [
      "2026-12-16",
      10,
@@ -58559,6 +63061,12 @@
      20,
      40,
      "NW"
+    ],
+    [
+     "2026-12-29",
+     10,
+     40,
+     "NW"
     ]
    ]
   },
@@ -58568,12 +63076,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     15,
-     40,
-     "NW"
-    ],
     [
      "2026-12-16",
      10,
@@ -58651,6 +63153,12 @@
      50,
      70,
      "N"
+    ],
+    [
+     "2026-12-29",
+     25,
+     40,
+     "NW"
     ]
    ]
   },
@@ -58660,12 +63168,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     15,
-     20,
-     "NE"
-    ],
     [
      "2026-12-16",
      25,
@@ -58740,8 +63242,14 @@
     ],
     [
      "2026-12-28",
-     50,
-     65,
+     60,
+     75,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     30,
      "N"
     ]
    ]
@@ -58752,12 +63260,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     20,
-     "S"
-    ],
     [
      "2026-12-16",
      10,
@@ -58797,8 +63299,8 @@
     [
      "2026-12-22",
      10,
-     25,
-     "W"
+     20,
+     "SW"
     ],
     [
      "2026-12-23",
@@ -58835,6 +63337,12 @@
      30,
      50,
      "N"
+    ],
+    [
+     "2026-12-29",
+     10,
+     25,
+     "W"
     ]
    ]
   },
@@ -58844,12 +63352,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     20,
-     "S"
-    ],
     [
      "2026-12-16",
      10,
@@ -58927,6 +63429,12 @@
      30,
      60,
      "N"
+    ],
+    [
+     "2026-12-29",
+     15,
+     40,
+     "N"
     ]
    ]
   },
@@ -58936,12 +63444,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     20,
-     "S"
-    ],
     [
      "2026-12-16",
      15,
@@ -59019,6 +63521,12 @@
      40,
      60,
      "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     40,
+     "N"
     ]
    ]
   },
@@ -59028,12 +63536,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     15,
-     30,
-     "S"
-    ],
     [
      "2026-12-16",
      50,
@@ -59072,9 +63574,9 @@
     ],
     [
      "2026-12-22",
-     40,
-     90,
-     "SW"
+     35,
+     75,
+     "N"
     ],
     [
      "2026-12-23",
@@ -59111,6 +63613,12 @@
      30,
      70,
      "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     35,
+     "NE"
     ]
    ]
   },
@@ -59120,12 +63628,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     5,
-     30,
-     "S"
-    ],
     [
      "2026-12-16",
      50,
@@ -59165,8 +63667,8 @@
     [
      "2026-12-22",
      45,
-     90,
-     "NW"
+     75,
+     "N"
     ],
     [
      "2026-12-23",
@@ -59202,6 +63704,12 @@
      "2026-12-28",
      25,
      70,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     10,
+     20,
      "N"
     ]
    ]
@@ -59213,12 +63721,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     10,
-     30,
-     "S"
-    ],
-    [
      "2026-12-16",
      60,
      100,
@@ -59256,9 +63758,9 @@
     ],
     [
      "2026-12-22",
-     45,
-     90,
-     "NW"
+     40,
+     75,
+     "N"
     ],
     [
      "2026-12-23",
@@ -59294,6 +63796,12 @@
      "2026-12-28",
      25,
      70,
+     "NE"
+    ],
+    [
+     "2026-12-29",
+     10,
+     35,
      "NE"
     ]
    ]
@@ -59305,12 +63813,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     5,
-     30,
-     "S"
-    ],
-    [
      "2026-12-16",
      50,
      100,
@@ -59349,8 +63851,8 @@
     [
      "2026-12-22",
      45,
-     90,
-     "NW"
+     75,
+     "N"
     ],
     [
      "2026-12-23",
@@ -59387,6 +63889,12 @@
      25,
      75,
      null
+    ],
+    [
+     "2026-12-29",
+     5,
+     45,
+     "N"
     ]
    ]
   },
@@ -59396,12 +63904,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     30,
-     "S"
-    ],
     [
      "2026-12-16",
      60,
@@ -59440,9 +63942,9 @@
     ],
     [
      "2026-12-22",
-     45,
-     90,
-     "NW"
+     40,
+     75,
+     "N"
     ],
     [
      "2026-12-23",
@@ -59478,6 +63980,12 @@
      "2026-12-28",
      25,
      70,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     5,
+     45,
      "N"
     ]
    ]
@@ -59949,12 +64457,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     20,
-     25,
-     "NE"
-    ],
-    [
      "2026-12-16",
      30,
      55,
@@ -60028,9 +64530,15 @@
     ],
     [
      "2026-12-28",
-     15,
+     20,
+     40,
+     "NW"
+    ],
+    [
+     "2026-12-29",
      25,
-     "N"
+     30,
+     "W"
     ]
    ]
   },
@@ -60040,12 +64548,6 @@
     "2500 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     20,
-     30,
-     "NE"
-    ],
     [
      "2026-12-16",
      30,
@@ -60122,6 +64624,12 @@
      "2026-12-28",
      20,
      40,
+     "NW"
+    ],
+    [
+     "2026-12-29",
+     20,
+     20,
      "N"
     ]
    ]
@@ -60132,12 +64640,6 @@
     "4000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     15,
-     40,
-     "NE"
-    ],
     [
      "2026-12-16",
      35,
@@ -60215,6 +64717,12 @@
      20,
      100,
      "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     60,
+     "N"
     ]
    ]
   },
@@ -60224,12 +64732,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     15,
-     20,
-     "NE"
-    ],
     [
      "2026-12-16",
      20,
@@ -60298,14 +64800,20 @@
     ],
     [
      "2026-12-27",
-     25,
      30,
+     35,
      "N"
     ],
     [
      "2026-12-28",
      25,
      35,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     35,
+     25,
      "N"
     ]
    ]
@@ -60317,12 +64825,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     5,
-     15,
-     "S"
-    ],
-    [
      "2026-12-16",
      10,
      35,
@@ -60398,6 +64900,12 @@
      "2026-12-28",
      20,
      30,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     10,
+     25,
      "N"
     ]
    ]
@@ -60409,12 +64917,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     15,
-     35,
-     "NE"
-    ],
-    [
      "2026-12-16",
      45,
      60,
@@ -60489,7 +64991,13 @@
     [
      "2026-12-28",
      40,
-     50,
+     55,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     25,
      "N"
     ]
    ]
@@ -60501,12 +65009,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     20,
-     50,
-     "NE"
-    ],
-    [
      "2026-12-16",
      40,
      60,
@@ -60580,8 +65082,14 @@
     ],
     [
      "2026-12-28",
-     45,
-     65,
+     55,
+     70,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     35,
      "N"
     ]
    ]
@@ -60593,12 +65101,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     15,
-     40,
-     "NE"
-    ],
-    [
      "2026-12-16",
      25,
      45,
@@ -60672,8 +65174,14 @@
     ],
     [
      "2026-12-28",
-     40,
-     55,
+     45,
+     60,
+     "NE"
+    ],
+    [
+     "2026-12-29",
+     15,
+     35,
      "NE"
     ]
    ]
@@ -60684,12 +65192,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     30,
-     40,
-     "NE"
-    ],
     [
      "2026-12-16",
      45,
@@ -60767,6 +65269,12 @@
      65,
      80,
      "N"
+    ],
+    [
+     "2026-12-29",
+     55,
+     65,
+     "NE"
     ]
    ]
   },
@@ -60776,12 +65284,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     30,
-     "NW"
-    ],
     [
      "2026-12-16",
      5,
@@ -60859,6 +65361,12 @@
      50,
      80,
      "N"
+    ],
+    [
+     "2026-12-29",
+     20,
+     30,
+     "NW"
     ]
    ]
   },
@@ -60868,12 +65376,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     5,
-     15,
-     "NW"
-    ],
     [
      "2026-12-16",
      5,
@@ -60951,6 +65453,12 @@
      45,
      60,
      "N"
+    ],
+    [
+     "2026-12-29",
+     15,
+     25,
+     "NW"
     ]
    ]
   },
@@ -60960,12 +65468,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     15,
-     15,
-     "N"
-    ],
     [
      "2026-12-16",
      20,
@@ -61005,8 +65507,8 @@
     [
      "2026-12-22",
      20,
-     30,
-     "NW"
+     25,
+     "N"
     ],
     [
      "2026-12-23",
@@ -61043,6 +65545,12 @@
      50,
      80,
      "N"
+    ],
+    [
+     "2026-12-29",
+     30,
+     30,
+     "NE"
     ]
    ],
    "note": "Tableau du bulletin illisible ce jour"
@@ -61054,12 +65562,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     5,
-     25,
-     "N"
-    ],
-    [
      "2026-12-16",
      5,
      30,
@@ -61135,6 +65637,12 @@
      "2026-12-28",
      50,
      80,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     10,
+     30,
      "N"
     ]
    ]
@@ -61146,12 +65654,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     5,
-     30,
-     "NE"
-    ],
-    [
      "2026-12-16",
      15,
      40,
@@ -61227,6 +65729,12 @@
      "2026-12-28",
      45,
      60,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     15,
+     25,
      "N"
     ]
    ]
@@ -61238,12 +65746,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     5,
-     25,
-     "N"
-    ],
-    [
      "2026-12-16",
      15,
      30,
@@ -61282,8 +65784,8 @@
     [
      "2026-12-22",
      20,
-     25,
-     "NW"
+     20,
+     "SW"
     ],
     [
      "2026-12-23",
@@ -61320,6 +65822,12 @@
      45,
      70,
      "N"
+    ],
+    [
+     "2026-12-29",
+     10,
+     45,
+     "N"
     ]
    ]
   },
@@ -61329,12 +65837,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     5,
-     20,
-     "NE"
-    ],
     [
      "2026-12-16",
      15,
@@ -61410,6 +65912,12 @@
     [
      "2026-12-28",
      30,
+     50,
+     "N"
+    ],
+    [
+     "2026-12-29",
+     10,
      50,
      "N"
     ]
@@ -61422,12 +65930,6 @@
    ],
    "jours": [
     [
-     "2026-12-15",
-     10,
-     20,
-     "W"
-    ],
-    [
      "2026-12-16",
      20,
      40,
@@ -61504,6 +66006,12 @@
      55,
      70,
      "N"
+    ],
+    [
+     "2026-12-29",
+     10,
+     40,
+     "N"
     ]
    ]
   },
@@ -61513,12 +66021,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     30,
-     "N"
-    ],
     [
      "2026-12-16",
      15,
@@ -61594,8 +66096,14 @@
     [
      "2026-12-28",
      30,
-     40,
-     "N"
+     50,
+     "NE"
+    ],
+    [
+     "2026-12-29",
+     20,
+     15,
+     "S"
     ]
    ]
   },
@@ -61605,12 +66113,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-15",
-     10,
-     30,
-     "N"
-    ],
     [
      "2026-12-16",
      20,
@@ -61688,13 +66190,19 @@
      30,
      40,
      "NE"
+    ],
+    [
+     "2026-12-29",
+     10,
+     20,
+     "SE"
     ]
    ]
   }
  },
  "neige7j": {
   "maurienne": {
-   "cumul": 7,
+   "cumul": 4,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "thabor": {
@@ -61702,39 +66210,39 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "oisans": {
-   "cumul": 8,
+   "cumul": 5,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haute-tarentaise": {
-   "cumul": 4,
-   "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
-  },
-  "vanoise": {
-   "cumul": 25,
-   "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
-  },
-  "haute-maurienne": {
    "cumul": 3,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
+  "vanoise": {
+   "cumul": 7,
+   "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
+  },
+  "haute-maurienne": {
+   "cumul": 2,
+   "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
+  },
   "pays-basque": {
-   "cumul": 50,
+   "cumul": 25,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "aspe-ossau": {
-   "cumul": 40,
+   "cumul": 15,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haute-bigorre": {
-   "cumul": 45,
+   "cumul": 30,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "aure-louron": {
-   "cumul": 40,
+   "cumul": 25,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "luchonnais": {
-   "cumul": 40,
+   "cumul": 21,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "couserans": {
@@ -61758,11 +66266,11 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "chablais": {
-   "cumul": 9,
+   "cumul": 8,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "aravis": {
-   "cumul": 13,
+   "cumul": 8,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "mont-blanc": {
@@ -61770,7 +66278,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "bauges": {
-   "cumul": 40,
+   "cumul": 9,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "beaufortain": {
@@ -61778,23 +66286,23 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "chartreuse": {
-   "cumul": 43,
+   "cumul": 28,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "belledonne": {
-   "cumul": 30,
+   "cumul": 20,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "grandes-rousses": {
-   "cumul": 34,
+   "cumul": 11,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "vercors": {
-   "cumul": 55,
+   "cumul": 35,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "pelvoux": {
-   "cumul": 2,
+   "cumul": 1,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "queyras": {
@@ -61802,11 +66310,11 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "devoluy": {
-   "cumul": 15,
+   "cumul": 10,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "champsaur": {
-   "cumul": 7,
+   "cumul": 5,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "embrunais-parpaillon": {
@@ -61814,11 +66322,11 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "ubaye": {
-   "cumul": 3,
+   "cumul": 1,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haut-var-haut-verdon": {
-   "cumul": 4,
+   "cumul": 1,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "mercantour": {
@@ -61826,11 +66334,11 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "cinto-rotondo": {
-   "cumul": 5,
+   "cumul": 3,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "renoso-incudine": {
-   "cumul": 5,
+   "cumul": 3,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   }
  },
