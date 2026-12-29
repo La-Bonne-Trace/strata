@@ -1,8 +1,8 @@
 {
- "passage": "2026-12-29T18:57",
+ "passage": "2026-12-29T21:50",
  "source": "archive data.gouv.fr + API Météo-France",
  "bulletins_lus": 70,
- "mis_a_jour": 23,
+ "mis_a_jour": 2,
  "dates": [
   "2026-12-29",
   "2026-12-30"
@@ -14,7 +14,7 @@
   "api: 35 bulletins"
  ],
  "europe": {
-  "passage": "2026-12-29T18:58",
+  "passage": "2026-12-29T21:51",
   "lus": {
    "CH": [
     "12-29:slf+de",
@@ -128,8 +128,7 @@
     "12-29:eaws"
    ],
    "UA": [
-    "12-29:eaws",
-    "12-30:eaws"
+    "12-29:eaws"
    ]
   },
   "regions": 1470,
@@ -146,11 +145,12 @@
    "  static.avalanche.report/eaws_bulletins/2026-12-29/2026-12-29-IS.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-IS.json : HTTPError HTTP Error 404: Not Found",
    "IS : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-CZ.json : HTTPError HTTP Error 404: Not Found",
-   "traduction : 27 textes, 441428 caractères ce mois",
+   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-CZ.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-UA.json : URLError <urlopen error timed out>",
+   "traduction : 6 textes, 441610 caractères ce mois",
    "stations SLF : 268",
    "stations avalanche.report : 146",
-   "vent SLF : 66 stations, 129 régions"
+   "vent SLF : 65 stations, 129 régions"
   ]
  }
 }
