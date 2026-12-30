@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T21:50",
+ "maj": "2026-12-30T17:18",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -68655,6 +68655,4688 @@
    "stabilite": "Possible humidification en cours d'après-midi, déstabilisation locale des faces Nord... Le matin attention aux surfaces croutées ou durcies par regel.\n\nDéparts spontanés : Peu probables le matin (manteau crouté par regel nocturne). \nPuis l'après-midi l'atmosphère s'adoucit sous le vent de Sud-Ouest, sous un ciel nuageux. L'humidification peut gagner les faces Nord jusque 1800m et favoriser quelques coulées humides ponctuelles.\nEn pentes herbeuses, secteur de reptation, rares avalanches de glissement (plus probables en fin de journée ou nuit suivante).\nDéclenchements provoqués : Peu de risque de plaque a priori, puis de mini plaques ponctuelles sous le vent de Sud, au dessus de 2000m environ ? \nPlus bas en pentes Nord humidifiées, la neige humide peut partir en coulée ponctuelle sous les skis (en pentes raides)... \n\nAutres : Surfaces croutées par regel le matin, ou localement glacées près des hautes crêtes.",
    "resume": "Départs spontanés : Peu probables le matin (neige durcie par regel). L'après-midi et le soir possibles coulées humides ponctuelles en faces Nord, sous 1800m ? En pentes herbeuses, rares avalanches de glissement\nDéclenchements skieurs : Peu probables, puis l'après-midi quelques minces plaques sommitales sous le vent de Sud. Sous 1800/2000m, possible coulée humide sous les skis, en pentes Nord.",
    "source": "https://skitour.fr/neige/bulletin_avalanche_14.pdf"
+  },
+  {
+   "massif": "aravis",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Instabilités de plus en plus nombreuses dans la neige fraiche",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Au-dessus de 2500 m en versant nord, une vielle couche fragile est enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    }
+   ],
+   "qualite": "* Vers 1300/1800 m, 3/10 cm de neige fraiche humide. * Au-dessus de 1800 m, 15/20 cm de neige fraiche, de plus en plus ventée en se rapprochant des crêtes. Au cours de la journée, il tombe 10/15 cm de neige supplémentaires au-dessus de 1400 m.",
+   "enneigement": "Pour la saison, l’enneigement est conforme à la moyenne à toutes altitudes. On peut chausser les skis au-dessus de 1300/1400 m. Vers 1100/1300 m, il y a de la neige, mais pas encore de sous-couche. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 70,
+     "2000": 110
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 50,
+     "2000": 90
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "2500 m"
+    ],
+    "bas": "30 à 75 km/h",
+    "haut": "40 à 80 km/h",
+    "direction": "SW"
+   },
+   "iso0": "1700 m (6h) · 1400 m (12h) · 1400 m (18h)",
+   "neige_prevue": "15 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi : reprise des chutes de neige en milieu/fin de matinée avec un vent très fort.\n⇒ augmentation du nombre et de la taille des plaques à vent dans la neige fraiche donc risque en augmentation."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     2500
+    ],
+    "commentaire": "Chutes de neige en matinée. Fort coup de vent en deuxième partie de matinée. Les chutes de neige reprennent en fin d'après-midi.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1700,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        60,
+        "SW"
+       ],
+       [
+        80,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        75,
+        "SW"
+       ],
+       [
+        80,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1400,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "SW"
+       ],
+       [
+        40,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). Elles sont en cours de formation par le fort vent de sud-ouest.\nEn dessous de 1800 m, ces plaques sont plus rares et plus petites.\nObservables : fissures sous les skis, transport de neige par le vent, zones accumulations, vaguelettes en surface du manteau neigeux. \n* Au-dessus de 2500 m en versant nord, une vielle couche fragile est enfouie dans le manteau neigeux. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (Taille 3). \n\nDéparts spontanés : \n* quelques départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir. Taille 1 à 2 (petite à moyenne).",
+   "resume": "Départs spontanés : quelques avalanches de neige fraiche pendant les chutes de neige\nDéclenchements skieurs : plaques de plus en plus nombreuses dans la neige fraiche",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_2.pdf"
+  },
+  {
+   "massif": "aspe-ossau",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Plaques a vent sur couches fragiles persistantes",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE",
+    "E"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Au-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "Les départs ponctuels en neige fraîche sont peu nombreux au vu des faibles quantités de neige attendu.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    }
+   ],
+   "qualite": "De la neige fraîche repose sur un manteau neigeux stable et ferme sous 2200 m. Les crêtes et les sommets face au vent de nord-ouest sont généralement pelés, et la neige présente est dure.",
+   "enneigement": "Enneigement correct et devenant plus homogène au fil des chutes de neige de ce jeudi. Skiable : Premières traces de neige vers 900/1000 m jeudi. On peut chausser skis et raquettes dès 1200 m en nord et 1400 m en sud. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 40,
+     "2000": 75,
+     "2500": 90
+    },
+    "sud": {
+     "1500": 35,
+     "2000": 65,
+     "2500": 70
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "3000 m"
+    ],
+    "bas": "70 à 80 km/h",
+    "haut": "90 à 100 km/h",
+    "direction": "NW"
+   },
+   "iso0": "1600 m (6h) · 1400 m (12h) · 1300 m (18h)",
+   "neige_prevue": "2 à 6 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Au-dessus de 2200 m le risque devient marqué, 30 à 40 cm de plus sont attendues vendredi, avec du vent de nord-ouest."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     3000
+    ],
+    "commentaire": "Les premières neige arrivent en début de nuit de mercredi à jeudi. LPN d'abord à 1800 m, puis, 1000 m en journée de jeudi. 15-25 cm sur la période.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "W"
+       ],
+       [
+        90,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        75,
+        "NW"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        80,
+        "NW"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes). Le déclenchement assez facile d'une plaque, peut faire partir une partie du manteau neigeux jusqu'à la couche fragile, engendrant ainsi des avalanches de tailles 2. \nEn-dessous de 2200 m, les plaques reposent sur un manteau neigeux stable. Leur déclenchement est plus difficile, mais reste possible, surtout l'après-midi et n'engendre que de petites avalanches pouvant déstabiliser un randonneur. \n\nObservables : Travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...), bruit d'effondrement d'une couche de neige (woumf)\n\nDéparts spontanés : \n Les départs ponctuels en neige fraîche sont peu nombreux au vu des faibles quantités de neige attendu. Un départ est plus probable sous le vent (dans les pentes nord-est, est et sud), dans l'après-midi (lorsque la majeure partie des cumuls seront tombés), et engendre une petite coulée pouvant déstabiliser un skieur. Les déclenchements ont souvent lieu au niveau des pentes raides et les ruptures de pentes.",
+   "resume": "Départs spontanés : Départs ponctuels en neige fraîche\nDéclenchements skieurs : Plaques à vent sur grains anguleux, en nord et nord-est d'altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_65.pdf"
+  },
+  {
+   "massif": "aure-louron",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Plaques a vent sur couches fragiles persistantes",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE",
+    "E"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques fines plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Au-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques fines plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "Les départs ponctuels en neige fraîche sont difficiles au vu des faibles quantités de neige attendu.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    }
+   ],
+   "qualite": "Une fine couche de neige fraîche repose sur un manteau neigeux stable et ferme sous 2200 m. Les crêtes et les sommets face au vent de nord-ouest sont généralement pelés, et la neige présente est dure.",
+   "enneigement": "Enneigement devenant plus homogène au fil des chutes de neige de ce jeudi. Skiable : Premières traces de neige vers 900/1000 m jeudi. On peut chausser skis et raquettes dès 1200 m en nord et 1400 m en sud. Limite d'enneigement : 1200 m au nord, 1400 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 80,
+     "2500": 90
+    },
+    "sud": {
+     "1500": 20,
+     "2000": 65,
+     "2500": 75
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "3000 m"
+    ],
+    "bas": "70 à 80 km/h",
+    "haut": "90 à 100 km/h",
+    "direction": "NW"
+   },
+   "iso0": "1600 m (6h) · 1400 m (12h) · 1300 m (18h)",
+   "neige_prevue": "1 à 3 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 2,
+    "texte": "Pas d'évolution du risque, les quantités de neige attendu sont modestes, 10/20 cm au-dessus de 2200 m."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     3000
+    ],
+    "commentaire": "Les premières neige arrivent en début de nuit de mercredi à jeudi. LPN d'abord à 1800 m, puis, 1000 m en journée de jeudi. 5 à 10 cm sur la période.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "W"
+       ],
+       [
+        90,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        75,
+        "NW"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        80,
+        "NW"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques fines plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes). Le déclenchement d'une plaque peut faire partir une partie du manteau neigeux jusqu'à la couche fragile, engendrant parfois une avalanche de tailles 2. \nEn-dessous de 2200 m, les plaques reposent sur un manteau neigeux stable et sont souvent trop fines pour créer une avalanche. \n\nObservables : Travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...), bruit d'effondrement d'une couche de neige (woumf)\n\nDéparts spontanés : \n Les départs ponctuels en neige fraîche sont difficiles au vu des faibles quantités de neige attendu. Un départ est plus probable sous le vent (dans les pentes nord-est, est et sud), dans l'après-midi (lorsque la majeure partie des cumuls seront tombés), et engendre une petite coulée pouvant déstabiliser un skieur. Les déclenchements ont souvent lieu au niveau des pentes raides et les ruptures de pentes.",
+   "resume": "Départs spontanés : Rares départs ponctuels en neige fraîche\nDéclenchements skieurs : Plaques à vent sur grains anguleux, en nord et nord-est d'altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_67.pdf"
+  },
+  {
+   "massif": "bauges",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Instabilités de plus en plus nombreuses dans la neige fraiche",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    }
+   ],
+   "qualite": "* Vers 1300/1800 m, 3/10 cm de neige fraiche humide. * Au-dessus de 1800 m, 10/20 cm de neige fraiche, de plus en plus ventée en se rapprochant des crêtes. Au cours de la journée, il tombe 3/10 cm de neige supplémentaires au-dessus de 1400 m.",
+   "enneigement": "Pour la saison, l’enneigement est conforme à la moyenne au-dessus de 1800 m et faible en dessous. On peut chausser les skis au-dessus de 1600 m. Vers 1100/1500 m, il y a de la neige, mais pas encore de sous-couche. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 55,
+     "2000": 100
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 45,
+     "2000": 80
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "25 à 60 km/h",
+    "haut": "35 à 70 km/h",
+    "direction": "SW"
+   },
+   "iso0": "1700 m (6h) · 1400 m (12h) · 1300 m (18h)",
+   "neige_prevue": "10 à 15 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi : reprise des chutes de neige en milieu/fin de matinée avec un vent très fort.\n⇒ augmentation du nombre et de la taille des plaques à vent dans la neige fraiche donc risque en augmentation."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Chutes de neige en matinée. Fort coup de vent en deuxième partie de matinée. Les chutes de neige reprennent en fin d'après-midi.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1700,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        60,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1400,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        60,
+        "SW"
+       ],
+       [
+        70,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1300,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "SW"
+       ],
+       [
+        35,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). Elles sont en cours de formation par le fort vent de sud-ouest.\nEn dessous de 1800 m, ces plaques sont plus rares et plus petites.\nObservables : fissures sous les skis, transport de neige par le vent, zones accumulations, vaguelettes en surface du manteau neigeux. \n\nDéparts spontanés : \n* quelques départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir. Taille 1 à 2 (petite à moyenne).",
+   "resume": "Départs spontanés : quelques avalanches de neige fraiche pendant les chutes de neige\nDéclenchements skieurs : plaques de plus en plus nombreuses dans la neige fraiche",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_4.pdf"
+  },
+  {
+   "massif": "beaufortain",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques",
+   "risque": 3,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(30/40 cm attendu à 2000m d'ici jeudi minuit) Les versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Ce jeudi matin on trouvera une saupoudrage de fraiche dès 1300m, 10 cm à 1500m et 20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30/35 cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent où elle reposera sur de la vielle poudre (couche fragile)",
+   "enneigement": "Bon pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes. Skiable : en nord dès 1300/1400 m voire 1200 m en cœur de massif. En sud, plutôt 1500/1600 m. Limite d'enneigement : 1200 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 65,
+     "2000": 140,
+     "2500": 170
+    },
+    "sud": {
+     "1500": 20,
+     "2000": 100,
+     "2500": 140
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "35 à 50 km/h",
+    "haut": "60 à 65 km/h",
+    "direction": "SW"
+   },
+   "iso0": "2000 m (6h) · 1600 m (12h) · 1200 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chute de neige dans la nuit, puis jeudi en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 2000,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        65,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        50,
+        "W"
+       ],
+       [
+        65,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1200,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "W"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(30/40 cm attendu à 2000m d'ici jeudi minuit) Les versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en tous versants en cours de journée et surtout soirée avec l'intensification des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+   "resume": "Départs spontanés : Rares départs en cours/fin de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_5.pdf"
+  },
+  {
+   "massif": "belledonne",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Neige fraiche ventee en altitude, formation de plaques en cours",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1900,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Neige soufflée vers les crêtes/coupes et sommets. Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire quelques avalanches en couloirs chargés par le vent.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1900
+    }
+   ],
+   "qualite": "Au dessus des forêts, neige poudreuse assez ventée (neige roulée en surface). Vers les croupes/crêtes des congères/plaques en formation. Plus bas que 1600m environ, neige légèrement humidifiée lors d'éclaircies, fraîche parfois collante...",
+   "enneigement": "Qualification de l' L'enneigement va s'améliorer en moyenne montagne, mais restera faible plus bas que 1500/1800m (rochers affleurants ou juste recouverts). Haute montagne peu garnie pour la saison. Skiable : Vers 1300/1700m, hors sapins. Limite d'enneigement : 1200 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 110,
+     "2500": 180
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 45,
+     "2500": 115
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "40 à 55 km/h",
+    "haut": "45 à 60 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
+   "neige_prevue": "15 à 25 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi risque d'avalanche bien marqué en Belledonne, avec 10/15 cm supplémentaires puis une tempête de SSO l'après-midi. Risque de plaques loin des crêtes, et des sommets pelés.\n\nNOTA : dans la nuit de vendredi à samedi 40/50 cm attendus en altitude ; risque d'avalanche devenant fort/généralisé."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Front neigeux durant la nuit de mer/jeudi (20/25 cm ventés). Jeudi plus frais, nuageux, des giboulées (5/10 cm locaux), vent d'Ouest-Nord-Ouest",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        55,
+        "SW"
+       ],
+       [
+        60,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "W"
+       ],
+       [
+        45,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Jeudi, 20 puis 30 cm de fraîche attendus en haut de Belledonne (voire 40 cm vers l'Eau d'Olle). Neige soufflée vers les crêtes/coupes et sommets.\n\nDéclenchements provoqués : Risque accidentel a priori marqué en altitude, notamment à proximité des crêtes, en pentes chargées par le vent de Sud-Ouest puis Ouest à Nord-Ouest. \nCes plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent... Structures temporairement réactives, instables au passage d'un seul skieur.\nIndices observables : Chasse neige en cours, fissures sous les skis, proximités de secteurs dégarnis...\nPlus bas que 1900m environ, moins de vent et meilleure accroche attendue avec la sous-couche.\n\nDéparts spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire quelques avalanches en couloirs chargés par le vent.\nJeudi plutôt de fines coulées froides en altitude, vers les falaises, en pentes très raides...\n\nAutres : vers 2000/2400m ressortent parfois des surfaces durcies/glacées.",
+   "resume": "Départs spontanés : Durant les chutes de neige (nuit de mercredi à jeudi surtout), des coulées de fraîche/poudreuse, voire quelques avalanches en pentes/couloirs chargés par le vent\nDéclenchements skieurs : Dès le matin, petites plaques réactives à l'abord des crêtes et sommets, devenant plus conséquentes au fil des giboulées (vent de Sud-Ouest puis Ouest-Nord-Ouest)",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_8.pdf"
+  },
+  {
+   "massif": "capcir-puymorens",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 17h",
+   "titre": "Formation de nouvelles petites plaques",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2300,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "En effet, les chutes de neige ventées de ce jeudi sont favorables à la formation de plaques dans les pentes et contre-pentes à l'abri du vent d'ouest à nord-ouest.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 2300
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Ces plaques reposent par endroit sur un manteau instable contenant d'anciennes couches fragiles formées en début de saison à la base du manteau neigeux, voire directement sur une couche de grains anguleux qui se sont formés en surface ces derniers jours.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 2300
+    }
+   ],
+   "qualite": "La couche de neige fraîche qui s'épaissit au fil des heures repose sur un manteau généralement très dur dans les versants ombragés jusque vers 2200/2400m. Plus haut dans un large secteur nord, le manteau est resté poudreux, plus ou moins léger. Dans les versants qui voient le soleil rasant de décembre, le manteau pré-existant a subi plusieurs cycles de gel/dégel.",
+   "enneigement": "Enneigement déficitaire en haute-montagne L'enneigement est faible pour une fin décembre, notamment à haute altitude et de plus en plus en s'éloignant de l'Ariège. Les petites chutes de neige de ce jeudi viennent redonner un peu plus de blanc dans les secteurs proches de l'Ariège et de l'Aude. En s'approchant des crêtes et sommets, l'enneigement reste très hétérogène du fait du vent soutenu qui a favorisé les zones d'accumulation avec de cumuls supérieurs à 50 cm en versants nord, au détriment des zones d'érosion. Des congères approchent le mètre d'épaisseur au-delà de 2000 m d'altitude en versants est, par exemple dans le secteur du Galbe. Limite d'enneigement : 1400 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 60,
+     "2500": 65
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 25,
+     "2500": 38
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "15 à 30 km/h",
+    "haut": "40 à 65 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2100 m (6h) · 1700 m (12h) · 1600 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 2,
+    "texte": "Poursuite du temps perturbé, avec de nouvelles précipitations attendues avec une limite pluie-neige en hausse. À ce stade, les quantités attendues laissent penser à un maintien à un indice de risque limité pour vendredi, mais cela sera ré-évalué bien entendu jeudi."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chutes de neige ce jeudi dans une ambiance fraîche et ventée",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2100,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NW"
+       ],
+       [
+        40,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1700,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "NW"
+       ],
+       [
+        60,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "NW"
+       ],
+       [
+        65,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués :\nÀ partir de 2300m, dans les versants ombragés, des déclenchements de plaques sont possibles. En effet, les chutes de neige ventées de ce jeudi sont favorables à la formation de plaques dans les pentes et contre-pentes à l'abri du vent d'ouest à nord-ouest. Ces plaques reposent par endroit sur un manteau instable contenant d'anciennes couches fragiles formées en début de saison à la base du manteau neigeux, voire directement sur une couche de grains anguleux qui se sont formés en surface ces derniers jours. Des avalanches de taille moyenne sont ainsi possibles.\n\nEn dessous de 2200 m, voire plus haut, le manteau neigeux s'est le plus souvent humidifié en surface, soit au soleil, soit par les pluies survenues dimanche dernier. La couche de neige récente repose donc sur un manteau généralement stabilisé. Un déclenchement ne mobiliserait que la neige fraîche, a priori de faible épaisseur, et n'est ainsi susceptible que de déstabiliser un pratiquant.\n\nObservables : Wwoumfs, fissures se propageant devant les skis, pentes ne voyant manifestement pas le soleil de la journée, neige travaillée par le vent en surface. La présence d'une croûte de regel, voire de glace proche de la surface du manteau neigeux réduit très fortement le risque de déclenchement. \n\nDéparts spontanés :\nAu fil des chutes de neige, de petites coulées sont possibles dans les pentes très raides. Un départ linéaire mobilisant une couche fragile, et donc des volumes de neige plus conséquents, est une rare éventualité.",
+   "resume": "Départs spontanés : Coulées possibles au fil des chutes de neige\nDéclenchements skieurs : Formation de nouvelles petites plaques, reposant sur un manteau instable dans les versants ombragés d'altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_73.pdf"
+  },
+  {
+   "massif": "cerdagne-canigou",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 17h",
+   "titre": "Maigre enneigement",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [],
+   "problemes": [
+    {
+     "type": "Plaques",
+     "detail": "Les quelques chutes de neige récentes ont pu former des structures de plaques peu épaisses par endroits sous l'action du vent.",
+     "orientations": null
+    }
+   ],
+   "qualite": "La neige est souvent dure, seules les combes d'altitude abritées conservent un peu de neige souvent tassée. Humidification quasi généralisée en journée au soleil aux endroits où il reste de la neige. Attention à la présence de glace par regel sur les sentiers même à assez basse altitude.",
+   "enneigement": "L'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison. La plupart des sommets sont dépourvus de neige dans les pentes ensoleillées. Les très modestes chutes de neige de ce jeudi n'y changent pas grand-chose pour le moment. Limite d'enneigement : 1700 m au nord, 2500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 0,
+     "2000": 10,
+     "2500": 20
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 0,
+     "2500": 5
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "15 à 25 km/h",
+    "haut": "40 à 45 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2200 m (6h) · 1800 m (12h) · 1800 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 1,
+    "texte": "Sans grande évolution"
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Faibles chutes de neige attendues ce jeudi",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2200,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        15,
+        "NW"
+       ],
+       [
+        40,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1800,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "NW"
+       ],
+       [
+        40,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1800,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "NW"
+       ],
+       [
+        45,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Le manteau neigeux est encore très peu épais que ce soit du côté du Canigou ou dans le secteur du Puigmal, en général insuffisamment épais pour provoquer une avalanche significative.\n\nDéclenchements provoqués :\nLes quelques chutes de neige récentes ont pu former des structures de plaques peu épaisses par endroits sous l'action du vent. Hormis quelques configurations particulières et très localisées (goulets, verrous, hauts de couloirs), les conditions d'un déclenchement demeurent rares, avec peu de neige mobilisable.\nSinon, les aspérités du terrain sont encore visibles, et sont autant de points d'ancrage qui défavorisent les déclenchements d'avalanches.\n\nDéparts spontanés :\nPeu probables.",
+   "resume": "Départs spontanés : Très peu probables\nDéclenchements skieurs : Peu de neige",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_74.pdf"
+  },
+  {
+   "massif": "chablais",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Instabilités de plus en plus nombreuses dans la neige fraiche",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Au-dessus de 2500 m en versant nord et 2800 m en versant sud, une vielle couche fragile est enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    }
+   ],
+   "qualite": "* Vers 1300/1800 m, 3/10 cm de neige fraiche humide. * Au-dessus de 1800 m, 10/20 cm de neige fraiche, de plus en plus ventée en se rapprochant des crêtes. Au cours de la journée, il tombe 7/15 cm de neige supplémentaires au-dessus de 1400 m. Les chutes de neige sont plus importantes vers le Haut Giffre que le bas Chablais.",
+   "enneigement": "Pour la saison, l’enneigement est conforme à la moyenne à toutes altitudes. On peut chausser les skis au-dessus de 1300/1400 m. Vers 1100/1300 m, il y a de la neige, mais pas encore de sous-couche. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 60,
+     "2000": 100
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 40,
+     "2000": 80
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "2500 m"
+    ],
+    "bas": "40 à 80 km/h",
+    "haut": "50 à 95 km/h",
+    "direction": "SW"
+   },
+   "iso0": "1600 m (6h) · 1300 m (12h) · 1300 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi : reprise des chutes de neige en milieu/fin de matinée avec un vent très fort.\n⇒ augmentation du nombre et de la taille des plaques à vent dans la neige fraiche donc risque en augmentation."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     2500
+    ],
+    "commentaire": "Chutes de neige en matinée. Fort coup de vent en deuxième partie de matinée. Les chutes de neige reprennent en fin d'après-midi.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1600,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "SW"
+       ],
+       [
+        80,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        80,
+        "SW"
+       ],
+       [
+        95,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1300,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        50,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). Elles sont en cours de formation par le fort vent de sud-ouest.\nEn dessous de 1800 m, ces plaques sont plus rares et plus petites.\nObservables : fissures sous les skis, transport de neige par le vent, zones accumulations, vaguelettes en surface du manteau neigeux. \n* Au-dessus de 2500 m en versant nord et 2800 m en versant sud, une vielle couche fragile est enfouie dans le manteau neigeux. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (Taille 3). \n\nDéparts spontanés : \n* quelques départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir. Taille 1 à 2 (petite à moyenne).",
+   "resume": "Départs spontanés : quelques avalanches de neige fraiche pendant les chutes de neige\nDéclenchements skieurs : plaques de plus en plus nombreuses dans la neige fraiche",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_1.pdf"
+  },
+  {
+   "massif": "champsaur",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nombreuses nouvelles instabilités facilement déclenchables dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige, a priori plus fréquente dans ce massif.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Une avalanche de grande taille est possible en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "jeudi matin, 15 à 30 cm de neige fraîche, selon l'altitude, tombée peu ventée la nuit précédente, densifiée près des crêtes par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et dans les secteurs abrités du vent. Cette neige fraîche repose sur un manteau souvent bien durci par le vent ou le regel.",
+   "enneigement": "Qualification de l' auparavant déficitaire pour une fin décembre avant les chutes de neige, il s'améliore avec les chutes de neige significatives la nuit de mercredi à jeudi. Skiable : vers 1400 m en ubacs, plutôt 1800/2000 m en adrets, ou un peu plus bas en alpages herbeux. La chute ce jeudi est encore un peu juste pour rendre tous les itinéraires en adrets de moyenne altitude sereinement skiables. Observé : 69 cm à la nivôse d'Orcières à 2280 m, 90 cm au-dessus de Prapic à 2480 m. Limite d'enneigement : 1400 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 50,
+     "2500": 100
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 70
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "20 à 40 km/h",
+    "haut": "45 à 55 km/h",
+    "direction": "W"
+   },
+   "iso0": "1800 m (6h) · 1600 m (12h) · 1500 m (18h)",
+   "neige_prevue": "15 à 25 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque en nette hausse. Très forte chute de neige à partir de vendredi midi, 30/50 cm en vallée et 50/80 cm dès 1200/1500 m. Avalanches nombreuses et de plus en plus grandes le soir, indice de risque fort."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Neige continue entre jeudi minuit et milieu de matinée, 15/30 cm. Averses ensuite, un peu plus actives le soir, dans une ambiance bien plus froide.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 63,
+      "lib": "neige forte",
+      "iso0": 1800,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "SW"
+       ],
+       [
+        45,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "SW"
+       ],
+       [
+        55,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "W"
+       ],
+       [
+        55,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : instabilités dans de nombreuses pentes ce jeudi 31 décembre. Elles sont très facilement déclenchables par un seul skieur. Elles concernent généralement la neige récente et sont de taille petite à moyenne (taille 1 à 2), mais sont parfois de grande taille (taille 3) en orientations nord-est, nord ou nord-ouest au-dessus de 2200 m. Ces instabilités dans la neige récente se situent principalement dans les secteurs ventés au-dessus de 2000 m d'altitude, et se multiplient en cours de journée. La chute de neige assez peu ventée de la nuit de mercredi à jeudi est en effet suivie d'un renforcement du vent de nord-ouest qui induit un transport de neige très efficace à haute altitude dans de nombreuses pentes en bordure du Pelvoux et de l'Embrunais. En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige, a priori plus fréquente dans ce massif.\n\nDéparts spontanés : avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi. Départs plus larges et plus souvent de taille moyenne en journée de jeudi, depuis les hauts de pentes les plus chargées par le vent. Une avalanche de grande taille est possible en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+   "resume": "Départs spontanés : Avalanches de taille petite à moyenne pendant les chutes, puis sous l'effet du vent.\nDéclenchements skieurs : Instabilités facilement déclenchables dans la neige récente et parfois très volumineuses",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_19.pdf"
+  },
+  {
+   "massif": "chartreuse",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Neige fraiche ventee en altitude, risque de plaques a l'abord des cretes",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques",
+     "detail": "Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent...",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "NW"
+     ],
+     "alt_min": 1800
+    }
+   ],
+   "qualite": "Au dessus des forêts, neige poudreuse assez ventée (neige roulée en surface). Vers les crêtes quelques congères/plaques en formation. Plus bas que 1600m environ, neige légèrement humidifiée lors d'éclaircies, fraîche parfois collante...",
+   "enneigement": "Qualification de l' L'enneigement va s'améliorer en moyenne montagne, mais restera faible plus bas que 1400/1700m (rochers affleurants ou juste recouverts). Skiable : Vers 1200/1600m, hors sapins. Limite d'enneigement : 1100 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 30,
+     "2000": 90
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 0,
+     "2000": 30
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "30 à 45 km/h",
+    "haut": "45 à 55 km/h",
+    "direction": "W"
+   },
+   "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi risque d'avalanche bien marqué en Chartreuse, avec 10 cm supplémentaires puis une tempête l'après-midi. Risque de plaques loin des crêtes, et des sommets pelés.\n\nNOTA : dans la nuit de vendredi à samedi 30/40 cm attendus en altitude..."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Front neigeux durant la nuit de mer/jeudi (15/20 cm ventés). Jeudi plus frais, nuageux, de brèves giboulées (5 cm locaux), vent d'Ouest en altitude",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        55,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        45,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "SW"
+       ],
+       [
+        45,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Jeudi, 15/20 puis 25 cm de fraîche attendus sur les hauts de Chartreuse, soufflés vers les crêtes et sommets.\n\nDéclenchements provoqués : Risque accidentel en altitude, notamment à proximité des crêtes, en pentes chargées par le vent de Sud-Ouest puis Ouest. Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent... Structures peu volumineuses a priori mais temporairement instables et suffisantes pour bousculer un skieur.\nIndices observables : Chasse neige en cours, fissures sous les skis, proximités de secteurs dégarnis...\nPlus bas que 1800m environ, moins de vent et meilleure accroche attendue avec la sous-couche.\nDéparts spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire une avalanche dans un couloir chargé par le vent.\nJeudi plutôt de fines coulées froides en altitude, vers les falaises, en pentes très raides...Lors d'éclaircies, quelques boules humides.\n\nAutres : vers hautes crêtes ressortent parfois des surfaces durcies/glacées.",
+   "resume": "Départs spontanés : Durant les chutes de neige (nuit de mercredi à jeudi surtout), quelques coulées de fraîche/poudreuse, voire une avalanche en pentes/couloirs chargés par le vent\nDéclenchements skieurs : Dès le matin, petites plaques réactives à l'abord des crêtes et sommets, un peu plus épaisses au fil des heures (vent Sud-Ouest puis Ouest)",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_7.pdf"
+  },
+  {
+   "massif": "couserans",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 17h",
+   "titre": "Formation de nouvelles petites plaques",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "En effet, les chutes de neige ventées de ce jeudi sont favorables à la formation de plaques dans les pentes et contre-pentes à l'abri du vent d'ouest à nord-ouest.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Ces plaques reposent par endroit sur un manteau instable contenant d'anciennes couches fragiles formées en début de saison à la base du manteau neigeux, voire directement sur une couche de grains anguleux qui se sont formés en surface ces derniers jours.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 2200
+    }
+   ],
+   "qualite": "La couche de neige fraîche qui s'épaissit au fil des heures repose sur un manteau généralement très dur dans les versants ombragés jusque vers 2000/2200m. Plus haut dans un large secteur nord, le manteau est resté poudreux, plus ou moins léger. Dans les versants qui voient le soleil rasant de décembre, le manteau pré-existant a subi plusieurs cycles de gel/dégel.",
+   "enneigement": "Enneigement déficitaire en haute-montagne L'enneigement est plutôt faible pour une fin décembre, notamment à haute altitude. Les petites chutes de neige de ce jeudi viennent redonner un peu plus de blanc à nos massifs au-dessus de 1000/1200m. En s'approchant des crêtes et sommets, l'enneigement reste très hétérogène du fait du vent soutenu qui a favorisé les zones d'accumulation avec de cumuls supérieurs à 50 cm en versants nord, au détriment des zones d'érosion. Des congères approchent le mètre d'épaisseur au-delà de 2000 m d'altitude en versants est. Limite d'enneigement : 1100 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 80,
+     "2500": 100
+    },
+    "sud": {
+     "1500": 5,
+     "2000": 45,
+     "2500": 68
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "20 à 35 km/h",
+    "haut": "40 à 80 km/h",
+    "direction": "NW"
+   },
+   "iso0": "1800 m (6h) · 1500 m (12h) · 1400 m (18h)",
+   "neige_prevue": "1 à 3 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 2,
+    "texte": "Poursuite du temps perturbé, avec de nouvelles précipitations attendues avec une limite pluie-neige en hausse. À ce stade, les quantités attendues laissent penser à un maintien à un indice de risque limité pour vendredi, mais cela sera ré-évalué bien entendu jeudi."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chutes de neige ce jeudi dans une ambiance fraîche et ventée",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1800,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "W"
+       ],
+       [
+        40,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1500,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "NW"
+       ],
+       [
+        70,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "NW"
+       ],
+       [
+        80,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués :\nÀ partir de 2200m, dans les versants ombragés, des déclenchements de plaques sont possibles. En effet, les chutes de neige ventées de ce jeudi sont favorables à la formation de plaques dans les pentes et contre-pentes à l'abri du vent d'ouest à nord-ouest. Ces plaques reposent par endroit sur un manteau instable contenant d'anciennes couches fragiles formées en début de saison à la base du manteau neigeux, voire directement sur une couche de grains anguleux qui se sont formés en surface ces derniers jours. Des avalanches de taille moyenne sont ainsi possibles.\n\nEn dessous de 2200 m, voire plus haut, le manteau neigeux s'est le plus souvent humidifié en surface, soit au soleil, soit par les pluies survenues dimanche dernier. La couche de neige récente repose donc sur un manteau généralement stabilisé. Un déclenchement ne mobiliserait que la neige fraîche, a priori de faible épaisseur, et n'est ainsi susceptible que de déstabiliser un pratiquant.\n\nObservables : Wwoumfs, fissures se propageant devant les skis, pentes ne voyant manifestement pas le soleil de la journée, neige travaillée par le vent en surface. La présence d'une croûte de regel, voire de glace proche de la surface du manteau neigeux réduit très fortement le risque de déclenchement. \n\nDéparts spontanés :\nAu fil des chutes de neige, de petites coulées sont possibles dans les pentes très raides. Un départ linéaire mobilisant une couche fragile, et donc des volumes de neige plus conséquents, est une rare éventualité.",
+   "resume": "Départs spontanés : Coulées possibles au fil des chutes de neige\nDéclenchements skieurs : Formation de nouvelles petites plaques, reposant sur un manteau instable dans les versants ombragés d'altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_69.pdf"
+  },
+  {
+   "massif": "devoluy",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nombreuses nouvelles instabilités facilement déclenchables dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "avalanches ponctuelles de neige fraîche de petite taille pendant les chutes la nuit de mercredi à jeudi.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Une avalanche de grande taille ne peut être totalement exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "jeudi matin, 10 à 20 cm de neige fraîche tombée peu ventée la nuit précédente, rapidement densifiée par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et secteurs bien abrités du vent. Cette neige fraîche repose sur un manteau généralement bien durci par le vent ou le regel.",
+   "enneigement": "Qualification de l' auparavant déficitaire pour une fin décembre avant les chutes de neige, il s'améliore avec les chutes de neige significatives la nuit de mercredi à jeudi. Skiable : vers 1400 m en ubacs, plutôt 1800/2000 m en adrets. La chute ce jeudi est un peu juste pour rendre tous les itinéraires en adrets de moyenne altitude sereinement skiables. Plus en altitude, les nombreux cailloux en lien avec l'enneigement auparavant déficitaire sont peu recouverts. Limite d'enneigement : 1500 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 50,
+     "2500": 80
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 50
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "30 à 35 km/h",
+    "haut": "60 à 70 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2000 m (6h) · 1600 m (12h) · 1600 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque en nette hausse. Forte chute de neige à partir de vendredi midi, 30/50 cm jusqu'en vallée. Avalanches nombreuses et de plus en plus grandes le soir, indice de risque fort."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Neige continue entre jeudi minuit et milieu de matinée, 10/20 cm. Averses ensuite, un peu plus actives le soir, dans une ambiance bien plus froide.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 63,
+      "lib": "neige forte",
+      "iso0": 2000,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "S"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "SW"
+       ],
+       [
+        70,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1600,
+      "pluie_neige": 900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "W"
+       ],
+       [
+        60,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : instabilités dans de nombreuses pentes ce jeudi 31 décembre. Elles sont très facilement déclenchables par un seul skieur, mais ne concernent généralement que la neige récente et sont de taille petite, parfois moyenne (taille 1 à 2). Une grande avalanche (taille 3) ne peut être exclue dans les versants nord-est, nord ou nord-ouest au-dessus de 2200 m. Ces instabilités dans la neige récente se situent principalement dans les secteurs ventés au-dessus de 2000 m d'altitude, et se multiplient en cours de journée. La chute de neige assez peu ventée de la nuit de mercredi à jeudi est en effet suivie d'un renforcement du vent de nord-ouest qui induit un transport de neige très efficace dans la plupart des pentes. En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.\n\nDéparts spontanés : avalanches ponctuelles de neige fraîche de petite taille pendant les chutes la nuit de mercredi à jeudi. Départs plus larges et plus souvent de taille moyenne en journée de jeudi, depuis les hauts de pentes les plus chargées par le vent. Une avalanche de grande taille ne peut être totalement exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+   "resume": "Départs spontanés : Avalanches de petite taille pendant les chutes, puis parfois moyennes sous l'effet du vent.\nDéclenchements skieurs : Instabilités très facilement déclenchables dans la neige récente.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_18.pdf"
+  },
+  {
+   "massif": "embrunais-parpaillon",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nombreuses nouvelles instabilités facilement déclenchables dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Une avalanche de grande taille ne peut être exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "jeudi matin,10 à 20 cm de neige fraîche tombée peu ventée la nuit précédente, rapidement densifiée par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et secteurs bien abrités du vent. Cette neige fraîche repose sur un manteau généralement bien durci par le vent ou le regel.",
+   "enneigement": "Qualification de l' auparavant déficitaire pour une fin décembre avant les chutes de neige, il s'améliore un peu avec les chutes de neige significatives la nuit de mercredi à jeudi. Skiable : vers 1600/1700 m en ubacs, plutôt 2000 m en adrets. La chute ce jeudi est un peu juste pour améliorer la skiabilité des itinéraires de plus basse altitude. Plus en altitude, les nombreux cailloux en lien avec l'enneigement auparavant déficitaire sont peu recouverts. Observé : 37 cm de neige totale à la nivôse du Parpaillon à 2550 m, valeur pas forcément représentative du reste du massif à cette altitude. Limite d'enneigement : 1500 m au nord, 2100 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 35,
+     "2500": 85
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 0,
+     "2500": 50
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "20 à 45 km/h",
+    "haut": "55 à 70 km/h",
+    "direction": "W"
+   },
+   "iso0": "1800 m (6h) · 1700 m (12h) · 1500 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque en nette hausse. Forte chute de neige à partir de vendredi midi, 30/50 cm jusqu'en vallée. Avalanches nombreuses et de plus en plus grandes le soir, indice de risque fort."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Neige la nuit de mercredi à jeudi (10 à 20 cm). Reprise d'averses en fin de journée, plus actives vers le Briançonnais.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 63,
+      "lib": "neige forte",
+      "iso0": 1800,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "SW"
+       ],
+       [
+        55,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1700,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        65,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : instabilités dans de nombreuses pentes ce jeudi 31 décembre. Elles sont très facilement déclenchables par un seul skieur, mais ne concernent généralement que la neige récente et sont de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) ne peut être exclue dans les versants nord-est, nord ou nord-ouest au-dessus de 2200 m. Ces instabilités dans la neige récente se situent principalement dans les secteurs ventés au-dessus de 2000 m d'altitude, et se multiplient en cours de journée. La chute de neige assez peu ventée de la nuit de mercredi à jeudi est en effet suivie d'un renforcement du vent de nord-ouest qui induit un transport de neige très efficace dans la plupart des pentes. En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.\n\nDéparts spontanés : avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi. Départs plus larges et plus souvent de taille moyenne en journée de jeudi, depuis les hauts de pentes les plus chargées par le vent. Une avalanche de grande taille ne peut être exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+   "resume": "Départs spontanés : Avalanches de petite taille pendant les chutes, puis parfois moyennes sous l'effet du vent.\nDéclenchements skieurs : Instabilités très facilement déclenchables dans la neige récente et parfois volumineuses",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_20.pdf"
+  },
+  {
+   "massif": "grandes-rousses",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Neige fraiche ventee en altitude, formation de plaques en cours",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1900,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques",
+     "detail": "Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent...",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1900
+    }
+   ],
+   "qualite": "En altitude, neige sèche/poudreuse souvent ventée/travaillée (neige roulée en surface). Vers les croupes/crêtes des congères/plaques en formation. Plus bas que 1700m environ, neige légèrement humidifiée lors d'éclaircies, fraîche parfois collante...",
+   "enneigement": "Qualification de l' L'enneigement va s'améliorer en moyenne montagne, mais restera faible plus bas que 1500/1900m (rochers affleurants ou juste recouverts). Haute montagne peu garnie pour la saison. Skiable : Vers 1300/1800m. Limite d'enneigement : 1200 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 20,
+     "2000": 90,
+     "2500": 140
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 90
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "40 à 55 km/h",
+    "haut": "45 à 60 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
+   "neige_prevue": "15 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi risque d'avalanche bien marqué en Grandes Rousses, avec 10/15 cm supplémentaires puis une violente tempête de SSO l'après-midi. Risque de plaques bien loin des crêtes, des sommets pelés.\n\nNOTA : Dans la nuit de vendredi à samedi 50/70 cm attendus en altitude ; risque d'avalanche devenant fort/généralisé (couloirs de Vaujany peut-être impactés ?)."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Front neigeux durant la nuit de mer/jeudi (20/30 cm ventés). Jeudi plus frais, nuageux, des giboulées (5 cm locaux), vent d'Ouest-Nord-Ouest",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        55,
+        "SW"
+       ],
+       [
+        60,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "W"
+       ],
+       [
+        45,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Jeudi, 20 à 30 cm de fraîche attendus en haut des Grandes Rousses. Neige bien soufflée vers les crêtes/coupes et sommets.\n\nDéclenchements provoqués : Risque accidentel sans doute marqué en altitude, notamment à proximité des crêtes, en pentes chargées par le vent de Sud-Ouest puis Ouest à Nord-Ouest. \nCes plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent... Structures temporairement réactives, instables au passage d'un seul skieur.\nIndices observables : Chasse neige en cours, fissures sous les skis, proximités de secteurs dégarnis...\nPlus bas que 1900m environ, moins de vent et meilleure accroche attendue avec la sous-couche.\n\nDéparts spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire quelques avalanches en couloirs chargés par le vent.\nJeudi plutôt de fines coulées froides en altitude, vers les falaises, en pentes très raides...",
+   "resume": "Départs spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées de fraîche/poudreuse, voire quelques avalanches en pentes/couloirs chargés par le vent\nDéclenchements skieurs : Dès le matin, plaques réactives à l'abord des crêtes et sommets, devenant plus conséquentes au fil des giboulées (vent de Sud-Ouest puis Ouest-Nord-Ouest)",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_12.pdf"
+  },
+  {
+   "massif": "haut-var-haut-verdon",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Quelques instabilités en formation dans la neige fraiche ventée sur le haut-verdon, plus rares sur le haut-var",
+   "risque": 3,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Neige fraîche",
+     "detail": "sur le Haut-Verdon : quelques plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, ces plaques viennent s'ajouter à quelques plaques dures résiduelles reposant sur des couches fragiles persistantes enfouies, et générant alors des avalanches de taille moyenne en cas de rupture.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "quelques départs de neige fraiche transportée par le vent à proximité des crêtes surtout sur le Haut-Verdon, généralement de petite taille, rarement moyenne en Ubacs en cas de déstabilisation d'une plaques plus ancienne.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "on retrouve le matin 5 à 10 cm de neige fraiche ventée reposant généralement sur de la neige dure/croutée, excepté dans certaines combes nord abritées du vent ou la couche de neige meuble est plus importante. Crête souvent pelées.",
+   "enneigement": "Qualification de l' proche des normales à déficitaire selon les secteurs, notamment à basse altitude et en adrets. L'enneigement est très hétérogène suite aux épisodes de vents forts. Skiable : on peut encore chausser les skis à partir de 1500/1600 m en ubacs favorables, mais il faut monter au-delà de 1900/2000 m en adrets peu pentus. Les épaisseurs de neige restent modestes sous 2000 m en ubacs et sous 2300/2400 m en adrets. Rochers peu enfouis. Observé : vers 2000 m en fond de vallon, 67 cm dans le Haut-Verdon, 49 cm dans le Haut-Var. Limite d'enneigement : 1500 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 10,
+     "2000": 50,
+     "2500": 85
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 50
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "20 à 50 km/h",
+    "haut": "45 à 75 km/h",
+    "direction": "W"
+   },
+   "iso0": "1800 m (6h) · 1600 m (12h) · 1300 m (18h)",
+   "neige_prevue": "5 à 10 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque restant marqué en matinée, puis devenant fort en soirée avec l'arrivée d'intenses chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chutes de neige continues dans la nuit, sous forme d'averses en journée. Cumuls en 24 h autour de 10/15 cm sur le haut-Verdon, 5/10 sur le Haut-Var.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1800,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "SW"
+       ],
+       [
+        45,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        75,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        50,
+        "NW"
+       ],
+       [
+        75,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : sur le Haut-Verdon : quelques plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ. Instabilités facile à déclencher par un skieur, générant des avalanches de petite taille en général. En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, ces plaques viennent s'ajouter à quelques plaques dures résiduelles reposant sur des couches fragiles persistantes enfouies, et générant alors des avalanches de taille moyenne en cas de rupture. \nObservables : zones travaillées par le vent, fissures, woumfs dans les ubacs abrités du vent. \nSur le Haut-Var : Plaques en formation plus rares et de plus petite taille car les cumuls de neige fraîche sont faibles.\n\nDéparts spontanés : quelques départs de neige fraiche transportée par le vent à proximité des crêtes surtout sur le Haut-Verdon, généralement de petite taille, rarement moyenne en Ubacs en cas de déstabilisation d'une plaques plus ancienne.",
+   "resume": "Départs spontanés : quelques départs de neige fraiche ventée proches des crêtes sur le Haut-Verdon.\nDéclenchements skieurs : quelques petites plaques en formation dans la neige récente ventée sur le Haut-Verdon, plus rares sur le Haut-Var.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_22.pdf"
+  },
+  {
+   "massif": "haute-bigorre",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Plaques a vent sur couches fragiles persistantes",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2200,
+   "orientations": [
+    "N",
+    "NE",
+    "E"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "Au-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques fines plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Au-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques fines plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "Les départs ponctuels en neige fraîche sont peu nombreux au vu des faibles quantités de neige attendu.",
+     "orientations": [
+      "N",
+      "NE",
+      "E"
+     ],
+     "alt_min": 2200
+    }
+   ],
+   "qualite": "De la neige fraîche repose sur un manteau neigeux stable et ferme sous 2200 m. Les crêtes et les sommets face au vent de nord-ouest sont généralement pelés, et la neige présente est dure.",
+   "enneigement": "Enneigement correct et devenant plus homogène au fil des chutes de neige de ce jeudi. Skiable : Premières traces de neige vers 900/1000 m jeudi. On peut chausser skis et raquettes dès 1200 m en nord et 1400 m en sud. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 50,
+     "2000": 85,
+     "2500": 95
+    },
+    "sud": {
+     "1500": 40,
+     "2000": 75,
+     "2500": 80
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "70 à 80 km/h",
+    "haut": "90 à 100 km/h",
+    "direction": "NW"
+   },
+   "iso0": "1600 m (6h) · 1400 m (12h) · 1300 m (18h)",
+   "neige_prevue": "1 à 3 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Au-dessus de 2200 m le risque devient marqué, 30 à 40 cm de plus sont attendues vendredi, avec du vent de nord-ouest."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Les premières neige arrivent en début de nuit de mercredi à jeudi. LPN d'abord à 1800 m, puis, 1000 m en journée de jeudi. 15-20 cm sur la période.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "W"
+       ],
+       [
+        90,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        80,
+        "W"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        80,
+        "W"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nAu-dessus de 2200 m, dans les pentes Nord, Nord-Est et Est, quelques fines plaques à vent sont en cours de formation, et peuvent reposer sur une couche fragile persistante enfouie. Cette couche fragile est plus facilement solicitable dans les zones d'érosion (ruptures de pente, entrée des combes). Le déclenchement assez facile d'une plaque, peut faire partir une partie du manteau neigeux jusqu'à la couche fragile, engendrant ainsi des avalanches de tailles 2. \nEn-dessous de 2200 m, les plaques reposent sur un manteau neigeux stable. Leur déclenchement est plus difficile, mais reste possible, surtout l'après-midi et n'engendre que de petites avalanches pouvant déstabiliser un randonneur. \n\nObservables : Travail du vent visible (congères, corniches, effet de sillage, zones d'érosion,...), bruit d'effondrement d'une couche de neige (woumf)\n\nDéparts spontanés : \n Les départs ponctuels en neige fraîche sont peu nombreux au vu des faibles quantités de neige attendu. Un départ est plus probable sous le vent (dans les pentes nord-est, est et sud), dans l'après-midi (lorsque la majeure partie des cumuls seront tombés), et engendre une petite coulée pouvant déstabiliser un skieur. Les déclenchements ont souvent lieu au niveau des pentes raides et les ruptures de pentes.",
+   "resume": "Départs spontanés : Départs ponctuels en neige fraîche\nDéclenchements skieurs : Fines plaques à vent sur grains anguleux, en nord et nord-est d'altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_66.pdf"
+  },
+  {
+   "massif": "haute-maurienne",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Quelques nouvelles plaques ventée en versants froids",
+   "risque": 2,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "quelques nouvelles instabilités en neige ventée, elles se forment avec les petites chutes de ce mercredi soir et ensuite avec le transport par le vent déposant jeudi dans un large secteur Nord à Est cette neige reposant par endroit sur de la vielle poudre (frisette) .",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "NW"
+     ]
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) les volumes sont plus important et on ne peut exclure une rare grande avalanche dans ce cas (exceptionnellement une taille 3).",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Petite couche de fraiche jeudi matin 5/10 cm adoucissant un manteau souvent dur et très travaillé par le vent. en cours de journée le vent va justement de nouveau bien transporté et cartonné/durcir la neige de surface. . En nord d'altitude, dans les secteurs les plus ventés proche de la frontière italienne certains secteurs sont bien pelés Attention alors aux glissades/dévissages sur la neige dure !",
+   "enneigement": "globalement déficitaire, manteau peu épais et souvent démonté par le vent... mais les chutes des jours à venir malheureusement encore très ventées vont améliorer tout ça. Skiable : vers 1300/1500 m en nord, plutôt 1600/1700 m en sud. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 10,
+     "2000": 60,
+     "2500": 90
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 30,
+     "2500": 70
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "50 à 55 km/h",
+    "haut": "60 à 65 km/h",
+    "direction": "W"
+   },
+   "iso0": "2200 m (6h) · 1700 m (12h) · 1300 m (18h)",
+   "neige_prevue": "5 à 10 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Bon cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces chutes ventées."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Petite chute de neige peu venté nuit de mercredi à jeudi puis pas mal de vent et faibles chutes ensuite en cours de journée",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2200,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        50,
+        "W"
+       ],
+       [
+        65,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1700,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        55,
+        "W"
+       ],
+       [
+        65,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        55,
+        "W"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : quelques nouvelles instabilités en neige ventée, elles se forment avec les petites chutes de ce mercredi soir et ensuite avec le transport par le vent déposant jeudi dans un large secteur Nord à Est cette neige reposant par endroit sur de la vielle poudre (frisette) . Le déclenchement devient facile et les cassures la plupart du temps modestes, généralement 20-40 cm, mais les volumes augmentent en journée avec le transport en cours (taille 1 et 2). Se méfier aussi du secteur Val Fréjus/Norma plus arrosé et bien venté avec quelques larges départs possibles sur face planes en place dans les quelques pentes nord restées en vielle poudre jusqu'à ce mercredi . En cas de départ en cascade sollicitant une couche fragile persistante enfouies (faces planes) les volumes sont plus important et on ne peut exclure une rare grande avalanche dans ce cas (exceptionnellement une taille 3).\nDéparts spontanés : Peu probable en début de journée puis quelques départs naturels de plaques possibles sous l'effet du transport par le vent en cours de journée. Taille 1 à 2",
+   "resume": "Départs spontanés : quelques départs naturels de plaques possibles sous l'effet du transport par le vent en cours de journée\nDéclenchements skieurs : nouvelles plaques ventées.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_11.pdf"
+  },
+  {
+   "massif": "haute-tarentaise",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques",
+   "risque": 3,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/40 cm de val d'Isère à la Rosière attendu à 2000m d'ici jeudi minuit) Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Ce jeudi matin on trouvera une saupoudrage de fraiche dès 1300m, 5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30/35cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent où elle reposera sur de la vielle poudre (couche fragile)",
+   "enneigement": "Correct pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes. Skiable : en nord dès 1300/1400 m En sud, plutôt 1600 m. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 100,
+     "2500": 130
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 80,
+     "2500": 100
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "40 à 45 km/h",
+    "haut": "65 km/h",
+    "direction": "W"
+   },
+   "iso0": "2100 m (6h) · 1600 m (12h) · 1200 m (18h)",
+   "neige_prevue": "10 à 15 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Chute de neige dans la nuit, puis jeudi en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 2100,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        65,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        65,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1200,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        65,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/40 cm de val d'Isère à la Rosière attendu à 2000m d'ici jeudi minuit) Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en tous versants en cours de journée et surtout soirée avec l'intensification des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+   "resume": "Départs spontanés : Rares départs en cours/fin de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_6.pdf"
+  },
+  {
+   "massif": "maurienne",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques",
+   "risque": 3,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(15/30 cm attendu d''est en ouest à 2000m d'ici jeudi minuit) Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Ce jeudi matin on trouvera une saupoudrage de fraiche dès 1300m, 5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en de rares pentes Nord-Ouest à Nord-Est abrité du vent où elle reposera sur de la vielle poudre (couche fragile)",
+   "enneigement": "Correct pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes. Skiable : en nord dès 1300/1400 m En sud, plutôt 1600 m. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 35,
+     "2000": 70,
+     "2500": 110
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 50,
+     "2500": 80
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "40 à 45 km/h",
+    "haut": "55 à 60 km/h",
+    "direction": "NW"
+   },
+   "iso0": "2100 m (6h) · 1700 m (12h) · 1400 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chute de neige dans la nuit, puis jeudi en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2100,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1700,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        60,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1400,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        55,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(15/30 cm attendu d''est en ouest à 2000m d'ici jeudi minuit) Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en tous versants en cours de journée et surtout soirée avec l'intensification des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 en cours de journée rare taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+   "resume": "Départs spontanés : Rares départs en cours/fin de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_9.pdf"
+  },
+  {
+   "massif": "mercantour",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Rares petites instabilités dans la neige fraiche en altitude, un peu plus épaisses en ubacs",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Neige fraîche",
+     "detail": "rares plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, un départ de taille moyenne reste non exclus en cas de déstabilisation d'une plaque plus ancienne reposant sur des couche fragiles persistantes enfouies.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "rares départs de neige fraiche transportée par le vent à proximité des crêtes, restant de petite taille.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "on retrouve le matin un petite couche de neige fraiche ventée reposant généralement sur de la neige dure/croutée, excepté dans certaines combes nord abritées du vent ou la couche de neige meuble est plus importante. Crête souvent pelées.",
+   "enneigement": "Qualification de l' déficitaire pour une fin décembre, plus particulièrement dans les adrets et à basse altitude. Skiable : on peut encore chausser les skis à partir de 1700/1800 m en ubacs favorables, mais il faut monter au-delà de 2100/2300 m en adrets. Les épaisseurs de neige restent modestes sous 2000/2200 m en ubacs, ou à toute altitude dans les adrets. Rochers très peu enfouis sur l'ensemble du massif. Observé : 44 cm à Isola 2000 à 1900 m, 44 cm à la Nivôse de Millefonts à 2430 m. Limite d'enneigement : 1500 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 40,
+     "2500": 80
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 50
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "35 à 45 km/h",
+    "haut": "60 à 70 km/h",
+    "direction": "W"
+   },
+   "iso0": "2000 m (6h) · 1800 m (12h) · 1900 m (18h)",
+   "neige_prevue": "3 à 7 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Risque limité en matinée, puis devenant marqué en soirée avec le retour de chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chutes de neige continues dans la nuit, sous forme d'averses en journée. Cumuls en 24 h de l'ordre de 5/10 cm.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "W"
+       ],
+       [
+        60,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1800,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "W"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 0,
+      "lib": "clair",
+      "iso0": 1900,
+      "pluie_neige": null,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "NW"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : rares plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ. Instabilités facile à déclencher par un skieur, générant des avalanches de petite taille. En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, un départ de taille moyenne reste non exclus en cas de déstabilisation d'une plaque plus ancienne reposant sur des couche fragiles persistantes enfouies. \nObservables : zones travaillées par le vent, fissures. \n\nDéparts spontanés : rares départs de neige fraiche transportée par le vent à proximité des crêtes, restant de petite taille.",
+   "resume": "Départs spontanés : rares départs de neige fraiche ventée proches des crêtes. \nDéclenchements skieurs : rares petites plaques dans la neige récente ventée en altitude, un peu plus épaisses en ubacs.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_23.pdf"
+  },
+  {
+   "massif": "mont-blanc",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Instabilités de plus en plus nombreuses dans la neige fraiche",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Au-dessus de 2500 m en versant nord et 2800 m en versant sud, une vielle couche fragile est enfouie dans le manteau neigeux.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 1800
+    }
+   ],
+   "qualite": "* Vers 1300/1800 m, 3/10 cm de neige fraiche humide. * Au-dessus de 1800 m, 10/20 cm de neige fraiche, de plus en plus ventée en se rapprochant des crêtes. Au cours de la journée, il tombe 10/15 cm de neige supplémentaires au-dessus de 1400 m.",
+   "enneigement": "Pour la saison, l’enneigement est conforme à la moyenne à toutes altitudes. On peut chausser les skis au-dessus de 1300/1400 m. Vers 1100/1300 m, il y a de la neige, mais pas encore de sous-couche. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 60,
+     "2000": 110,
+     "2500": 200
+    },
+    "sud": {
+     "1500": 45,
+     "2000": 100,
+     "2500": 180
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "4000 m"
+    ],
+    "bas": "40 à 70 km/h",
+    "haut": "70 à 100 km/h",
+    "direction": "SW"
+   },
+   "iso0": "1700 m (6h) · 1400 m (12h) · 1200 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi : Reprise des chutes de neige en milieu/fin de matinée avec un vent très fort.\n⇒ augmentation du nombre et de la taille des plaques à vent dans la neige fraiche donc risque en augmentation."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     4000
+    ],
+    "commentaire": "Chutes de neige en matinée avec un fort coup de vent en milieu/fin de matinée. Les chutes de neige reprennent en fin d'après-midi.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1700,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        60,
+        "SW"
+       ],
+       [
+        90,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "SW"
+       ],
+       [
+        100,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1200,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        70,
+        "SW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \n* plaques à vent de plus en plus nombreuses au fil de la journée dans la neige fraiche, facilement déclenchables, parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). Elles sont en cours de formation par le fort vent de sud-ouest.\nEn dessous de 1800 m, ces plaques sont plus rares et plus petites.\nObservables : fissures sous les skis, transport de neige par le vent, zones accumulations, vaguelettes en surface du manteau neigeux. \n* Au-dessus de 2500 m en versant nord et 2800 m en versant sud, une vielle couche fragile est enfouie dans le manteau neigeux. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (Taille 3). \n\nDéparts spontanés : \n* quelques départs spontanés en neige fraîche, essentiellement dans les zones exposées au vent de sud-ouest et pendant les chutes de neige dans la nuit de mercredi à jeudi, en matinée de jeudi et jeudi soir. Taille 1 à 2 (petite à moyenne).",
+   "resume": "Départs spontanés : quelques avalanches de neige fraiche pendant les chutes de neige\nDéclenchements skieurs : plaques de plus en plus nombreuses dans la neige fraiche",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_3.pdf"
+  },
+  {
+   "massif": "oisans",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Neige fraiche ventee en altitude, formation de plaques en cours",
+   "risque": 3,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques",
+     "detail": "Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent...",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "En altitude, neige sèche/poudreuse souvent ventée/travaillée (neige roulée en surface). Vers les croupes/crêtes des congères/plaques en formation. Plus bas que 1700m environ, neige légèrement humidifiée lors d'éclaircies, fraîche parfois collante...",
+   "enneigement": "Qualification de l' L'enneigement va s'améliorer en moyenne montagne, mais restera faible plus bas que 1500/1900m (rochers affleurants ou juste recouverts). Haute montagne peu garnie pour la saison. Skiable : Vers 1300/1800m. Limite d'enneigement : 1200 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 90,
+     "2500": 135
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 30,
+     "2500": 80
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "30 à 45 km/h",
+    "haut": "45 à 65 km/h",
+    "direction": "W"
+   },
+   "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
+   "neige_prevue": "15 à 25 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi risque d'avalanche bien marqué en Oisans, avec 10 cm supplémentaires puis une violente tempête de SSO l'après-midi. Risque de plaques très loin des crêtes, et des sommets pelés.\n\nNOTA : Dans la nuit de vendredi à samedi jusque 60/70 cm attendus en altitude ; risque d'avalanche devenant fort/généralisé (certains couloirs impactés, vers St Christophe ?)."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Front neigeux durant la nuit de mer/jeudi (20/30 cm ventés). Jeudi plus frais, nuageux, des giboulées (5 cm locaux), vent d'Ouest-Nord-Ouest",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "S"
+       ],
+       [
+        45,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        65,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "NW"
+       ],
+       [
+        55,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Jeudi, 20/25 cm de fraîche attendus en haut de l'Oisans (30/35 cm vers l'Olan). Neige bien soufflée vers les crêtes/coupes et sommets.\n\nDéclenchements provoqués : Risque accidentel sans doute marqué en altitude, notamment à proximité des crêtes (dès 2000m, voire 1800m en Taillefer), en pentes chargées par le vent de Sud-Ouest puis Ouest à Nord-Ouest. \nCes plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent... Structures temporairement réactives, instables au passage d'un seul skieur.\nIndices observables : Chasse neige en cours, fissures sous les skis, proximités de secteurs dégarnis...\nLocalement des sous couches sans cohésion sont en place (en bas de combes/couloirs restés poudreux) : risque de cassure facilitée et plus large...\n\nDéparts spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire quelques avalanches en couloirs chargés par le vent.\nJeudi plutôt de fines coulées froides en altitude, vers les falaises, en pentes très raides...",
+   "resume": "Départs spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées de fraîche/poudreuse, voire quelques avalanches en pentes/couloirs chargés par le vent (Sud-Oisans notamment)\nDéclenchements skieurs : Dès le matin, plaques réactives à l'abord des crêtes et sommets, devenant plus conséquentes au fil des giboulées (vent de Sud-Ouest puis Ouest-Nord-Ouest)",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_15.pdf"
+  },
+  {
+   "massif": "orlu-st-barthelemy",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 17h",
+   "titre": "Formation de nouvelles petites plaques",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2300,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "En effet, les chutes de neige ventées de ce jeudi sont favorables à la formation de plaques dans les pentes et contre-pentes à l'abri du vent d'ouest à nord-ouest.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 2300
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Ces plaques reposent par endroit sur un manteau instable contenant d'anciennes couches fragiles formées en début de saison à la base du manteau neigeux, voire directement sur une couche de grains anguleux qui se sont formés en surface ces derniers jours.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "NW"
+     ],
+     "alt_min": 2300
+    }
+   ],
+   "qualite": "La couche de neige fraîche qui s'épaissit au fil des heures repose sur un manteau généralement très dur dans les versants ombragés jusque vers 2200/2400m. Plus haut dans un large secteur nord, le manteau est resté poudreux, plus ou moins léger. Dans les versants qui voient le soleil rasant de décembre, le manteau pré-existant a subi plusieurs cycles de gel/dégel.",
+   "enneigement": "Enneigement déficitaire en haute-montagne L'enneigement est plutôt faible pour une fin décembre, notamment à haute altitude. Les petites chutes de neige de ce jeudi viennent redonner un peu plus de blanc à nos massifs au-dessus de 1000/1200m. En s'approchant des crêtes et sommets, l'enneigement reste très hétérogène du fait du vent soutenu qui a favorisé les zones d'accumulation avec de cumuls supérieurs à 50 cm en versants nord, au détriment des zones d'érosion. Des congères approchent le mètre d'épaisseur au-delà de 2000 m d'altitude en versants est. Limite d'enneigement : 1100 m au nord, 1500 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 30,
+     "2000": 75,
+     "2500": 100
+    },
+    "sud": {
+     "1500": 5,
+     "2000": 45,
+     "2500": 68
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "20 à 40 km/h",
+    "haut": "40 à 80 km/h",
+    "direction": "NW"
+   },
+   "iso0": "1900 m (6h) · 1600 m (12h) · 1600 m (18h)",
+   "neige_prevue": "1 à 3 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 2,
+    "texte": "Poursuite du temps perturbé, avec de nouvelles précipitations attendues avec une limite pluie-neige en hausse. À ce stade, les quantités attendues laissent penser à un maintien à un indice de risque limité pour vendredi, mais cela sera ré-évalué bien entendu jeudi."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chutes de neige ce jeudi dans une ambiance fraîche et ventée",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1900,
+      "pluie_neige": 1700,
+      "mer_nuages": null,
+      "vent": [
+       [
+        20,
+        "W"
+       ],
+       [
+        40,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "NW"
+       ],
+       [
+        70,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "NW"
+       ],
+       [
+        80,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués :\nÀ partir de 2300m, dans les versants ombragés, des déclenchements de plaques sont possibles. En effet, les chutes de neige ventées de ce jeudi sont favorables à la formation de plaques dans les pentes et contre-pentes à l'abri du vent d'ouest à nord-ouest. Ces plaques reposent par endroit sur un manteau instable contenant d'anciennes couches fragiles formées en début de saison à la base du manteau neigeux, voire directement sur une couche de grains anguleux qui se sont formés en surface ces derniers jours. Des avalanches de taille moyenne sont ainsi possibles.\n\nEn dessous de 2200 m, voire plus haut, le manteau neigeux s'est le plus souvent humidifié en surface, soit au soleil, soit par les pluies survenues dimanche dernier. La couche de neige récente repose donc sur un manteau généralement stabilisé. Un déclenchement ne mobiliserait que la neige fraîche, a priori de faible épaisseur, et n'est ainsi susceptible que de déstabiliser un pratiquant.\n\nObservables : Wwoumfs, fissures se propageant devant les skis, pentes ne voyant manifestement pas le soleil de la journée, neige travaillée par le vent en surface. La présence d'une croûte de regel, voire de glace proche de la surface du manteau neigeux réduit très fortement le risque de déclenchement. \n\nDéparts spontanés :\nAu fil des chutes de neige, de petites coulées sont possibles dans les pentes très raides. Un départ linéaire mobilisant une couche fragile, et donc des volumes de neige plus conséquents, est une rare éventualité.",
+   "resume": "Départs spontanés : Coulées possibles au fil des chutes de neige\nDéclenchements skieurs : Formation de nouvelles petites plaques, reposant sur un manteau instable dans les versants ombragés d'altitude",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_72.pdf"
+  },
+  {
+   "massif": "pays-basque",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Quelques fines plaques a vent",
+   "risque": 1,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "NE",
+    "E",
+    "SE",
+    "S"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "De fines plaques à vent sont en formation ce jeudi au fil des chutes de neige. Elles se forment même loin des crêtes, sous le vent de nord-ouest, essentiellement dans les pentes nord-est, est et sud.",
+     "orientations": [
+      "NE",
+      "E",
+      "SE",
+      "S"
+     ]
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "Les départs ponctuels en neige fraîche sont peu nombreux au vu des faibles quantités de neige attendu.",
+     "orientations": [
+      "NE",
+      "E",
+      "SE",
+      "S"
+     ]
+    }
+   ],
+   "qualite": "De la neige fraîche repose sur un manteau neigeux stable et ferme. Les crêtes et les sommets face au vent de nord-ouest sont généralement pelés, et la neige présente est dure.",
+   "enneigement": "Enneigement correct et devenant plus homogène au fil des chutes de neige de ce jeudi. Skiable : Premières traces de neige vers 900/1000 m jeudi. On peut chausser skis et raquettes dès 1200 m en nord et 1400 m en sud. Limite d'enneigement : 1100 m au nord, 1300 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 40,
+     "2000": 75
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 35,
+     "2000": 65
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1000 m",
+     "2000 m"
+    ],
+    "bas": "70 km/h",
+    "haut": "90 à 100 km/h",
+    "direction": "W"
+   },
+   "iso0": "1600 m (6h) · 1400 m (12h) · 1300 m (18h)",
+   "neige_prevue": "2 à 6 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 1,
+    "texte": "Maintien du risque faible, humidification du manteau par des précipitations pluvieuses."
+   },
+   "meteo": {
+    "alt": [
+     1000,
+     2000
+    ],
+    "commentaire": "Les premières neige arrivent en début de nuit de mercredi à jeudi. LPN d'abord à 1800 m, puis, 1000 m en journée de jeudi. 15-25 cm sur la période.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1600,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "W"
+       ],
+       [
+        90,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1400,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "W"
+       ],
+       [
+        100,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        70,
+        "W"
+       ],
+       [
+        100,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : \nDe fines plaques à vent sont en formation ce jeudi au fil des chutes de neige. Elles se forment même loin des crêtes, sous le vent de nord-ouest, essentiellement dans les pentes nord-est, est et sud. Quelques départs sont possibles, plus probable l'après-midi (lorsque la majeure partie des cumuls seront tombés) et engendre une petite coulée pouvant déstabiliser un skieur. \n\nDéparts spontanés : \n Les départs ponctuels en neige fraîche sont peu nombreux au vu des faibles quantités de neige attendu. Un départ est plus probable sous le vent (dans les pentes nord-est, est et sud), dans l'après-midi (lorsque la majeure partie des cumuls seront tombés), et engendre une petite coulée pouvant déstabiliser un skieur. Les déclenchements ont souvent lieu au niveau des pentes raides et les ruptures de pentes.",
+   "resume": "Départs spontanés : Départs ponctuels en neige fraîche\nDéclenchements skieurs : Fines plaques à vent en formation",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_64.pdf"
+  },
+  {
+   "massif": "pelvoux",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nombreuses nouvelles instabilités facilement déclenchables dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Une avalanche de grande taille ne peut être exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "jeudi matin, 15 à 30 cm de neige fraîche, selon l'altitude, tombée peu ventée la nuit précédente, rapidement densifiée par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et secteurs bien abrités du vent. Cette neige fraîche repose sur un manteau généralement bien durci par le vent ou le regel.",
+   "enneigement": "Qualification de l' auparavant déficitaire pour une fin décembre avant les chutes de neige, et notamment en fond de vallée où il était quasi absent, il s'améliore avec les chutes de neige significatives la nuit de mercredi à jeudi. Skiable : vers 1400 m en ubacs, plutôt 1800/2000 m en adrets, ou un peu plus bas en alpages herbeux. La chute ce jeudi est encore un peu juste pour rendre tous les itinéraires en adrets de moyenne altitude sereinement skiables. Observé : 181 cm à la Nivôse des Écrins à 2970 m, 81 cm de neige totale au Pré de Mme Carle à 1900 m, valeur pas forcément représentative de tout le massif. En général on observe 40/60 cm en versant nord à 2000 m. Limite d'enneigement : 1200 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 15,
+     "2000": 60,
+     "2500": 110
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 20,
+     "2500": 70
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "35 à 45 km/h",
+    "haut": "50 à 60 km/h",
+    "direction": "W"
+   },
+   "iso0": "1800 m (6h) · 1800 m (12h) · 1400 m (18h)",
+   "neige_prevue": "15 à 25 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque en nette hausse. Très forte chute de neige à partir de vendredi midi, 50/80 cm jusqu'en vallée. Avalanches nombreuses et de plus en plus grandes le soir, indice de risque fort."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Neige continue entre jeudi minuit et milieu de matinée, 15/30 cm. Averses ensuite, un peu plus actives le soir, dans une ambiance bien plus froide.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 63,
+      "lib": "neige forte",
+      "iso0": 1800,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        35,
+        "SW"
+       ],
+       [
+        50,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1800,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1400,
+      "pluie_neige": 900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "NW"
+       ],
+       [
+        55,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : instabilités dans de nombreuses pentes ce jeudi 31 décembre. Elles sont très facilement déclenchables par un seul skieur, mais ne concernent généralement que la neige récente et sont de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) ne peut être exclue dans les versants nord-est, nord ou nord-ouest au-dessus de 2200 m. Ces instabilités dans la neige récente se situent principalement dans les secteurs ventés au-dessus de 2000 m d'altitude, et se multiplient en cours de journée. La chute de neige assez peu ventée de la nuit de mercredi à jeudi est en effet suivie d'un renforcement du vent de nord-ouest qui induit un transport de neige très efficace dans de nombreuses pentes. En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.\n\nDéparts spontanés : avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi. Départs plus larges et plus souvent de taille moyenne en journée de jeudi, depuis les hauts de pentes les plus chargées par le vent. Une avalanche de grande taille ne peut être exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+   "resume": "Départs spontanés : Avalanches de taille petite à moyenne pendant les chutes, puis sous l'effet du vent.\nDéclenchements skieurs : Instabilités très facilement déclenchables dans la neige récente.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_16.pdf"
+  },
+  {
+   "massif": "queyras",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nombreuses nouvelles instabilités facilement déclenchables dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Neige fraîche",
+     "detail": "avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Une avalanche de grande taille ne peut être exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "jeudi matin, 5 à 10, localement 15 cm de neige fraîche tombée peu ventée la nuit précédente, rapidement densifiée par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et secteurs bien abrités du vent. Cette neige fraîche repose sur un manteau généralement bien durci par le vent ou le regel.",
+   "enneigement": "Qualification de l' auparavant déficitaire pour une fin décembre avant les chutes de neige, il s'améliore un peu avec les chutes de neige significatives la nuit de mercredi à jeudi. Skiable : vers 1600/1700 m en ubacs, plutôt 2000 m en adrets. La chute ce jeudi est un peu juste pour améliorer la skiabilité des itinéraires de plus basse altitude. Plus en altitude, les nombreux cailloux en lien avec l'enneigement auparavant déficitaire sont peu recouverts. Observé : 77 cm en versant nord du col Izoard à 2300 m, 48 cm à 2700 m dans le secteur de la Blanche au-dessus de St Véran, 14 cm à Brunissard. Limite d'enneigement : 1500 m au nord, 2100 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 25,
+     "2500": 55
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 0,
+     "2500": 25
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "30 à 45 km/h",
+    "haut": "60 à 70 km/h",
+    "direction": "W"
+   },
+   "iso0": "1900 m (6h) · 1800 m (12h) · 1500 m (18h)",
+   "neige_prevue": "7 à 15 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque en nette hausse. Forte chute de neige à partir de vendredi midi, 30/50 cm jusqu'en vallée. Avalanches nombreuses et de plus en plus grandes le soir, indice de risque fort."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Un peu de neige en nuit de mercredi à jeudi (5 à 10, localement 15 cm). Reprise d'averses en fin de journée, plus actives vers le Briançonnais.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1900,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "W"
+       ],
+       [
+        60,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1800,
+      "pluie_neige": 1400,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "W"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : instabilités dans de nombreuses pentes ce jeudi 31 décembre. Elles sont très facilement déclenchables par un seul skieur, mais ne concernent généralement que la neige récente et sont de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) ne peut être exclue dans les versants nord-est, nord ou nord-ouest au-dessus de 2200 m. Ces instabilités dans la neige récente se situent principalement dans les secteurs ventés au-dessus de 2000 m d'altitude, et se multiplient en cours de journée. La chute de neige assez peu ventée de la nuit de mercredi à jeudi est en effet suivie d'un renforcement du vent de nord-ouest qui induit un transport de neige très efficace dans la plupart des pentes. En orientations d'un large secteur nord d'altitude, le déclenchement de ces instabilités peut également solliciter en cascade une couche fragile persistante enfouie, restée en surface ou peu enfouie avant la chute de neige.\n\nDéparts spontanés : avalanches ponctuelles de neige fraîche de taille petite à, rarement, moyenne, pendant les chutes la nuit de mercredi à jeudi. Départs plus larges et plus souvent de taille moyenne en journée de jeudi, depuis les hauts de pentes les plus chargées par le vent. Une avalanche de grande taille ne peut être exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+   "resume": "Départs spontanés : Avalanches de petite taille pendant les chutes, puis parfois moyennes sous l'effet du vent.\nDéclenchements skieurs : Instabilités très facilement déclenchables dans la neige récente et parfois volumineuses",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_17.pdf"
+  },
+  {
+   "massif": "renoso-incudine",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Instabilités en altitude",
+   "risque": 2,
+   "risque_bas": 1,
+   "alt_limite": 2300,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques à vent",
+     "detail": "des plaques sont en place dans les accumulations de neige transportée par le vent, en contrebas des crêtes et ruptures de pente.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "NW"
+     ],
+     "alt_min": 2300
+    }
+   ],
+   "qualite": "versants sud parfois dégarnis jusqu'à haute altitude, nombreuses branches au sol en forêt, crêtes pelées, présence de cailloux sournois dans les versants enneigés, surface du manteau neigeux très hétérogène avec des zones poudreuses clairsemées, parfois de la neige croûtée et majoritairement de la neige compactée par le vent. Des surfaces dures ou glacées peuvent affleurer sur les crêtes balayées par les vents.",
+   "enneigement": "Qualification de l' enneigement encore déficitaire à toutes les altitudes malgré le retour de la neige. Elle apparaît vers 1500 m mais n'est exploitable que vers 1900 m en versant nord, plutôt 2000 m en versant sud. Skiable : malgré les dernières chutes, la pratique du ski reste délicate voire impossible. Limite d'enneigement : 1500 m au nord, 1700 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 1,
+     "2000": 25
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 0,
+     "2000": 15
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "50 à 75 km/h",
+    "haut": "50 à 70 km/h",
+    "direction": "W"
+   },
+   "iso0": "3400 m (6h) · 2700 m (12h) · 2000 m (18h)",
+   "neige_prevue": null,
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 2,
+    "texte": "Temps perturbé à partir de la mi-journée de vendredi. Maintien d'un risque 2 sur 5 au minimum."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Temps perturbé",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 71,
+      "lib": "rares averses",
+      "iso0": 3400,
+      "pluie_neige": 1900,
+      "mer_nuages": null,
+      "vent": [
+       [
+        50,
+        "SW"
+       ],
+       [
+        50,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 51,
+      "lib": "pluie faible",
+      "iso0": 2700,
+      "pluie_neige": 2000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        75,
+        "SW"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        65,
+        "W"
+       ],
+       [
+        70,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : des plaques sont en place dans les accumulations de neige transportée par le vent, en contrebas des crêtes et ruptures de pente. De nouvelles plaques se forment sous le vent fort d'ouest en soirée de mercredi et journée de jeudi. Peu épaisses, elles peuvent donner de petites avalanches, rarement une taille moyenne. Les petites chutes de neige recouvrent parfois ces plaques et les rendent encore plus difficilement détectables. \nDéparts spontanés : quelques coulées de neige sont attendues dans les pentes ensoleillées.",
+   "resume": "Départs spontanés : quelques coulées de neige humide dans les pentes ensoleillées\nDéclenchements skieurs : peu de plaques, en voie de stabilisation",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_41.pdf"
+  },
+  {
+   "massif": "thabor",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nombreuses nouvelles instabilités facilement déclenchables dans la neige récente",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Neige fraîche",
+     "detail": "avalanches ponctuelles de neige fraîche de petite taille pendant les chutes la nuit de mercredi à jeudi.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Une avalanche de grande taille ne peut être totalement exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Une avalanche de grande taille ne peut être totalement exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "jeudi matin, 10 à 20 cm de neige fraîche tombée peu ventée la nuit précédente, rapidement densifiée par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et secteurs bien abrités du vent. Cette neige fraîche repose sur un manteau généralement bien durci par le vent ou le regel.",
+   "enneigement": "Qualification de l' auparavant déficitaire pour une fin décembre avant les chutes de neige, il s'améliore avec les chutes de neige significatives la nuit de mercredi à jeudi. Skiable : vers 1400 m en ubacs, plutôt 1800/2000 m en adrets. La chute ce jeudi est un peu juste pour rendre tous les itinéraires en adrets de moyenne altitude sereinement skiables. Plus en altitude, les nombreux cailloux en lien avec l'enneigement auparavant déficitaire sont peu recouverts. Observé : vers 2500 m, 57 cm de neige totale dans le vallon du Chardonnet, et 35 cm à la Nivôse du Galibier. Limite d'enneigement : 1300 m au nord, 1900 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 15,
+     "2000": 35,
+     "2500": 75
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 15,
+     "2500": 40
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "25 à 50 km/h",
+    "haut": "50 à 70 km/h",
+    "direction": "NW"
+   },
+   "iso0": "1700 m (6h) · 1700 m (12h) · 1500 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque en nette hausse. Forte chute de neige à partir de vendredi midi, 30/50 cm jusqu'en vallée. Avalanches nombreuses et de plus en plus grandes le soir, indice de risque fort."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Neige continue entre jeudi minuit et milieu de matinée, 10/20 cm. Averses ensuite, un peu plus actives le soir, dans une ambiance bien plus froide.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1700,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "SW"
+       ],
+       [
+        50,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1700,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        50,
+        "W"
+       ],
+       [
+        70,
+        "NW"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "NW"
+       ],
+       [
+        60,
+        "NW"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : instabilités dans de nombreuses pentes ce jeudi 31 décembre. Elles sont très facilement déclenchables par un seul skieur, mais ne concernent généralement que la neige récente et sont de taille petite, parfois moyenne (taille 1 à 2). Une grande avalanche (taille 3) ne peut être exclue dans les versants nord-est, nord ou nord-ouest au-dessus de 2200 m. Ces instabilités dans la neige récente se situent principalement dans les secteurs ventés au-dessus de 2000 m d'altitude, et se multiplient en cours de journée. La chute de neige assez peu ventée de la nuit de mercredi à jeudi est en effet suivie d'un renforcement du vent de nord-ouest qui induit un transport de neige très efficace dans la plupart des pentes. \n\nDéparts spontanés : avalanches ponctuelles de neige fraîche de petite taille pendant les chutes la nuit de mercredi à jeudi. Départs plus larges et plus souvent de taille moyenne en journée de jeudi, depuis les hauts de pentes les plus chargées par le vent. Une avalanche de grande taille ne peut être totalement exclue en versant nord de haute altitude en cas de départ d'une plaque à vent venant solliciter en cascade une couche fragile persistante enfouie.",
+   "resume": "Départs spontanés : Avalanches de petite taille pendant les chutes, puis parfois moyennes sous l'effet du vent.\nDéclenchements skieurs : Instabilités très facilement déclenchables dans la neige récente.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_13.pdf"
+  },
+  {
+   "massif": "ubaye",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nouvelles instabilités dans la neige fraiche en altitude, un peu plus épaisses en ubacs",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 2000,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Neige fraîche",
+     "detail": "quelques plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Couche fragile persistante",
+     "detail": "En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, ces plaques viennent s'ajouter à quelques plaques dures résiduelles reposant sur des couches fragiles persistantes enfouies, et générant alors des avalanches de taille moyenne en cas de rupture.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "quelques départs de neige fraiche transportée par le vent à proximité des crêtes, généralement de petite taille, rarement moyenne en Ubacs n cas de déstabilisation d'une plaques plus ancienne.",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "W",
+      "NW"
+     ],
+     "alt_min": 2000
+    }
+   ],
+   "qualite": "on retrouve le matin 5 à 10 cm de neige fraiche ventée reposant généralement sur de la neige dure/croutée, excepté dans certaines combes nord abritées du vent où la couche de neige meuble est plus importante. Crête souvent pelées.",
+   "enneigement": "Qualification de l' proche des normales dans les ubacs d'altitude à l'ouest du massif, mais déficitaire dans les adrets et à basse altitude, ainsi que sur les secteurs proches de l'Italie. L'enneigement est très hétérogène suite aux épisodes de vents forts passés. Skiable : on peut encore chausser les skis à partir de 1600/1700 m en ubacs favorables, mais il faut monter au-delà de 2000 m en adrets peu pentus. Les épaisseurs de neige restent modestes sous 2000 m en ubacs et sous 2300/2400 m en adrets. Rochers peu enfouis. Observé : 72 cm à la Nivôse de Restefond à 2550 m, 29 cm en versant sud au dessus de Larche à 2270 m. Limite d'enneigement : 1500 m au nord, 2000 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 5,
+     "2000": 40,
+     "2500": 70
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 10,
+     "2500": 40
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2000 m",
+     "3000 m"
+    ],
+    "bas": "25 à 45 km/h",
+    "haut": "55 à 80 km/h",
+    "direction": "W"
+   },
+   "iso0": "1800 m (6h) · 1600 m (12h) · 1300 m (18h)",
+   "neige_prevue": "5 à 10 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Risque restant marqué en matinée, puis devenant fort en soirée avec l'arrivée d'intenses chutes de neige."
+   },
+   "meteo": {
+    "alt": [
+     2000,
+     3000
+    ],
+    "commentaire": "Chutes de neige continues dans la nuit, sous forme d'averses en journée. Cumuls en 24 h de l'ordre de 10/15 cm.",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1800,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        25,
+        "W"
+       ],
+       [
+        55,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 1600,
+      "pluie_neige": 1300,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        80,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "W"
+       ],
+       [
+        75,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : quelques plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ. Instabilités facile à déclencher par un skieur, générant des avalanches de petite taille en général. En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, ces plaques viennent s'ajouter à quelques plaques dures résiduelles reposant sur des couches fragiles persistantes enfouies, et générant alors des avalanches de taille moyenne en cas de rupture. \nObservables : zones travaillées par le vent, fissures, woumfs dans les ubacs abrités du vent. \n\nDéparts spontanés : quelques départs de neige fraiche transportée par le vent à proximité des crêtes, généralement de petite taille, rarement moyenne en Ubacs n cas de déstabilisation d'une plaques plus ancienne.",
+   "resume": "Départs spontanés : quelques départs de neige fraiche ventée proches des crêtes. \nDéclenchements skieurs : quelques petites plaques dans la neige récente ventée en altitude, un peu plus épaisses en ubacs.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_21.pdf"
+  },
+  {
+   "massif": "vanoise",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques",
+   "risque": 3,
+   "risque_bas": null,
+   "alt_limite": null,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Couche fragile persistante",
+     "detail": "Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/30 cm attendu à 2000m d'ici jeudi minuit) Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les…",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    },
+    {
+     "type": "Plaques à vent",
+     "detail": "Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ]
+    }
+   ],
+   "qualite": "Ce jeudi matin on trouvera une saupoudrage de fraiche dès 1300m, 5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent où elle reposera sur de la vielle poudre (couche fragile)",
+   "enneigement": "Bon pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes. Skiable : en nord dès 1300/1400 m En sud, plutôt 1600 m. Limite d'enneigement : 1300 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1500": 25,
+     "2000": 80,
+     "2500": 120
+    },
+    "sud": {
+     "1500": 0,
+     "2000": 70,
+     "2500": 100
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "2500 m",
+     "3500 m"
+    ],
+    "bas": "40 à 50 km/h",
+    "haut": "55 à 65 km/h",
+    "direction": "W"
+   },
+   "iso0": "2200 m (6h) · 1700 m (12h) · 1300 m (18h)",
+   "neige_prevue": "10 à 15 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 4,
+    "texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées."
+   },
+   "meteo": {
+    "alt": [
+     2500,
+     3500
+    ],
+    "commentaire": "Chute de neige dans la nuit, puis jeudi en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 61,
+      "lib": "neige faible",
+      "iso0": 2200,
+      "pluie_neige": 1500,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        65,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1700,
+      "pluie_neige": 1200,
+      "mer_nuages": null,
+      "vent": [
+       [
+        50,
+        "W"
+       ],
+       [
+        65,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 800,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "NW"
+       ],
+       [
+        55,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Déclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/30 cm attendu à 2000m d'ici jeudi minuit) Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en tous versants en cours de journée et surtout soirée avec l'intensification des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent ) On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+   "resume": "Départs spontanés : Rares départs en cours/fin de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_10.pdf"
+  },
+  {
+   "massif": "vercors",
+   "date": "2026-12-31",
+   "redige": "2026-12-30 16h",
+   "titre": "Neige fraiche ventee en altitude, risque de plaques a l'abord des cretes",
+   "risque": 3,
+   "risque_bas": 2,
+   "alt_limite": 1800,
+   "orientations": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "NW"
+   ],
+   "problemes": [
+    {
+     "type": "Plaques",
+     "detail": "Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent...",
+     "orientations": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "NW"
+     ],
+     "alt_min": 1800
+    }
+   ],
+   "qualite": "Au dessus des forêts, neige poudreuse assez ventée (neige roulée en surface). Plus de fraîche possible vers le Sud Vercors, de Glandasse au Grand Veymont. Vers les crêtes quelques congères/plaques en formation. Plus bas que 1700m environ, neige légèrement humidifiée lors d'éclaircies, fraîche parfois collante...",
+   "enneigement": "Qualification de l' L'enneigement va s'améliorer en moyenne montagne, mais restera faible plus bas que 1400/1700m (rochers affleurants ou juste recouverts). Skiable : Vers 1200/1600m, hors sapins. Limite d'enneigement : 1100 m au nord, 1600 m au sud.",
+   "hs": {
+    "nord": {
+     "1000": 0,
+     "1500": 40,
+     "2000": 90
+    },
+    "sud": {
+     "1000": 0,
+     "1500": 0,
+     "2000": 40
+    },
+    "approx": false,
+    "date": "2026-12-30"
+   },
+   "vent_prevu": {
+    "niveaux": [
+     "1500 m",
+     "2000 m"
+    ],
+    "bas": "30 à 45 km/h",
+    "haut": "45 à 55 km/h",
+    "direction": "W"
+   },
+   "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
+   "neige_prevue": "10 à 20 cm à 1800 m",
+   "tendance": {
+    "date": "2027-01-01",
+    "risque": 3,
+    "texte": "Vendredi risque d'avalanche bien marqué en Vercors, avec 5 cm supplémentaires puis une tempête l'après-midi. Risque de plaques loin des crêtes, et des sommets pelés.\n\nNOTA : dans la nuit de vendredi à samedi 20/30 cm attendus en altitude..."
+   },
+   "meteo": {
+    "alt": [
+     1500,
+     2000
+    ],
+    "commentaire": "Front neigeux durant la nuit de mer/jeudi (15 voire 20 cm ventés). Jeudi plus frais, nuageux, de brèves giboulées, vent d'Ouest en altitude",
+    "echeances": [
+     {
+      "h": 6,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 2000,
+      "pluie_neige": 1600,
+      "mer_nuages": null,
+      "vent": [
+       [
+        45,
+        "SW"
+       ],
+       [
+        55,
+        "SW"
+       ]
+      ]
+     },
+     {
+      "h": 12,
+      "ciel": 81,
+      "lib": null,
+      "iso0": 1500,
+      "pluie_neige": 1100,
+      "mer_nuages": null,
+      "vent": [
+       [
+        40,
+        "SW"
+       ],
+       [
+        45,
+        "W"
+       ]
+      ]
+     },
+     {
+      "h": 18,
+      "ciel": 80,
+      "lib": "averses de neige",
+      "iso0": 1300,
+      "pluie_neige": 1000,
+      "mer_nuages": null,
+      "vent": [
+       [
+        30,
+        "SW"
+       ],
+       [
+        45,
+        "W"
+       ]
+      ]
+     }
+    ]
+   },
+   "stabilite": "Jeudi, 15/20 cm de fraîche attendus sur les hauts du Vercors, soufflés vers les crêtes et sommets.\n\nDéclenchements provoqués : Risque accidentel en altitude, notamment à proximité des crêtes, en pentes chargées par le vent de Sud-Ouest puis Ouest. Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent... Structures peu volumineuses a priori mais temporairement instables et suffisantes pour bousculer un skieur.\nIndices observables : Chasse neige en cours, fissures sous les skis, proximités de secteurs dégarnis...\nPlus bas que 1800m environ, moins de vent et meilleure accroche attendue avec la sous-couche.\nDéparts spontanés : Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire une avalanche dans un couloir chargé par le vent (notamment vers le Grand Veymont, la barrière orientale).\nJeudi plutôt de fines coulées froides en altitude, vers les falaises, en pentes très raides... Si éclaircies quelques boules humides.\n\nAutres : vers hautes crêtes ressortent parfois des surfaces durcies/glacées.",
+   "resume": "Départs spontanés : Durant les chutes de neige (nuit de mercredi à jeudi), quelques coulées de fraîche/poudreuse, voire une avalanche en pentes/couloirs chargés par le vent (barrière orientale)\nDéclenchements skieurs : Dès le matin, petites plaques réactives à l'abord des crêtes et sommets (vent Sud-Ouest puis Ouest)",
+   "source": "https://skitour.fr/neige/bulletin_avalanche_14.pdf"
   }
  ],
  "vent": {
@@ -68664,12 +73346,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     45,
-     55,
-     "SE"
-    ],
     [
      "2026-12-18",
      60,
@@ -68747,6 +73423,12 @@
      25,
      35,
      "S"
+    ],
+    [
+     "2026-12-31",
+     45,
+     60,
+     "NW"
     ]
    ]
   },
@@ -68756,12 +73438,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     25,
-     55,
-     "SE"
-    ],
     [
      "2026-12-18",
      40,
@@ -68830,15 +73506,21 @@
     ],
     [
      "2026-12-29",
-     25,
+     30,
      40,
-     "NW"
+     "N"
     ],
     [
      "2026-12-30",
      20,
      35,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     70,
+     "NW"
     ]
    ]
   },
@@ -68848,12 +73530,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     5,
-     40,
-     "S"
-    ],
     [
      "2026-12-18",
      45,
@@ -68931,6 +73607,12 @@
      45,
      55,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     65,
+     "W"
     ]
    ]
   },
@@ -68940,12 +73622,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     35,
-     55,
-     "SW"
-    ],
     [
      "2026-12-18",
      50,
@@ -69020,9 +73696,15 @@
     ],
     [
      "2026-12-30",
-     30,
-     55,
+     20,
+     50,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     45,
+     65,
+     "W"
     ]
    ]
   },
@@ -69032,12 +73714,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     35,
-     55,
-     "SW"
-    ],
     [
      "2026-12-18",
      70,
@@ -69112,9 +73788,15 @@
     ],
     [
      "2026-12-30",
-     20,
+     30,
      55,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     65,
+     "W"
     ]
    ]
   },
@@ -69124,12 +73806,6 @@
     "3500 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     40,
-     50,
-     "SW"
-    ],
     [
      "2026-12-18",
      50,
@@ -69207,6 +73883,12 @@
      30,
      50,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     55,
+     65,
+     "W"
     ]
    ]
   },
@@ -69216,12 +73898,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     30,
-     40,
-     "S"
-    ],
     [
      "2026-12-18",
      55,
@@ -69296,9 +73972,15 @@
     ],
     [
      "2026-12-30",
-     35,
-     55,
+     45,
+     65,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     70,
+     100,
+     "NW"
     ]
    ]
   },
@@ -69309,12 +73991,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     25,
-     55,
-     "SW"
-    ],
-    [
      "2026-12-18",
      35,
      70,
@@ -69382,15 +74058,21 @@
     ],
     [
      "2026-12-29",
-     10,
-     20,
+     25,
+     40,
      "N"
     ],
     [
      "2026-12-30",
-     30,
-     60,
+     40,
+     65,
      "W"
+    ],
+    [
+     "2026-12-31",
+     80,
+     100,
+     "NW"
     ]
    ]
   },
@@ -69401,12 +74083,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     35,
-     55,
-     "SW"
-    ],
-    [
      "2026-12-18",
      30,
      70,
@@ -69480,9 +74156,15 @@
     ],
     [
      "2026-12-30",
-     25,
-     60,
+     40,
+     65,
      "W"
+    ],
+    [
+     "2026-12-31",
+     80,
+     100,
+     "NW"
     ]
    ]
   },
@@ -69492,12 +74174,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     25,
-     55,
-     "SW"
-    ],
     [
      "2026-12-18",
      30,
@@ -69536,7 +74212,7 @@
     ],
     [
      "2026-12-24",
-     15,
+     10,
      80,
      "N"
     ],
@@ -69572,9 +74248,15 @@
     ],
     [
      "2026-12-30",
-     30,
-     60,
+     40,
+     65,
      "W"
+    ],
+    [
+     "2026-12-31",
+     80,
+     100,
+     "NW"
     ]
    ]
   },
@@ -69677,12 +74359,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     40,
-     70,
-     "S"
-    ],
-    [
      "2026-12-18",
      20,
      30,
@@ -69752,13 +74428,19 @@
      "2026-12-29",
      15,
      40,
-     null
+     "W"
     ],
     [
      "2026-12-30",
      15,
-     25,
-     "SW"
+     30,
+     "W"
+    ],
+    [
+     "2026-12-31",
+     35,
+     80,
+     "NW"
     ]
    ]
   },
@@ -69861,12 +74543,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     35,
-     45,
-     "SW"
-    ],
-    [
      "2026-12-18",
      15,
      65,
@@ -69935,14 +74611,20 @@
     [
      "2026-12-29",
      30,
-     60,
+     55,
      "N"
     ],
     [
      "2026-12-30",
      15,
-     45,
+     30,
      "W"
+    ],
+    [
+     "2026-12-31",
+     40,
+     80,
+     "NW"
     ]
    ]
   },
@@ -69952,12 +74634,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     35,
-     60,
-     "S"
-    ],
     [
      "2026-12-18",
      20,
@@ -70026,15 +74702,21 @@
     ],
     [
      "2026-12-29",
-     45,
-     55,
+     40,
+     50,
      "NW"
     ],
     [
      "2026-12-30",
-     15,
-     35,
+     10,
+     30,
      "W"
+    ],
+    [
+     "2026-12-31",
+     30,
+     65,
+     "NW"
     ]
    ]
   },
@@ -70044,12 +74726,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     40,
-     65,
-     "SW"
-    ],
     [
      "2026-12-18",
      20,
@@ -70124,9 +74800,15 @@
     ],
     [
      "2026-12-30",
-     20,
+     10,
+     30,
+     "W"
+    ],
+    [
+     "2026-12-31",
+     25,
      45,
-     "SW"
+     "NW"
     ]
    ]
   },
@@ -70136,12 +74818,6 @@
     "2500 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     25,
-     40,
-     "SW"
-    ],
     [
      "2026-12-18",
      50,
@@ -70216,8 +74892,14 @@
     ],
     [
      "2026-12-30",
-     55,
-     65,
+     60,
+     70,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     80,
+     95,
      "SW"
     ]
    ]
@@ -70228,12 +74910,6 @@
     "2500 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     25,
-     40,
-     "SW"
-    ],
     [
      "2026-12-18",
      45,
@@ -70308,8 +74984,14 @@
     ],
     [
      "2026-12-30",
-     50,
+     55,
      60,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     75,
+     80,
      "SW"
     ]
    ]
@@ -70320,12 +75002,6 @@
     "4000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     35,
-     95,
-     "SW"
-    ],
     [
      "2026-12-18",
      50,
@@ -70403,6 +75079,12 @@
      50,
      80,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     70,
+     100,
+     "W"
     ]
    ]
   },
@@ -70412,12 +75094,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     20,
-     30,
-     "S"
-    ],
     [
      "2026-12-18",
      40,
@@ -70492,8 +75168,14 @@
     ],
     [
      "2026-12-30",
-     45,
-     55,
+     40,
+     60,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     60,
+     70,
      "SW"
     ]
    ]
@@ -70505,12 +75187,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     35,
-     50,
-     "S"
-    ],
-    [
      "2026-12-18",
      60,
      60,
@@ -70586,6 +75262,12 @@
      "2026-12-30",
      25,
      50,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     65,
      "SW"
     ]
    ]
@@ -70597,12 +75279,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     55,
-     55,
-     "S"
-    ],
-    [
      "2026-12-18",
      60,
      70,
@@ -70678,6 +75354,12 @@
      "2026-12-30",
      40,
      55,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     65,
      "SW"
     ]
    ]
@@ -70689,12 +75371,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     45,
-     50,
-     "S"
-    ],
-    [
      "2026-12-18",
      70,
      75,
@@ -70770,6 +75446,12 @@
      "2026-12-30",
      55,
      55,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     65,
+     75,
      "SW"
     ]
    ]
@@ -70781,12 +75463,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     20,
-     40,
-     "S"
-    ],
-    [
      "2026-12-18",
      70,
      75,
@@ -70861,7 +75537,13 @@
     [
      "2026-12-30",
      55,
-     50,
+     55,
+     "SW"
+    ],
+    [
+     "2026-12-31",
+     65,
+     75,
      "SW"
     ]
    ]
@@ -70872,12 +75554,6 @@
     "2000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     10,
-     65,
-     "S"
-    ],
     [
      "2026-12-18",
      60,
@@ -70955,6 +75631,12 @@
      40,
      55,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     65,
+     "SW"
     ]
    ]
   },
@@ -70964,12 +75646,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     20,
-     50,
-     "S"
-    ],
     [
      "2026-12-18",
      40,
@@ -71047,6 +75723,12 @@
      20,
      35,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     45,
+     60,
+     "W"
     ]
    ]
   },
@@ -71056,12 +75738,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     20,
-     45,
-     "SW"
-    ],
     [
      "2026-12-18",
      40,
@@ -71136,8 +75812,14 @@
     ],
     [
      "2026-12-30",
-     25,
+     20,
      35,
+     "W"
+    ],
+    [
+     "2026-12-31",
+     45,
+     70,
      "W"
     ]
    ]
@@ -71148,12 +75830,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     45,
-     60,
-     "S"
-    ],
     [
      "2026-12-18",
      50,
@@ -71228,9 +75904,15 @@
     ],
     [
      "2026-12-30",
-     25,
+     15,
      40,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     35,
+     70,
+     "NW"
     ]
    ],
    "note": "Tableau du bulletin illisible ce jour"
@@ -71241,12 +75923,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     30,
-     50,
-     "S"
-    ],
     [
      "2026-12-18",
      45,
@@ -71324,6 +76000,12 @@
      15,
      15,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     40,
+     55,
+     "W"
     ]
    ]
   },
@@ -71333,12 +76015,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     20,
-     45,
-     "S"
-    ],
     [
      "2026-12-18",
      40,
@@ -71416,6 +76092,12 @@
      15,
      45,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     45,
+     70,
+     "W"
     ]
    ]
   },
@@ -71425,12 +76107,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     30,
-     40,
-     "SE"
-    ],
     [
      "2026-12-18",
      35,
@@ -71508,6 +76184,12 @@
      20,
      35,
      "W"
+    ],
+    [
+     "2026-12-31",
+     45,
+     80,
+     "W"
     ]
    ]
   },
@@ -71517,12 +76199,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     30,
-     50,
-     "SE"
-    ],
     [
      "2026-12-18",
      40,
@@ -71600,6 +76276,12 @@
      15,
      35,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     50,
+     75,
+     "W"
     ]
    ]
   },
@@ -71609,12 +76291,6 @@
     "3000 m"
    ],
    "jours": [
-    [
-     "2026-12-17",
-     20,
-     45,
-     "S"
-    ],
     [
      "2026-12-18",
      30,
@@ -71692,6 +76368,12 @@
      15,
      55,
      "SW"
+    ],
+    [
+     "2026-12-31",
+     45,
+     70,
+     "W"
     ]
    ]
   },
@@ -71794,12 +76476,6 @@
    ],
    "jours": [
     [
-     "2026-12-17",
-     30,
-     40,
-     "S"
-    ],
-    [
      "2026-12-18",
      70,
      80,
@@ -71876,6 +76552,12 @@
      20,
      60,
      "W"
+    ],
+    [
+     "2026-12-31",
+     75,
+     70,
+     "W"
     ]
    ]
   }
@@ -71898,7 +76580,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "vanoise": {
-   "cumul": 7,
+   "cumul": 5,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haute-maurienne": {
@@ -71910,7 +76592,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "aspe-ossau": {
-   "cumul": 15,
+   "cumul": 0,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haute-bigorre": {
@@ -71966,7 +76648,7 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "chartreuse": {
-   "cumul": 8,
+   "cumul": 5,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "belledonne": {
@@ -72002,15 +76684,15 @@
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "ubaye": {
-   "cumul": 1,
+   "cumul": 0,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "haut-var-haut-verdon": {
-   "cumul": 1,
+   "cumul": 0,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "mercantour": {
-   "cumul": 2,
+   "cumul": 0,
    "note": "Cumul des 7 derniers jours à 1800 m (fourchette haute du bulletin)"
   },
   "cinto-rotondo": {
