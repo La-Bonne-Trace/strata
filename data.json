@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T18:55",
+ "maj": "2026-12-30T21:49",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -69462,7 +69462,7 @@
     ],
     "bas": "40 à 55 km/h",
     "haut": "45 à 60 km/h",
-    "direction": "SW"
+    "direction": "NW"
    },
    "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
    "neige_prevue": "15 à 25 cm à 1800 m",
@@ -70921,7 +70921,7 @@
     ],
     "bas": "40 à 55 km/h",
     "haut": "45 à 60 km/h",
-    "direction": "SW"
+    "direction": "NW"
    },
    "iso0": "2000 m (6h) · 1500 m (12h) · 1300 m (18h)",
    "neige_prevue": "15 à 20 cm à 1800 m",

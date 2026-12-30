@@ -1,8 +1,8 @@
 {
- "passage": "2026-12-30T18:55",
+ "passage": "2026-12-30T21:49",
  "source": "archive data.gouv.fr + API Météo-France",
  "bulletins_lus": 70,
- "mis_a_jour": 5,
+ "mis_a_jour": 2,
  "dates": [
   "2026-12-30",
   "2026-12-31"
@@ -14,7 +14,7 @@
   "api: 35 bulletins"
  ],
  "europe": {
-  "passage": "2026-12-30T18:56",
+  "passage": "2026-12-30T21:50",
   "lus": {
    "CH": [
     "12-30:slf+de",
@@ -73,7 +73,7 @@
     "12-31:eaws+de"
    ],
    "AT-04": [
-    "12-30:lwe+de",
+    "12-30:eaws+de",
     "12-31:eaws+de"
    ],
    "AT-03": [
@@ -97,6 +97,7 @@
     "12-31:eaws"
    ],
    "AD": [
+    "12-30:eaws",
     "12-31:eaws"
    ],
    "NO": [
@@ -135,16 +136,16 @@
   "contours": 543,
   "neige": 123,
   "journal": [
-   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-AT-04.json : URLError <urlopen error timed out>",
    "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-31/2026-12-31-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "ES-CT-L : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-ES.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2026-12-31/2026-12-31-ES.json : HTTPError HTTP Error 404: Not Found",
    "ES : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-AD.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-FI.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2026-12-31/2026-12-31-FI.json : URLError <urlopen error timed out>",
    "FI : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-IS.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2026-12-30/2026-12-30-IS.json : URLError <urlopen error timed out>",
    "  static.avalanche.report/eaws_bulletins/2026-12-31/2026-12-31-IS.json : HTTPError HTTP Error 404: Not Found",
    "IS : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2026-12-31/2026-12-31-CZ.json : HTTPError HTTP Error 404: Not Found",
