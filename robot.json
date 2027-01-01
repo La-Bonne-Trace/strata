@@ -1,8 +1,8 @@
 {
- "passage": "2027-01-01T18:48",
+ "passage": "2027-01-01T21:45",
  "source": "archive data.gouv.fr + API Météo-France",
  "bulletins_lus": 70,
- "mis_a_jour": 13,
+ "mis_a_jour": 2,
  "dates": [
   "2027-01-01",
   "2027-01-02"
@@ -14,7 +14,7 @@
   "api: 35 bulletins"
  ],
  "europe": {
-  "passage": "2027-01-01T18:49",
+  "passage": "2027-01-01T21:46",
   "lus": {
    "CH": [
     "01-01:slf+de",
@@ -73,23 +73,26 @@
     "01-02:lwe+de"
    ],
    "AT-04": [
-    "01-01:eaws+de",
-    "01-02:eaws+de"
+    "01-01:lwe+de",
+    "01-02:lwe+de"
    ],
    "AT-03": [
-    "01-01:eaws+de",
+    "01-01:lwe+de",
     "01-02:eaws+de"
    ],
    "DE-BY": [
-    "01-01:eaws+de",
-    "01-02:eaws+de"
+    "01-01:lwe+de",
+    "01-02:lwe+de"
    ],
    "SI": [
     "01-01:eaws",
-    "01-02:eaws"
+    "01-02:lwe"
    ],
    "ES-CT": [
     "01-01:eaws"
+   ],
+   "ES": [
+    "01-02:eaws"
    ],
    "ES-AR": [
     "01-01:eaws",
@@ -99,23 +102,16 @@
     "01-01:eaws",
     "01-02:eaws"
    ],
-   "NO": [
-    "01-02:eaws"
-   ],
-   "SE": [
-    "01-01:eaws",
-    "01-02:eaws"
-   ],
    "FI": [
-    "01-01:eaws",
+    "01-02:eaws"
+   ],
+   "IS": [
     "01-02:eaws"
    ],
    "GB": [
-    "01-01:eaws",
-    "01-02:eaws"
+    "01-01:eaws"
    ],
    "PL-12": [
-    "01-01:eaws",
     "01-02:eaws"
    ],
    "PL": [
@@ -134,26 +130,36 @@
     "01-02:eaws"
    ]
   },
-  "regions": 1479,
+  "regions": 1486,
   "contours": 543,
-  "neige": 123,
+  "neige": 81,
   "journal": [
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-AT-06.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-AT-04.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-AT-04.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-AT-03.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-DE-BY.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-DE-BY.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-SI.json : URLError <urlopen error timed out>",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES-CT.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "ES-CT-L : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-ES.json : URLError <urlopen error timed out>",
-   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES.json : HTTPError HTTP Error 404: Not Found",
-   "ES : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-ES.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-NO.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-NO.json : URLError <urlopen error timed out>",
+   "NO : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-SE.json : URLError <urlopen error timed out>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-SE.json : URLError <urlopen error timed out>",
+   "SE : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-FI.json : URLError <urlopen error timed out>",
    "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-IS.json : HTTPError HTTP Error 404: Not Found",
-   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-IS.json : HTTPError HTTP Error 404: Not Found",
-   "IS : aucun bulletin",
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-GB.json : URLError <urlopen error [Errno 111] Connection refused>",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-PL-12.json : URLError <urlopen error timed out>",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-CZ.json : HTTPError HTTP Error 404: Not Found",
-   "traduction : 6 textes, 33234 caractères ce mois",
+   "traduction : 17 textes, 34987 caractères ce mois",
    "stations SLF : 268",
-   "stations avalanche.report : 146",
+   "  static.avalanche.report/weather_stations/stations.geojson : URLError <urlopen error timed out>",
    "vent SLF : 63 stations, 128 régions"
   ]
  }
