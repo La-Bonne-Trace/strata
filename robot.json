@@ -1,90 +1,123 @@
 {
- "passage": "2027-01-01T07:29",
+ "passage": "2027-01-01T17:16",
  "source": "archive data.gouv.fr + API Météo-France",
- "bulletins_lus": 35,
- "mis_a_jour": 4,
+ "bulletins_lus": 43,
+ "mis_a_jour": 27,
  "dates": [
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "journal": [
-  "archive 2026-12-31: 0 fichiers",
-  "  réponse : <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <title>No Files Available for Listing</title> </head> <body><h1>No Files Available for Listing</h1></body> </html> ",
+  "archive 2026-12-31: 17 fichiers",
   "archive 2027-01-01: 0 fichiers",
   "  réponse : <html> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <title>No Files Available for Listing</title> </head> <body><h1>No Files Available for Listing</h1></body> </html> ",
-  "api: 35 bulletins"
+  "api 2: URLError",
+  "api 7: URLError",
+  "api 22: URLError",
+  "api 23: URLError",
+  "api 65: URLError",
+  "api 68: URLError",
+  "api 69: URLError",
+  "api 70: URLError",
+  "api 41: URLError",
+  "api: 26 bulletins"
  ],
  "europe": {
-  "passage": "2027-01-01T07:29",
+  "passage": "2027-01-01T17:17",
   "lus": {
    "CH": [
-    "01-01:eaws"
+    "01-01:slf+de",
+    "01-02:slf+de"
    ],
    "AT-07": [
-    "01-01:albina+de"
+    "01-01:albina+de",
+    "01-02:albina+de"
    ],
    "IT-32-BZ": [
-    "01-01:albina+de"
+    "01-01:albina+de",
+    "01-02:albina+de"
    ],
    "IT-32-TN": [
-    "01-01:albina+de"
+    "01-01:albina+de",
+    "01-02:albina+de"
    ],
    "IT-23": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "IT-21": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "IT-25": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "IT-34": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "IT-36": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "IT-57": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "AT-02": [
-    "01-01:albina+de"
+    "01-01:albina+de",
+    "01-02:albina+de"
    ],
    "AT-08": [
-    "01-01:eaws+de"
+    "01-01:eaws+de",
+    "01-02:eaws+de"
    ],
    "AT-05": [
-    "01-01:eaws+de"
+    "01-01:eaws+de",
+    "01-02:eaws+de"
    ],
    "AT-06": [
-    "01-01:eaws+de"
+    "01-01:eaws+de",
+    "01-02:eaws+de"
    ],
    "AT-04": [
-    "01-01:eaws+de"
+    "01-01:eaws+de",
+    "01-02:eaws+de"
    ],
    "AT-03": [
-    "01-01:eaws+de"
+    "01-01:eaws+de",
+    "01-02:eaws+de"
    ],
    "DE-BY": [
-    "01-01:eaws+de"
+    "01-01:eaws+de",
+    "01-02:eaws+de"
    ],
    "SI": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "ES-CT": [
     "01-01:eaws"
    ],
    "ES-AR": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "AD": [
     "01-01:eaws",
     "01-02:eaws"
    ],
    "NO": [
-    "01-01:eaws"
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "SE": [
     "01-01:eaws"
+   ],
+   "FI": [
+    "01-01:eaws",
+    "01-02:eaws"
    ],
    "GB": [
     "01-01:eaws"
@@ -96,43 +129,40 @@
     "01-01:eaws"
    ],
    "SK": [
+    "01-01:eaws",
+    "01-02:eaws"
+   ],
+   "CZ": [
     "01-01:eaws"
+   ],
+   "UA": [
+    "01-01:eaws",
+    "01-02:eaws"
    ]
   },
-  "regions": 982,
+  "regions": 1463,
   "contours": 543,
-  "neige": 42,
+  "neige": 123,
   "journal": [
+   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES-CT.json : HTTPError HTTP Error 404: Not Found",
+   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES-CT-L.json : HTTPError HTTP Error 404: Not Found",
    "ES-CT-L : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-ES.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES.json : HTTPError HTTP Error 404: Not Found",
    "ES : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-ES-AR.json : HTTPError HTTP Error 404: Not Found",
-   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-NO.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-SE.json : HTTPError HTTP Error 404: Not Found",
-   "FI : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-IS.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-IS.json : HTTPError HTTP Error 404: Not Found",
    "IS : aucun bulletin",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-GB.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-PL-12.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-PL.json : HTTPError HTTP Error 404: Not Found",
-   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-SK.json : HTTPError HTTP Error 404: Not Found",
-   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-CZ.json : HTTPError HTTP Error 404: Not Found",
    "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-CZ.json : HTTPError HTTP Error 404: Not Found",
-   "CZ : aucun bulletin",
-   "  static.avalanche.report/eaws_bulletins/2027-01-01/2027-01-01-UA.json : HTTPError HTTP Error 404: Not Found",
-   "  static.avalanche.report/eaws_bulletins/2027-01-02/2027-01-02-UA.json : HTTPError HTTP Error 404: Not Found",
-   "UA : aucun bulletin",
-   "traduction : 145 textes, 19820 caractères ce mois",
-   "allemand automatique : 20 textes, 5081 caractères ce mois",
-   "  measurement-api.slf.ch/public/api/imis/stations : URLError <urlopen error timed out>",
-   "  measurement-api.slf.ch/public/api/imis/daily-snow : URLError <urlopen error timed out>",
+   "traduction : 65 textes, 33018 caractères ce mois",
+   "stations SLF : 268",
    "stations avalanche.report : 146",
-   "  measurement-api.slf.ch/public/api/imis/stations : URLError <urlopen error timed out>",
-   "  measurement-api.slf.ch/public/api/imis/measurements : URLError <urlopen error timed out>",
-   "vent SLF : données indisponibles, on garde les précédentes"
+   "vent SLF : 63 stations, 128 régions"
   ]
  }
 }
