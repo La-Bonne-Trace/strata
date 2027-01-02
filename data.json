@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T21:45",
+ "maj": "2027-01-02T07:16",
  "seuil_vent": 35,
  "massifs": [
   {
@@ -79827,7 +79827,7 @@
     ],
     "bas": "35 à 65 km/h",
     "haut": "60 à 85 km/h",
-    "direction": "NW"
+    "direction": "SW"
    },
    "iso0": "2700 m (6h) · 2300 m (12h) · 2200 m (18h)",
    "neige_prevue": null,
@@ -82209,7 +82209,7 @@
     ],
     "bas": "40 à 45 km/h",
     "haut": "60 à 70 km/h",
-    "direction": "S"
+    "direction": "NW"
    },
    "iso0": "1900 m (6h) · 1900 m (12h) · 2000 m (18h)",
    "neige_prevue": "15 à 40 cm à 1800 m",
